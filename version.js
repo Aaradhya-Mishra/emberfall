@@ -1,12 +1,12 @@
 // Written by publish.bat. Do not edit by hand.
 window.EMBER_RELEASE = {
-  "version": "0.3.2",
-  "url": "https://github.com/Aaradhya-Mishra/emberfall/releases/download/v0.3.2/Heliarch-Setup-0.3.2.exe",
-  "size": 318977521,
-  "sha256": "057ffd72116729b5e3f19e61115f3a8863959eada224270fd3ffee3e16d8c3b6",
-  "date": "2026-12-24T09:37:44.431Z",
+  "version": "0.3.3",
+  "url": "https://github.com/Aaradhya-Mishra/emberfall/releases/download/v0.3.3/Heliarch-Setup-0.3.3.exe",
+  "size": 322624898,
+  "sha256": "7833a77b01e34d44a07f87ef6364ee4b0bc070813dfe9c3f85c9380447dfac66",
+  "date": "2026-12-24T11:09:37.265Z",
   "apk": {
-    "url": "https://github.com/Aaradhya-Mishra/emberfall/releases/download/v0.3.2/Heliarch.apk",
+    "url": "https://github.com/Aaradhya-Mishra/emberfall/releases/download/v0.3.3/Heliarch.apk",
     "size": 109308100
   }
 };

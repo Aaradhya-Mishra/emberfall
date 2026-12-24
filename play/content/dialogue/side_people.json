@@ -1,0 +1,811 @@
+{
+ "cutscenes": [
+  {
+   "id": "sp_tamsin1_in",
+   "title": "Tamsin's first lamp",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "You're the one with the light! Good. I'm Tamsin. I light the lamps here."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "I did, anyway. Since the sun broke, they won't stay lit."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Stand with me at each one. Your light will catch. I know it."
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin1_out",
+   "title": "Tamsin's first lamp",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "It caught! Look at them go."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Mum always said one lit window tells people there's still somebody home."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Now there's a whole street of them.",
+     "effects": [
+      {
+       "set": {
+        "sc_tamsin": 1
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin2_in",
+   "title": "Mum's lantern",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "My mum kept the big lantern on the hill. The night the sun broke, it shattered."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "She went out to save the glass. She didn't come back."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "The pieces are still lying out there. I can't go alone. Will you look?"
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin2_out",
+   "title": "Mum's lantern",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "That's all of it. Every piece."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "I thought I'd cry. I think I will later."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Help me hang it up high, where she'd want it.",
+     "effects": [
+      {
+       "set": {
+        "sc_tamsin": 2
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin3_in",
+   "title": "The night watch",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "One lamp is left. The big beacon."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "If it burns, every village in the hills will see it. So will the raiders."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "They'll come to put it out. Stay with me until it takes?"
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin3_out",
+   "title": "The night watch",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "It's burning. It's really burning!"
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Somebody over the valley just lit theirs. And another one."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "I'm not an apprentice anymore, am I? Come and warm up here, any time.",
+     "effects": [
+      {
+       "set": {
+        "sc_tamsin": 3
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa1_in",
+   "title": "Herbs from the ash",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "Sit down, you're bleeding. No? Then you can make yourself useful."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I'm Sefa. I patch up whoever the war drops in front of me."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I've run out of everything. Some bitterleaf still grows in the ash. Find it."
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa1_out",
+   "title": "Herbs from the ash",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "Roots and all. You listened. Soldiers never listen."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I'll plant half of these. Things grow back if you let them."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "Even here.",
+     "effects": [
+      {
+       "set": {
+        "sc_sefa": 1
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa2_in",
+   "title": "The ones left behind",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "There are people still shut in the dugouts past the wire."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I hear them knocking at night. I can't break a door. You can."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "Bring them to me. I'll do the rest."
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa2_out",
+   "title": "The ones left behind",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "All of them breathing. That's a good day. I'd forgotten those."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "The old man says he owes you his boots. Please don't take his boots."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "We need roofs now. I'll get them started.",
+     "effects": [
+      {
+       "set": {
+        "sc_sefa": 2
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa3_in",
+   "title": "Keep the house",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "We built a house. A real one, with a door that shuts."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "Word got out. The raiders think a healer's house means full shelves."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I've got thirty people who can't run. Please hold the line."
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa3_out",
+   "title": "Keep the house",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "sefa",
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "They're gone. Not one of mine got a scratch."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I had a house like this once. I never thought I'd have the heart for another."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "There's always a bed here for you. Come in when you're hurt.",
+     "effects": [
+      {
+       "set": {
+        "sc_sefa": 3
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin1_in",
+   "title": "Good stone",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Forty one years I cut stone. Then Vex's men made me stop."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Augustin. I built the old bell gate that used to stand right here."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "I have one cart of good stone left, down the road. Walk it in for me."
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin1_out",
+   "title": "Good stone",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Not a chip on it. You walk a cart better than my sons did."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "They're soldiers now. I don't know where."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "So I'll put up something they can find their way home to.",
+     "effects": [
+      {
+       "set": {
+        "sc_augustin": 1
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin2_in",
+   "title": "Break their engines",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "You see those engines? Every stone I lay, they knock down."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "I'm too old to argue with a catapult."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "You argue with it. Loudly."
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin2_out",
+   "title": "Break their engines",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Ha! Listen to that. Quiet. Proper quiet, for building."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Keystone goes in last. Everyone thinks it's the big moment."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "It isn't. The big moment is when you take the props away, and it holds.",
+     "effects": [
+      {
+       "set": {
+        "sc_augustin": 2
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin3_in",
+   "title": "The bell tower",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "One thing missing. A gate like mine needs a bell."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "The watch stones remember how ours used to ring. I've gone too deaf to hear it."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Learn the song from them, and I'll tune her to it."
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin3_out",
+   "title": "The bell tower",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "augustin",
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "There she goes. Oh, that's her. That's the voice."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "If my boys are within ten miles, they heard that."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Take this. I made it for one of them. Better it goes to someone who'll use it.",
+     "effects": [
+      {
+       "set": {
+        "sc_augustin": 3
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin1_in",
+   "title": "A man from the other side",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "Don't swing. Please. Look, my sword's on the ground."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Corwin. I marched for Vex. I walked away three nights ago."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "My captain is hunting me. Help me, or hand me over. Your choice."
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin1_out",
+   "title": "A man from the other side",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "He taught me to hold a spear. I still wished you'd win."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Vex told us our world dies without your light. That part is true."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "He just never told us we'd have to watch yours die.",
+     "effects": [
+      {
+       "set": {
+        "sc_corwin": 1
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin2_in",
+   "title": "His old company",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "There were more of us who wanted to leave."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "The captain locked them up to starve. As a lesson."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "I know what you're thinking. They fought you. Get them out anyway?"
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin2_out",
+   "title": "His old company",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "They can't look at you. They're ashamed."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "We can't undo what we carried the torches for."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "But we can stand watch. Sleep, if you need to. We've got the night.",
+     "effects": [
+      {
+       "set": {
+        "sc_corwin": 2
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin3_in",
+   "title": "A seed from home",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "I carried a seed from my world. It only opens near living fire."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "If it takes, something of my home lives, even if Vex's plan fails."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Carry the fire for me? My hands shake."
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin3_out",
+   "title": "A seed from home",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "corwin",
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "It opened. Look at that colour. I'd started to think I dreamed it."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "So. The war isn't over, and I did march for him. You decide."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Do I stay here, or do you want me gone?",
+     "choices": [
+      {
+       "label": "Stay. Help us rebuild.",
+       "effects": [
+        {
+         "set": {
+          "sc_corwin_end": "stay"
+         }
+        }
+       ],
+       "goto": "stay"
+      },
+      {
+       "label": "Go home. Take your people.",
+       "effects": [
+        {
+         "set": {
+          "sc_corwin_end": "go"
+         }
+        }
+       ],
+       "goto": "go"
+      }
+     ]
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Stay. Nobody's said that word to me in a long while.",
+     "id": "stay"
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Then I'll plant the rest. All of them.",
+     "goto": "fin"
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "That's fair. It's more mercy than we showed.",
+     "id": "go"
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "We'll leave the tree. So you know we weren't all his.",
+     "goto": "fin"
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Whatever comes at the last castle, I hope you walk out of it.",
+     "id": "fin",
+     "effects": [
+      {
+       "set": {
+        "sc_corwin": 3
+       }
+      }
+     ],
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "sp_reunion_in",
+   "title": "Everyone came",
+   "skippable": true,
+   "letterbox": true,
+   "nostage": true,
+   "person": "tamsin",
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "You didn't think we'd let you go up there in the dark? I brought lamps. All of them.",
+     "person": "tamsin"
+    },
+    {
+     "speaker": "SEFA",
+     "text": "I brought bandages. Try not to need them.",
+     "person": "sefa"
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "I brought a hammer. Don't ask me what for. I'll know when I see it.",
+     "person": "augustin"
+    },
+    {
+     "branch": [
+      {
+       "when": {
+        "flag": "sc_corwin_end",
+        "is": "go"
+       },
+       "goto": "back"
+      }
+     ]
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "I know a way his guards walk. I'll tell you every step.",
+     "person": "corwin",
+     "goto": "last"
+    },
+    {
+     "id": "back",
+     "speaker": "CORWIN",
+     "person": "corwin",
+     "text": "You sent me home. I came back anyway. I know a way his guards walk.",
+     "goto": "last"
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "You lit the first one for us. Go on. We'll keep these burning till you're back.",
+     "person": "tamsin",
+     "id": "last",
+     "effects": [
+      {
+       "set": {
+        "sc_reunion": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sp_idle_tamsin",
+   "nostage": true,
+   "steps": [
+    {
+     "speaker": "TAMSIN",
+     "text": "The lamps want lighting. So do I, a bit."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Still burning. I check every hour."
+    },
+    {
+     "speaker": "TAMSIN",
+     "text": "Mum would have liked you. She liked people who turn up."
+    }
+   ]
+  },
+  {
+   "id": "sp_idle_sefa",
+   "nostage": true,
+   "steps": [
+    {
+     "speaker": "SEFA",
+     "text": "Drink some water. Healer's orders."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "Twelve went home walking today."
+    },
+    {
+     "speaker": "SEFA",
+     "text": "You look tired. Sit a minute. The war can wait a minute."
+    }
+   ]
+  },
+  {
+   "id": "sp_idle_augustin",
+   "nostage": true,
+   "steps": [
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Measure twice. Then measure once more, at my age."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Hear her ring at sunrise. Well. When we get one."
+    },
+    {
+     "speaker": "AUGUSTIN",
+     "text": "Still no word from the boys. The bell keeps asking."
+    }
+   ]
+  },
+  {
+   "id": "sp_idle_corwin",
+   "nostage": true,
+   "steps": [
+    {
+     "speaker": "CORWIN",
+     "text": "I'm not used to being looked at without hate."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Quiet night. I'll take it."
+    },
+    {
+     "speaker": "CORWIN",
+     "text": "Vex believes he's saving us. That's what makes him hard to stop."
+    }
+   ]
+  }
+ ]
+}

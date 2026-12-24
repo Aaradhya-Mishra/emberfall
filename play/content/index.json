@@ -13,13 +13,15 @@
   "flags": "flags.json",
   "quests": [
    "quests/story.json",
-   "quests/endless.json"
+   "quests/endless.json",
+   "quests/side_people.json"
   ],
   "dialogue": [
    "dialogue/story.json",
    "dialogue/journey.json",
    "dialogue/intros.json",
-   "dialogue/endings.json"
+   "dialogue/endings.json",
+   "dialogue/side_people.json"
   ],
   "loop": "loop.json"
  },

@@ -9,7 +9,7 @@
   {
    "id": "dash",
    "name": "Dash",
-   "desc": "Unlock the dash. Press {key:dash}.",
+   "desc": "Your dodge carries you much further. Press {key:dash}.",
    "minLevel": 2,
    "cost": 1,
    "mods": {

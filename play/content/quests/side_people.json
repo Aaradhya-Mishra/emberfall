@@ -1,0 +1,741 @@
+{
+ "quests": [
+  {
+   "id": "sp_tamsin1",
+   "title": "Tamsin's first lamp",
+   "act": 1,
+   "kind": "side",
+   "giver": "sc_tamsin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "change": "Lamps burn along the village street.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_tamsin1_in",
+     "text": "Listen to Tamsin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_tamsin",
+     "how": "Follow the gold marker.",
+     "job": "lamps",
+     "text": "Light the village lamps.",
+     "count": 3,
+     "title": "Tamsin's lamps"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_tamsin",
+     "text": "Go back to Tamsin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_tamsin1_out",
+     "text": "Listen to Tamsin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    },
+    {
+     "grant": "salvage",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin2",
+   "title": "Mum's lantern",
+   "act": 1,
+   "kind": "side",
+   "giver": "sc_tamsin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 1
+     },
+     {
+      "quest": "sp_tamsin1",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "Her mother's lantern hangs over the village again.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_tamsin2_in",
+     "text": "Listen to Tamsin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_tamsin",
+     "how": "Follow the gold marker.",
+     "job": "search",
+     "text": "Find the pieces of the big lantern.",
+     "count": 4,
+     "what": "Glass",
+     "title": "Mum's lantern"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_tamsin",
+     "text": "Go back to Tamsin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_tamsin2_out",
+     "text": "Listen to Tamsin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    },
+    {
+     "grant": "salvage",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "id": "sp_tamsin3",
+   "title": "The night watch",
+   "act": 1,
+   "kind": "side",
+   "giver": "sc_tamsin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 1
+     },
+     {
+      "quest": "sp_tamsin2",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "The great beacon burns. Standing by it heals you.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_tamsin3_in",
+     "text": "Listen to Tamsin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_tamsin",
+     "how": "Follow the gold marker.",
+     "job": "waves",
+     "text": "Guard the beacon.",
+     "count": 3,
+     "title": "The night watch"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_tamsin",
+     "text": "Go back to Tamsin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_tamsin3_out",
+     "text": "Listen to Tamsin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    },
+    {
+     "grant": "salvage",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa1",
+   "title": "Herbs from the ash",
+   "act": 2,
+   "kind": "side",
+   "giver": "sc_sefa",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "change": "A healing garden grows in the Siege Fields.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_sefa1_in",
+     "text": "Listen to Sefa."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_sefa",
+     "how": "Follow the gold marker.",
+     "job": "search",
+     "text": "Find bitterleaf in the ash.",
+     "count": 5,
+     "what": "Bitterleaf",
+     "title": "Herbs from the ash"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_sefa",
+     "text": "Go back to Sefa."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_sefa1_out",
+     "text": "Listen to Sefa."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    },
+    {
+     "grant": "salvage",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa2",
+   "title": "The ones left behind",
+   "act": 2,
+   "kind": "side",
+   "giver": "sc_sefa",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 2
+     },
+     {
+      "quest": "sp_sefa1",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "Healing tents stand, full of the people you saved.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_sefa2_in",
+     "text": "Listen to Sefa."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_sefa",
+     "how": "Follow the gold marker.",
+     "job": "rescue",
+     "text": "Free the people in the dugouts.",
+     "count": 3,
+     "title": "The ones left behind"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_sefa",
+     "text": "Go back to Sefa."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_sefa2_out",
+     "text": "Listen to Sefa."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    },
+    {
+     "grant": "salvage",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "id": "sp_sefa3",
+   "title": "Keep the house",
+   "act": 2,
+   "kind": "side",
+   "giver": "sc_sefa",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 2
+     },
+     {
+      "quest": "sp_sefa2",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "Sefa's house is standing. Come near it to heal.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_sefa3_in",
+     "text": "Listen to Sefa."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_sefa",
+     "how": "Follow the gold marker.",
+     "job": "waves",
+     "text": "Guard Sefa's house.",
+     "count": 4,
+     "title": "Keep the house"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_sefa",
+     "text": "Go back to Sefa."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_sefa3_out",
+     "text": "Listen to Sefa."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    },
+    {
+     "grant": "salvage",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin1",
+   "title": "Good stone",
+   "act": 3,
+   "kind": "side",
+   "giver": "sc_augustin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "change": "Augustin raises the first half of the great arch.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_augustin1_in",
+     "text": "Listen to Augustin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_augustin",
+     "how": "Follow the gold marker.",
+     "job": "escort",
+     "text": "Bring the stone cart in.",
+     "title": "Good stone"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_augustin",
+     "text": "Go back to Augustin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_augustin1_out",
+     "text": "Listen to Augustin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    },
+    {
+     "grant": "salvage",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin2",
+   "title": "Break their engines",
+   "act": 3,
+   "kind": "side",
+   "giver": "sc_augustin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 3
+     },
+     {
+      "quest": "sp_augustin1",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "The great arch is finished.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_augustin2_in",
+     "text": "Listen to Augustin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_augustin",
+     "how": "Follow the gold marker.",
+     "job": "engines",
+     "text": "Break the catapults.",
+     "count": 2,
+     "title": "Break their engines"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_augustin",
+     "text": "Go back to Augustin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_augustin2_out",
+     "text": "Listen to Augustin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    },
+    {
+     "grant": "salvage",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "id": "sp_augustin3",
+   "title": "The bell tower",
+   "act": 3,
+   "kind": "side",
+   "giver": "sc_augustin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 3
+     },
+     {
+      "quest": "sp_augustin2",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "The bell tower rings over the Forge Bastion.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_augustin3_in",
+     "text": "Listen to Augustin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_augustin",
+     "how": "Follow the gold marker.",
+     "job": "bells",
+     "text": "Learn the bell song from the stones.",
+     "count": 2,
+     "title": "The bell tower"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_augustin",
+     "text": "Go back to Augustin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_augustin3_out",
+     "text": "Listen to Augustin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    },
+    {
+     "grant": "salvage",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin1",
+   "title": "A man from the other side",
+   "act": 4,
+   "kind": "side",
+   "giver": "sc_corwin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "change": "Corwin makes camp among the Spires.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_corwin1_in",
+     "text": "Listen to Corwin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_corwin",
+     "how": "Follow the gold marker.",
+     "job": "duel",
+     "text": "Beat Corwin's captain.",
+     "name": "Vex's Captain",
+     "title": "The deserter"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_corwin",
+     "text": "Go back to Corwin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_corwin1_out",
+     "text": "Listen to Corwin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    },
+    {
+     "grant": "salvage",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin2",
+   "title": "His old company",
+   "act": 4,
+   "kind": "side",
+   "giver": "sc_corwin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 4
+     },
+     {
+      "quest": "sp_corwin1",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "Corwin's company keeps watch at his fire.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_corwin2_in",
+     "text": "Listen to Corwin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_corwin",
+     "how": "Follow the gold marker.",
+     "job": "rescue",
+     "text": "Free Corwin's company.",
+     "count": 3,
+     "title": "His old company"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_corwin",
+     "text": "Go back to Corwin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_corwin2_out",
+     "text": "Listen to Corwin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    },
+    {
+     "grant": "salvage",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "id": "sp_corwin3",
+   "title": "A seed from home",
+   "act": 4,
+   "kind": "side",
+   "giver": "sc_corwin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 4
+     },
+     {
+      "quest": "sp_corwin2",
+      "state": "complete"
+     }
+    ]
+   },
+   "change": "A tree from another world grows in the Spires.",
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_corwin3_in",
+     "text": "Listen to Corwin."
+    },
+    {
+     "id": "s2",
+     "type": "job",
+     "target": "sc_corwin",
+     "how": "Follow the gold marker.",
+     "job": "carry",
+     "text": "Carry fire to the seed lamps.",
+     "count": 3,
+     "title": "A seed from home"
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "sc_corwin",
+     "text": "Go back to Corwin."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "sp_corwin3_out",
+     "text": "Listen to Corwin."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    },
+    {
+     "grant": "salvage",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "id": "sp_reunion",
+   "title": "Everyone came",
+   "act": 9,
+   "kind": "side",
+   "giver": "sc_tamsin",
+   "requires": {
+    "all": [
+     {
+      "flag": "act",
+      "gte": 9
+     },
+     {
+      "quest": "sp_tamsin3",
+      "state": "complete"
+     },
+     {
+      "quest": "sp_sefa3",
+      "state": "complete"
+     },
+     {
+      "quest": "sp_augustin3",
+      "state": "complete"
+     },
+     {
+      "quest": "sp_corwin3",
+      "state": "complete"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "sp_reunion_in",
+     "text": "Listen to your friends."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 400
+    }
+   ]
+  }
+ ]
+}
