@@ -1,0 +1,341 @@
+{
+ "quests": [
+  {
+   "id": "q101",
+   "title": "Get to the Gatehouse",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": null,
+   "steps": [
+    {
+     "id": "s1",
+     "type": "cutscene",
+     "target": "cs_01"
+    },
+    {
+     "id": "s2",
+     "type": "goto",
+     "target": "loc_station9",
+     "text": "Go to the Gatehouse."
+    }
+   ],
+   "est_minutes": 8,
+   "on_complete": [
+    {
+     "xp": 60
+    }
+   ]
+  },
+  {
+   "id": "q102",
+   "title": "Meet Brannoch",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q101",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "interact",
+     "target": "loc_station9",
+     "text": "Talk to Brannoch."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_station9"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 80
+    },
+    {
+     "unlock": "quest:sq_bell_seller"
+    }
+   ]
+  },
+  {
+   "id": "q103",
+   "title": "First fight",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q102",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_night_market",
+     "text": "Go to the War Camp."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_02"
+    },
+    {
+     "id": "s3",
+     "type": "combat",
+     "target": "enc_market_drones",
+     "text": "Beat the gargoyles."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 150
+    },
+    {
+     "set_flag": "vex_seen",
+     "value": true
+    },
+    {
+     "add": "pressure",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "id": "q104",
+   "title": "Close the rifts",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q103",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "incursion",
+     "text": "Close 2 rifts.",
+     "count": 2,
+     "template": "inc_fracture"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 200
+    },
+    {
+     "add_rep": "lanternside_council",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "id": "q105",
+   "title": "Meet Imre",
+   "act": 1,
+   "kind": "main",
+   "district": "foundry_row",
+   "requires": {
+    "quest": "q104",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_foundry_workshop",
+     "text": "Go to Imre's workshop."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_03"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 160
+    },
+    {
+     "add_bond": [
+      "brannoch",
+      "imre"
+     ],
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "q106",
+   "title": "Meet the war leader",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q105",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "interact",
+     "target": "loc_council_hall",
+     "text": "Talk to Marguerite Ostrow."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "d_council"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 120
+    },
+    {
+     "add_rep": "lanternside_council",
+     "amount": 15
+    }
+   ]
+  },
+  {
+   "id": "q107",
+   "title": "Stop Drusilla",
+   "act": 1,
+   "kind": "main",
+   "district": "foundry_row",
+   "requires": {
+    "quest": "q106",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_freight_yards",
+     "text": "Go to the Slag Yard."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_04"
+    },
+    {
+     "id": "s3",
+     "type": "boss",
+     "target": "boss_drusilla",
+     "text": "Beat Drusilla Kane."
+    },
+    {
+     "id": "s4",
+     "type": "cutscene",
+     "target": "cs_04b"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 400
+    },
+    {
+     "set_flag": "drusilla_encounter",
+     "value": 1
+    },
+    {
+     "add": "pressure",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "q108",
+   "title": "Help people",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q107",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "incursion",
+     "text": "Win 1 fight.",
+     "count": 1
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 250
+    },
+    {
+     "add": "morale",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "id": "q109",
+   "title": "Reach the gate",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q108",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_ferry",
+     "text": "Go to the Watchtower Outpost."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_05"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q110",
+   "title": "Go back to base",
+   "act": 1,
+   "kind": "main",
+   "district": "lanternside",
+   "requires": {
+    "quest": "q109",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_station9",
+     "text": "Go back to the Gatehouse."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_aftermath"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    },
+    {
+     "play": "cutscene:cs_phase2"
+    }
+   ]
+  }
+ ]
+}

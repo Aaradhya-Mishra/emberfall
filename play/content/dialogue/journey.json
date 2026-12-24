@@ -1,0 +1,1992 @@
+{
+ "_note": "New scenes of the long Black Sun campaign (89 missions). Every spoken line needs a voice clip: docs/audio_pipeline/build_voices.py.",
+ "cutscenes": [
+  {
+   "id": "js_doors",
+   "title": "Doors of Night",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_night_market",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the people.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "He locked our people in their own houses."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Beat the guards. Then stand at the door until it opens."
+    }
+   ]
+  },
+  {
+   "id": "js_lamps",
+   "title": "Light the Walls",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_council_hall",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Light the lamps.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The wall lamps are cold. In the dark, raiders just walk in."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Stand by each lamp until it burns. They will not like it."
+    }
+   ]
+  },
+  {
+   "id": "js_pit",
+   "title": "The Siege Pit",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_drydock",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the war machines.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "They are building war machines in our own pit."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Hit them until they fall apart. That is an order. A fun one."
+    }
+   ]
+  },
+  {
+   "id": "js_key",
+   "title": "The Old Key",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_ferry",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Repeat the song of the stones.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The Throne Hall is locked. The old watch stones know the key."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "It is a song. Watch which stone lights up. Then touch them in that order."
+    }
+   ]
+  },
+  {
+   "id": "js_x11",
+   "title": "The armory",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_bell_stall",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the stolen swords.",
+   "steps": [
+    {
+     "speaker": "ARMORER",
+     "text": "They stole every sword I had. Bring some back, and pick one for yourself."
+    }
+   ]
+  },
+  {
+   "id": "js_x12",
+   "title": "The watchtower",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_ferry",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hold the watchtower.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "From the tower we see everything. So they want it. So we keep it."
+    }
+   ]
+  },
+  {
+   "id": "js_x13",
+   "title": "Bread for the wall",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_harbor_clock",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring the bread cart home.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Soldiers fight better with bread. There is one cart left."
+    }
+   ]
+  },
+  {
+   "id": "js_x14",
+   "title": "The quiet square",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_council_hall",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the secret letters.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Somebody told Vex where our gates are. Find out who."
+    }
+   ]
+  },
+  {
+   "id": "js_road",
+   "title": "Out of the Gate",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_station9",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Walk to the village.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The road to the Forge runs through the Siege Fields."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "First, a village in the hills. A man called Bram lives there. He knows every path."
+    }
+   ]
+  },
+  {
+   "id": "js_bram",
+   "title": "Bram",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_refuge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Free the people.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "You brought light? Good. I forgot what my boots look like."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "My neighbors are locked in. Help them, and I will show you the mountains."
+    }
+   ]
+  },
+  {
+   "id": "js_wolves",
+   "title": "They Come at Night",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_refuge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hold the village.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "Fire means warm hands. It also means they can see us."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "Here they come. Stay by the bowl!"
+    }
+   ]
+  },
+  {
+   "id": "js_water",
+   "title": "The Broken Aqueduct",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_aqueduct",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the war machines.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "This bridge carried water to nine towns."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "Now it carries his catapults. Break them, please. Loudly."
+    }
+   ]
+  },
+  {
+   "id": "js_camp",
+   "title": "No Man's Land",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_camp",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Find the lost banners.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "My first army fell here. Eight hundred people."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Their banners are still in the mud. Bring them home for me."
+    }
+   ]
+  },
+  {
+   "id": "js_cart",
+   "title": "The Sun Cart",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_ridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring the sun cart home.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "See that cart? They are taking a piece of the sun to the Forge."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "So we take the cart. Walk next to it. It likes company."
+    }
+   ]
+  },
+  {
+   "id": "js_line",
+   "title": "Break the Line",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_gate",
+   "cast": [
+    "krag",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Break the catapults.",
+   "steps": [
+    {
+     "speaker": "KRAG",
+     "text": "Little light. I am Krag. I have never lost a siege."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Do not talk back. Just break his toys."
+    }
+   ]
+  },
+  {
+   "id": "js_krag",
+   "title": "Krag",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_camp",
+   "cast": [
+    "krag",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat Krag.",
+   "steps": [
+    {
+     "speaker": "KRAG",
+     "text": "You broke my line. Nobody breaks my line."
+    },
+    {
+     "speaker": "KRAG",
+     "text": "Boys! Bring the big hammer."
+    }
+   ]
+  },
+  {
+   "id": "js_krag2",
+   "title": "The Road Is Open",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_camp",
+   "cast": [
+    "krag",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk to the mine.",
+   "steps": [
+    {
+     "speaker": "KRAG",
+     "text": "So this is losing. I do not like it."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "The fields are free! Come. The old mine is the short way to the Forge."
+    }
+   ]
+  },
+  {
+   "id": "js_x21",
+   "title": "The hill lamps",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_refuge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Light the village lamps.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "Children first. They are afraid of the dark. So am I, a little."
+    }
+   ]
+  },
+  {
+   "id": "js_x22",
+   "title": "Under the arches",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_aqueduct",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring the hidden wagon home.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My cousin hid a wagon under the arches. He forgot to hide the wheels."
+    }
+   ]
+  },
+  {
+   "id": "js_x23",
+   "title": "The last prisoners",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_crater",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the people.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Krag keeps prisoners behind the crater. We do not leave people behind."
+    }
+   ]
+  },
+  {
+   "id": "js_x24",
+   "title": "The long ditch",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_ridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Take the ditch.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "They dug a ditch around the whole hill. I fell into it twice."
+    }
+   ]
+  },
+  {
+   "id": "js_x25",
+   "title": "Eight hundred candles",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_siege_gate",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Light the candles.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Eight hundred people. One candle each. Stand guard with me."
+    }
+   ]
+  },
+  {
+   "id": "js_mine",
+   "title": "Under the Hill",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_mine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the miners.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My brother works here. Worked. Works. We will see."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "The raiders are digging for old sunlight. The miners do not get paid."
+    }
+   ]
+  },
+  {
+   "id": "js_ore",
+   "title": "Sun in the Stone",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_mine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Bring the sun cart home.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My brother is fine! He says hello. He also says: take this cart."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "It is full of old sunlight. Do not let them have it."
+    }
+   ]
+  },
+  {
+   "id": "js_hammer",
+   "title": "The Good Hammer",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_foundry_workshop",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Find the hammer.",
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "I can fix your weapon. But I need my good hammer."
+    },
+    {
+     "speaker": "PILLAI",
+     "text": "They threw my tools all over the yard. Like children."
+    }
+   ]
+  },
+  {
+   "id": "js_pass",
+   "title": "The Mountain Fort",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_chain_lift",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Walk to the mountain fort.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "A fort in the pass sends them more men every hour."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Close it. Then nobody comes to help Drusilla."
+    }
+   ]
+  },
+  {
+   "id": "js_x31",
+   "title": "Fire in the pass",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_passfort",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Take the fort again.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "They came back to the fort. Rude. Throw them out again."
+    }
+   ]
+  },
+  {
+   "id": "js_x32",
+   "title": "The deep mine",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_mine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the mine beast.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My brother found something big down there. He is running now. We should not."
+    }
+   ]
+  },
+  {
+   "id": "js_x33",
+   "title": "Swords for everyone",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_chain_lift",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring the sword cart home.",
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "A cart of new swords leaves today. For them. I would like that to change."
+    }
+   ]
+  },
+  {
+   "id": "js_x34",
+   "title": "The bell that will not ring",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_bell_foundry",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring fire to the bell ovens.",
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "My best bell is full of coal. Clean it, and the whole Forge will hear us."
+    }
+   ]
+  },
+  {
+   "id": "js_x35",
+   "title": "Pay day",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_freight_yards",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the pay chests.",
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "Forty workers. No pay for a year. The money is in that yard."
+    }
+   ]
+  },
+  {
+   "id": "js_ice",
+   "title": "The Glacier",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_freight_yards",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Walk to the glacier.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The third Ember is up in the Spires. The way there is cold."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "Very cold. Keep moving. If you stop feeling your feet, keep moving more."
+    }
+   ]
+  },
+  {
+   "id": "js_hunters",
+   "title": "Tracks in the Snow",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_glacier",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the ice stalker.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "Something follows us. Big. It never leaves footprints."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "I do not like things that do not leave footprints."
+    }
+   ]
+  },
+  {
+   "id": "js_beacon",
+   "title": "The Highest Fire",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_beacon",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Bring fire to the beacon.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "When I was small, this fire told every town: we are still here."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "Let us tell them again."
+    }
+   ]
+  },
+  {
+   "id": "js_lens",
+   "title": "Stolen Starlight",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_fallen_tower",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the light traps.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Those big glass eyes catch every bit of light that is left."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "They feed something. I do not want to know what. Break them."
+    }
+   ]
+  },
+  {
+   "id": "js_heart",
+   "title": "What the Machine Eats",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_storm_court",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Beat Captain Sel.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "His name is Gorrow. He is not a man in armor. He is only armor."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "One captain holds the key that wakes him. Get it before she uses it."
+    }
+   ]
+  },
+  {
+   "id": "js_x41",
+   "title": "The frozen patrol",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_glacier",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the frozen patrol.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "A patrol of ours went into the ice nine days ago. I still wait for them."
+    }
+   ]
+  },
+  {
+   "id": "js_x42",
+   "title": "Eyes on the summit",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_beacon",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the glass eyes.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "Someone put a glass eye next to my fire. It stares. Break it."
+    }
+   ]
+  },
+  {
+   "id": "js_x43",
+   "title": "Storm in the court",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_storm_court",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hold this place.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "He sends everything he has now. That means he is worried. Good."
+    }
+   ]
+  },
+  {
+   "id": "js_x44",
+   "title": "The falling stairs",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_skybridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Reach them before the bridge falls.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The bridge will not stand much longer. Nor will the people on it."
+    }
+   ]
+  },
+  {
+   "id": "js_x45",
+   "title": "Steal the thunder",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_meridian",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the thunder jars.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Gorrow keeps thunder in jars. I want those jars."
+    }
+   ]
+  },
+  {
+   "id": "js_ropes",
+   "title": "The Rope Bridges",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_ropebridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring the sun cart across.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "Do not look down. I looked down once. In summer. I am still sad."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "Our friends sent a sun cart. Bring it across before they cut the ropes."
+    }
+   ]
+  },
+  {
+   "id": "js_shrine",
+   "title": "The Lake That Remembers",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lakeshrine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Repeat the song of the stones.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "You can hear us. Good. Most people only hear water."
+    },
+    {
+     "speaker": "THE CHOIR",
+     "text": "Play our song on the stones. We will show you what he took."
+    }
+   ]
+  },
+  {
+   "id": "js_shrine2",
+   "title": "A World With a Sun",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lakeshrine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Win Flares.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "We had a sun too. Green fields. Children. Bread."
+    },
+    {
+     "speaker": "THE CHOIR",
+     "text": "Then a king was hungry."
+    }
+   ]
+  },
+  {
+   "id": "js_chain",
+   "title": "Iron on the Song",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_low_well",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the chain pillars.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "Four pillars. Each one holds a part of our voice."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "I never thought I would say this. Go and help the ghosts."
+    }
+   ]
+  },
+  {
+   "id": "js_mirror",
+   "title": "The Last Verse",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_bone_steps",
+   "cast": [
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Hold the steps.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "He heard you. He pulls the chain tighter."
+    },
+    {
+     "speaker": "THE CHOIR",
+     "text": "We will fight you soon. We are sorry. It is not our choice."
+    }
+   ]
+  },
+  {
+   "id": "js_x51",
+   "title": "The bridge keeper",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_ropebridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the keeper's tools.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "The old bridge keeper lost his tools. And his house. And his temper."
+    }
+   ]
+  },
+  {
+   "id": "js_x52",
+   "title": "Drums on the lake",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lakeshrine",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Stop the drums.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "He sends drums to drown our song. Please. Make them stop."
+    }
+   ]
+  },
+  {
+   "id": "js_x53",
+   "title": "Lights for the lost",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_low_well",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Light the way for the lost.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "Many of us are still lost down here. They follow light. Any light."
+    }
+   ]
+  },
+  {
+   "id": "js_x54",
+   "title": "The bone steps",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_bone_steps",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the lost names.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "He took our names and hid them under the steps. Bring them back."
+    }
+   ]
+  },
+  {
+   "id": "js_x55",
+   "title": "A market for ghosts",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_hollow_market",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Catch the ghost sellers.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "He sells ghosts now? To whom? No. I do not want to know."
+    }
+   ]
+  },
+  {
+   "id": "js_lodge",
+   "title": "The Hunters",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lodge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the hunters.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "Hands where I can see them! Oh. You glow. You are the good one."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "I am Maren. The wood is eating my friends. Not a joke. I wish it was."
+    }
+   ]
+  },
+  {
+   "id": "js_snow",
+   "title": "The Mountain Falls",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_avalanche",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Outrun the snow.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "They put powder under the snow. One bang, and the mountain comes down."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "So run first. Then break the powder."
+    }
+   ]
+  },
+  {
+   "id": "js_wood",
+   "title": "Into the Grove",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_root_gate",
+   "cast": [
+    "thorn",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Break the dark hearts.",
+   "steps": [
+    {
+     "speaker": "MOTHER THORN",
+     "text": "Little sun. My children are so thirsty."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "That is her. Mother Thorn. She was the forest. Then he gave her a taste of sunlight."
+    }
+   ]
+  },
+  {
+   "id": "js_moths",
+   "title": "The Light Moths",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_moth_glade",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Find the moths.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "Moths carry seeds of light. They only land where it is safe."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "So make it safe. Then look for them. Quietly."
+    }
+   ]
+  },
+  {
+   "id": "js_stars",
+   "title": "The Old Observatory",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_observatory",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Bring fire to the telescope.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "My father watched the sky here. Every night. He wrote it all down."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "He wrote: the sun does not die. It hides. I did not believe him."
+    }
+   ]
+  },
+  {
+   "id": "js_thorn",
+   "title": "Mother Thorn",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_root_gate",
+   "cast": [
+    "thorn",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat Mother Thorn.",
+   "steps": [
+    {
+     "speaker": "MOTHER THORN",
+     "text": "You burned my hearts. I will grow a new one. From yours."
+    }
+   ]
+  },
+  {
+   "id": "js_thorn2",
+   "title": "Rain",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_root_gate",
+   "cast": [
+    "thorn",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Go to Quiet Lake.",
+   "steps": [
+    {
+     "speaker": "MOTHER THORN",
+     "text": "Oh. It is raining. I had forgotten rain."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Drusilla is at Quiet Lake. Alone. Go and talk to her."
+    }
+   ]
+  },
+  {
+   "id": "js_x61",
+   "title": "The last hunt",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lodge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Be the bait.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "The hunters set a trap. They need bait. I said you would love to."
+    }
+   ]
+  },
+  {
+   "id": "js_x62",
+   "title": "Under the snow",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_avalanche",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the people under the snow.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "There are huts under that snow. And people in them. Dig fast."
+    }
+   ]
+  },
+  {
+   "id": "js_x63",
+   "title": "Seeds",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_observatory",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the seeds.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "If she falls, the wood needs seeds. My father kept a box. Kept. Past tense."
+    }
+   ]
+  },
+  {
+   "id": "js_x64",
+   "title": "The lake has teeth",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_quiet_lake",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the lake beast.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "The fish are gone. Something ate them. It is still hungry."
+    }
+   ]
+  },
+  {
+   "id": "js_x65",
+   "title": "Moth fire",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_moth_glade",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the root hearts.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "Her roots drink from here. The moths showed me. Burn them out."
+    }
+   ]
+  },
+  {
+   "id": "js_monks",
+   "title": "The Silent House",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_quiet_lake",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Walk to the monastery.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The coast is closed. A wall of black glass, right across the road."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "The monks in the mountains know how to open it. If they will talk."
+    }
+   ]
+  },
+  {
+   "id": "js_monks2",
+   "title": "One Word a Year",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_monastery",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Repeat the song of the stones.",
+   "steps": [
+    {
+     "text": "The oldest monk speaks one word a year. This year he picks: stones."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "Wow. Helpful."
+    }
+   ]
+  },
+  {
+   "id": "js_crater",
+   "title": "The Lake in the Crater",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_crater",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the lake demon.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "A star fell here once. The water never froze since."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "Something lives in it now. It has too many knees."
+    }
+   ]
+  },
+  {
+   "id": "js_circle",
+   "title": "The Choirstone",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_choirstone",
+   "cast": [
+    "keeper",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Break the idols.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "Who walks on my floor?"
+    },
+    {
+     "speaker": "THE KEEPER",
+     "text": "I am the Keeper. I keep the door. The king asked nicely. You did not."
+    }
+   ]
+  },
+  {
+   "id": "js_trial1",
+   "title": "Trial of Feet",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_star_steps",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Run through the rings of light.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "Three trials. Win them, and I will open the door."
+    },
+    {
+     "speaker": "THE KEEPER",
+     "text": "The first trial is for your feet."
+    }
+   ]
+  },
+  {
+   "id": "js_trial2",
+   "title": "Trial of Ears",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_old_camp",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Repeat the song of the stones.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "Hm. Good feet."
+    },
+    {
+     "speaker": "THE KEEPER",
+     "text": "The second trial is for your ears. The song is long. I wrote it myself."
+    }
+   ]
+  },
+  {
+   "id": "js_trial3",
+   "title": "Trial of Hands",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_echo_field",
+   "cast": [
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat the champions.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "The third trial is for your hands. I have two students."
+    },
+    {
+     "speaker": "THE KEEPER",
+     "text": "They are very excited to meet you."
+    }
+   ]
+  },
+  {
+   "id": "js_keeper",
+   "title": "The Keeper",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_choirstone",
+   "cast": [
+    "keeper",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat the Keeper.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "You won all three. So I must open the door."
+    },
+    {
+     "speaker": "THE KEEPER",
+     "text": "But the king pays me to say no. This is awkward."
+    }
+   ]
+  },
+  {
+   "id": "js_keeper2",
+   "title": "The Door",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_choirstone",
+   "cast": [
+    "keeper",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk into the Sun Gate.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "Fine. The door is open. Tell the sea I said hello."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "I will meet you at the coast. I have a friend to visit first."
+    }
+   ]
+  },
+  {
+   "id": "js_x71",
+   "title": "The monks' tea",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_monastery",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Get the tea back.",
+   "steps": [
+    {
+     "text": "The oldest monk points at an empty tea pot. Then at the raiders. His meaning is clear."
+    }
+   ]
+  },
+  {
+   "id": "js_x72",
+   "title": "Star fall",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_crater",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the star pieces.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "Pieces of the star are all over the shore. The Keeper pays well for them. We could use a favor."
+    }
+   ]
+  },
+  {
+   "id": "js_x73",
+   "title": "The bully",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_old_camp",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Beat the third student.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "My third student is not like the others. I would not mind if you were a little rough."
+    }
+   ]
+  },
+  {
+   "id": "js_x74",
+   "title": "The echo thief",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_echo_field",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Catch the echo thief.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "A thief stole the last word of my song. I cannot finish it. Most annoying."
+    }
+   ]
+  },
+  {
+   "id": "js_x75",
+   "title": "A thousand steps",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_star_steps",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Climb the thousand steps.",
+   "steps": [
+    {
+     "speaker": "THE KEEPER",
+     "text": "My first student never climbed all the steps. He took a horse. Do not take a horse."
+    }
+   ]
+  },
+  {
+   "id": "js_caves",
+   "title": "The Sea Caves",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_seacaves",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Bring fire into the caves.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "My boat is in there. So are about two hundred raiders."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "I really like that boat."
+    }
+   ]
+  },
+  {
+   "id": "js_light",
+   "title": "The Lighthouse",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lighthouse",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Light the lighthouse.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "I kept this light for eleven years. Never missed a night."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "Then the sun went out, and I ran. Help me go back up."
+    }
+   ]
+  },
+  {
+   "id": "js_beach",
+   "title": "The Wrecks",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_wreck_beach",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the sailors.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "All these ships came to help us. None got through."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "Some of the crews may still be alive. Hurry."
+    }
+   ]
+  },
+  {
+   "id": "js_market",
+   "title": "The Salt Market",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_salt_market",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the tide witch.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "The Regent sent a hunter after me. The Tide Witch."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "I taught her. So hit her left side. She never guards it."
+    }
+   ]
+  },
+  {
+   "id": "js_archive",
+   "title": "The King's Diary",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_venn_archive",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Find the pages.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "He writes a diary. He always did. The pages are here somewhere."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "I want to read it with my own eyes."
+    }
+   ]
+  },
+  {
+   "id": "js_archive2",
+   "title": "One Bite",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_venn_archive",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Hold the archive.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "It says: only one bite. Then: only one more."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "That is the whole book."
+    }
+   ]
+  },
+  {
+   "id": "js_x81",
+   "title": "The boat",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_seacaves",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find sails and rope.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "The boat floats! Mostly. Now we need sails, rope, and luck."
+    }
+   ]
+  },
+  {
+   "id": "js_x82",
+   "title": "The night ship",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_lighthouse",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Defend the lighthouse.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "A black ship is coming. When it sees our light, it will be very angry."
+    }
+   ]
+  },
+  {
+   "id": "js_x83",
+   "title": "Salt and iron",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_salt_market",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the harpoon guns.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "My old company guards the market. I will talk to half of them. You take the other half."
+    }
+   ]
+  },
+  {
+   "id": "js_x84",
+   "title": "The wrecks",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_wreck_beach",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Free the old crew.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "My old crew is in one of these wrecks. I can hear Tom singing. Badly."
+    }
+   ]
+  },
+  {
+   "id": "js_x85",
+   "title": "Burn the books",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_venn_archive",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Find the contracts.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "My contract is in there. With my name on it. In very small print."
+    }
+   ]
+  },
+  {
+   "id": "js_war",
+   "title": "Everyone",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_warroad",
+   "cast": [
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Hold the war road.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Look behind you."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "The village came. All of it. Even the goat."
+    },
+    {
+     "speaker": "MAREN",
+     "text": "My sailors too. We will hold the road. You go and get him."
+    }
+   ]
+  },
+  {
+   "id": "js_bones",
+   "title": "The Dragon Bones",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_dragonbone",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Hunt the Night Beast.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My grandmother said this dragon tried to eat the sun."
+    },
+    {
+     "speaker": "BRAM",
+     "text": "It choked. There is a lesson there. For somebody."
+    }
+   ]
+  },
+  {
+   "id": "js_gate",
+   "title": "The Black Gate",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_black_gate",
+   "cast": [
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Light the way.",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "I can feel them from here. All five. So warm."
+    },
+    {
+     "speaker": "VEX",
+     "text": "Come in, come in. The door was never locked."
+    }
+   ]
+  },
+  {
+   "id": "js_guard",
+   "title": "Three Captains",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_victory_road",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Beat the three captains.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "Three captains are left. I ate dinner with them for years."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "They are not bad people. They are just very wrong."
+    }
+   ]
+  },
+  {
+   "id": "js_dark",
+   "title": "The Longest Night",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_victory_road",
+   "cast": [
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Bring the last fires.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Whatever happens in there. You already did what nobody could."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Now go and be annoying one more time."
+    }
+   ]
+  },
+  {
+   "id": "js_x91",
+   "title": "The road behind us",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_warroad",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Save the goat.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "They try to go around us. Through my goat. Nobody goes through my goat."
+    }
+   ]
+  },
+  {
+   "id": "js_x92",
+   "title": "Teeth of the dragon",
+   "skippable": true,
+   "letterbox": true,
+   "place": "wild_dragonbone",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Break the last machines.",
+   "steps": [
+    {
+     "speaker": "MAREN",
+     "text": "His last machines hide between the ribs. My sailors call it a bad mouth."
+    }
+   ]
+  },
+  {
+   "id": "js_x93",
+   "title": "The empty seats",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_beast_pens",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the arena beast.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "He filled this arena with soldiers, so he would not be alone. Let us send them home."
+    }
+   ]
+  },
+  {
+   "id": "js_x94",
+   "title": "The victory road",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_victory_road",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Take the road.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "He built this road for his own parade. Let us walk it first."
+    }
+   ]
+  },
+  {
+   "id": "js_x95",
+   "title": "The last cage",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_beast_pens",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Hunt the keeper of the keys.",
+   "steps": [
+    {
+     "speaker": "BRAM",
+     "text": "My brother is in the last cage. I should have said it before. I am sorry."
+    }
+   ]
+  }
+ ]
+}

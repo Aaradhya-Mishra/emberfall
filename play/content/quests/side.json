@@ -1,0 +1,77 @@
+{
+ "quests": [
+  {
+   "id": "sq_bell_seller",
+   "title": "Help the armorer",
+   "act": 1,
+   "kind": "side",
+   "district": "lanternside",
+   "requires": null,
+   "steps": [
+    {
+     "id": "s1",
+     "type": "interact",
+     "target": "loc_bell_stall",
+     "text": "Talk to the armorer."
+    },
+    {
+     "id": "s2",
+     "type": "collect",
+     "target": "echo",
+     "text": "Find 2 Echoes.",
+     "count": 2
+    },
+    {
+     "id": "s3",
+     "type": "interact",
+     "target": "loc_bell_stall",
+     "text": "Give them to the armorer."
+    }
+   ],
+   "giver": "loc_bell_stall",
+   "on_complete": [
+    {
+     "xp": 120
+    },
+    {
+     "add_rep": "lanternside_council",
+     "amount": 5
+    },
+    {
+     "grant": "salvage",
+     "amount": 30
+    }
+   ],
+   "rewards": {
+    "echoes": 1
+   }
+  },
+  {
+   "id": "sq_patrol",
+   "title": "Wall patrol",
+   "act": 1,
+   "kind": "activity",
+   "district": "lanternside",
+   "requires": null,
+   "steps": [
+    {
+     "id": "s1",
+     "type": "incursion",
+     "text": "Win 3 fights.",
+     "count": 3
+    }
+   ],
+   "auto": true,
+   "repeatable": true,
+   "on_complete": [
+    {
+     "xp": 180
+    },
+    {
+     "grant": "salvage",
+     "amount": 25
+    }
+   ]
+  }
+ ]
+}

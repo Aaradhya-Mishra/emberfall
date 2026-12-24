@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "title": "HELIARCH",
+ "files": {
+  "campaign": "campaign.json",
+  "districts": "districts.json",
+  "roster": "roster.json",
+  "progression": "progression.json",
+  "enemies": "enemies.json",
+  "incursions": "incursions.json",
+  "endings": "endings.json",
+  "factions": "factions.json",
+  "flags": "flags.json",
+  "quests": [
+   "quests/story.json",
+   "quests/endless.json"
+  ],
+  "dialogue": [
+   "dialogue/story.json",
+   "dialogue/journey.json",
+   "dialogue/intros.json",
+   "dialogue/endings.json"
+  ],
+  "loop": "loop.json"
+ },
+ "_note": "Add new quest/dialogue files to the arrays above. Missing files are skipped with a console warning.",
+ "subtitle": "Vex broke the sun. Take back the five Embers."
+}

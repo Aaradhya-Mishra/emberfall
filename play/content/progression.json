@@ -1,0 +1,187 @@
+{
+ "xp": {
+  "base": 90,
+  "exp": 1.5,
+  "maxLevel": 40
+ },
+ "pointsPerLevel": 1,
+ "abilities": [
+  {
+   "id": "dash",
+   "name": "Dash",
+   "desc": "Unlock the dash. Press {key:dash}.",
+   "minLevel": 2,
+   "cost": 1,
+   "mods": {
+    "canDash": {
+     "add": 1
+    }
+   }
+  },
+  {
+   "id": "tough",
+   "name": "Hardened",
+   "desc": "+20% max health.",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "hp": {
+     "mul": 1.2
+    }
+   }
+  },
+  {
+   "id": "overcharge",
+   "name": "Overcharge",
+   "desc": "+25% energy and faster regen.",
+   "minLevel": 4,
+   "cost": 1,
+   "mods": {
+    "energy": {
+     "mul": 1.25
+    },
+    "regen": {
+     "mul": 1.3
+    }
+   }
+  },
+  {
+   "id": "heavy_hands",
+   "name": "Heavy Hands",
+   "desc": "+25% strike damage.",
+   "minLevel": 5,
+   "cost": 1,
+   "mods": {
+    "strikeDmg": {
+     "mul": 1.25
+    }
+   }
+  },
+  {
+   "id": "long_dash",
+   "name": "Long Dash",
+   "desc": "Dash further, shorter cooldown.",
+   "minLevel": 6,
+   "cost": 2,
+   "mods": {
+    "dashDist": {
+     "mul": 1.35
+    },
+    "dashCd": {
+     "mul": 0.75
+    }
+   },
+   "requires": [
+    "dash"
+   ]
+  },
+  {
+   "id": "amplifier",
+   "name": "Amplifier",
+   "desc": "+30% blast damage.",
+   "minLevel": 7,
+   "cost": 2,
+   "mods": {
+    "blastDmg": {
+     "mul": 1.3
+    }
+   }
+  },
+  {
+   "id": "second_wind",
+   "name": "Second Wind",
+   "desc": "Regenerate health out of combat.",
+   "minLevel": 8,
+   "cost": 2,
+   "mods": {
+    "hpRegen": {
+     "add": 2
+    }
+   }
+  },
+  {
+   "id": "juno_storm",
+   "name": "Storm Surge",
+   "desc": "Juno: blasts hit harder and cost less.",
+   "hero": "juno",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "blastDmg": {
+     "mul": 1.2
+    },
+    "blastCost": {
+     "mul": 0.8
+    }
+   }
+  },
+  {
+   "id": "imre_rig",
+   "name": "Rig Plating",
+   "desc": "Imre: +25% max health, slower damage taken.",
+   "hero": "imre",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "hp": {
+     "mul": 1.25
+    }
+   }
+  },
+  {
+   "id": "ana_updraft",
+   "name": "Updraft",
+   "desc": "Ana: flight costs less energy.",
+   "hero": "ana",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "flyCost": {
+     "mul": 0.6
+    }
+   }
+  },
+  {
+   "id": "bran_quake",
+   "name": "Aftershock",
+   "desc": "Brannoch: strikes hit a wider arc.",
+   "hero": "brannoch",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "strikeRange": {
+     "mul": 1.35
+    }
+   }
+  },
+  {
+   "id": "sable_slip",
+   "name": "Shadow Slip",
+   "desc": "Iwa: dash has no cooldown penalty.",
+   "hero": "sable",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "dashCd": {
+     "mul": 0.5
+    }
+   }
+  },
+  {
+   "id": "echo_well",
+   "name": "Gravity Well",
+   "desc": "Tomas: blasts are faster and bigger.",
+   "hero": "echo",
+   "minLevel": 3,
+   "cost": 1,
+   "mods": {
+    "blastSpeed": {
+     "mul": 1.3
+    },
+    "blastSize": {
+     "mul": 1.5
+    }
+   }
+  }
+ ]
+}

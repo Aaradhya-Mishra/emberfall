@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>HELIARCH</title>
+<style>html,body{color:#dfe8ff;touch-action:none;-webkit-user-select:none;user-select:none;background:#05060a;height:100%;margin:0;font-family:system-ui,sans-serif;overflow:hidden}canvas{display:block}#boot{z-index:100;background:radial-gradient(circle at 50% 40%,#1a1230,#05060a 70%);flex-direction:column;justify-content:center;align-items:center;gap:14px;transition:opacity .8s;display:flex;position:fixed;inset:0}#boot.done{opacity:0;pointer-events:none}#boot h1{letter-spacing:.35em;text-shadow:0 0 28px #f84;margin:0;font-size:clamp(28px,6vw,60px);font-weight:200}#boot .bar{background:#ffffff1a;width:min(320px,70vw);height:3px}#boot .bar i{background:linear-gradient(90deg,#f62,#fc6);width:3%;height:100%;transition:width .3s;display:block}#boot p{opacity:.6;letter-spacing:.12em;margin:0;font-size:13px}</style>
+  <script type="module" crossorigin src="./assets/index-Bm4Ffg9O.js"></script>
+</head><body>
+<div id="boot"><h1>HELIARCH</h1><div class="bar"><i></i></div><p id="bootmsg">Starting</p><p id="bootnet"></p></div>
+<script>/* in a browser the game has to download first: show that it is moving */
+if(/^https?:$/.test(location.protocol)&&window.PerformanceObserver){let n=0;const el=document.getElementById('bootnet'),o=new PerformanceObserver(l=>{for(const e of l.getEntries())n+=e.encodedBodySize||0;const b=document.getElementById('boot');if(!b||b.classList.contains('done'))return o.disconnect();el.textContent='Loaded '+Math.round(n/1048576)+' MB (the first visit takes a few minutes on slow internet)'});o.observe({type:'resource',buffered:true})}</script>
+<div id="ui"></div></body></html>

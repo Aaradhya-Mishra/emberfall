@@ -1,0 +1,6599 @@
+{
+ "quests": [
+  {
+   "id": "q101",
+   "title": "The sun went out",
+   "act": 1,
+   "kind": "main",
+   "requires": null,
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "cs_01",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "loc_station9",
+     "text": "Go to the Gatehouse.",
+     "how": "Follow the gold marker. Hold {key:sprint} to run.",
+     "id": "s2"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_station9",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "q102",
+   "title": "First light",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q101",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 3,
+     "text": "Win Flares.",
+     "toward": "loc_night_market",
+     "id": "s1"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "q103",
+   "title": "Save the War Camp",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q102",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_night_market",
+     "text": "Go to the War Camp.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_02",
+     "id": "s2"
+    },
+    {
+     "type": "combat",
+     "target": "enc_market_drones",
+     "text": "Beat the raiders.",
+     "how": "Shoot the gargoyles with {key:blast}.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_night_market",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Sergeant Hask",
+     "foe": "raider",
+     "hp": 0.7,
+     "done": "SERGEANT DOWN",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_doors",
+   "title": "Doors of night",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q103",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_doors",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_harbor_clock",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_council_hall",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_lamps",
+   "title": "Light the walls",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_doors",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_lamps",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_council_hall",
+     "text": "Light the lamps.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_council_hall",
+     "short": "Thief",
+     "text": "Catch the thief.",
+     "how": "Follow the gold marker.",
+     "name": "Lamp Thief",
+     "title": "Catch the thief",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_drydock",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_pit",
+   "title": "The Siege Pit",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_lamps",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_pit",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_drydock",
+     "text": "Break the war machines.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "hp": 0.55,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_drydock",
+     "text": "Hold the pit.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_song",
+   "title": "The old key",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_pit",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_key",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_ferry",
+     "text": "Repeat the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 2,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_ferry",
+     "text": "Find the three key pieces.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "what": "Key piece",
+     "title": "The key pieces",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_x1",
+   "title": "The armory",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_song",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_bell_stall",
+     "text": "Go to the Armory Stall.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x11",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_bell_stall",
+     "text": "Find the stolen swords.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "what": "Sword",
+     "title": "The stolen swords",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_bell_stall",
+     "short": "Grim",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Grim the Sword Thief",
+     "foe": "raider",
+     "trait": "charge",
+     "hp": 0.6,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_x2",
+   "title": "The watchtower",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_ferry",
+     "text": "Go to the watchtower.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x12",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_ferry",
+     "text": "Hold the watchtower.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_ferry",
+     "text": "Light the watch fires.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_x3",
+   "title": "Bread for the wall",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_harbor_clock",
+     "text": "Go to Fallen Banner Square.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x13",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_harbor_clock",
+     "text": "Bring the bread cart home.",
+     "how": "Follow the gold marker.",
+     "title": "The bread cart",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_harbor_clock",
+     "text": "Carry the news to the wall.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "title": "The messenger run",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c1_x4",
+   "title": "The quiet square",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_council_hall",
+     "text": "Go to the War Council.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x14",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_council_hall",
+     "text": "Find the secret letters.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "what": "Letter",
+     "title": "The secret letters",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_council_hall",
+     "short": "Spy",
+     "text": "Catch the spies.",
+     "how": "Follow the gold marker.",
+     "name": "Spy",
+     "count": 2,
+     "title": "The spies",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_night_market",
+     "short": "Wren",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Councilor Wren",
+     "foe": "guard",
+     "trait": "blink",
+     "hp": 0.7,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 100
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "q104",
+   "title": "Take back the Throne Hall",
+   "act": 1,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c1_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_throne_hall",
+     "text": "Go to the Throne Hall.",
+     "how": "It is behind the giant statue.",
+     "at": {
+      "x": 0,
+      "z": -34
+     },
+     "radius": 9,
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_keep",
+     "id": "s2"
+    },
+    {
+     "type": "hall",
+     "text": "Beat the Keep Warden.",
+     "how": "Go in through the big gate.",
+     "at": {
+      "poi": "loc_throne_hall"
+     },
+     "done_when": "keep_cleared",
+     "on_start": [
+      {
+       "set_flag": "keep_open",
+       "value": true
+      }
+     ],
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_ember1",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 250
+    }
+   ],
+   "district": "lanternside"
+  },
+  {
+   "id": "c2_road",
+   "title": "Out of the gate",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q104",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_road",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "wild_refuge",
+     "text": "Walk to the hill village.",
+     "how": "Follow the gold marker. Flares wait on the road.",
+     "id": "s2"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_bram",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_refuge",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ]
+  },
+  {
+   "id": "c2_fires",
+   "title": "Fires for the village",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_road",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_refuge",
+     "text": "Bring fire to the cold lamps.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_wolves",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_refuge",
+     "text": "Hold the village.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ]
+  },
+  {
+   "id": "c2_water",
+   "title": "The broken aqueduct",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_fires",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_aqueduct",
+     "text": "Walk to the aqueduct.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_water",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_aqueduct",
+     "text": "Break the war machines.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_aqueduct",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Dagna Pike",
+     "foe": "guard",
+     "trait": "charge",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ]
+  },
+  {
+   "id": "c2_camp",
+   "title": "No man's land",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_water",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_siege_camp",
+     "text": "Walk to the ruined camp.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_camp",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_siege_camp",
+     "text": "Find the lost banners.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Banner",
+     "title": "The lost banners",
+     "done": "THEY ARE GOING HOME",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_siege_crater",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_siege_crater",
+     "text": "Light a fire for them.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_cart",
+   "title": "The sun cart",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_camp",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_cart",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_siege_ridge",
+     "text": "Bring the sun cart home.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_siege_ridge",
+     "short": "Messenger",
+     "text": "Stop the messenger.",
+     "how": "Follow the gold marker.",
+     "name": "Messenger",
+     "count": 2,
+     "title": "Stop the messengers",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_siege_gate",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_line",
+   "title": "Break the line",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_cart",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_line",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_siege_gate",
+     "text": "Break the catapults.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_siege_gate",
+     "text": "Hold the gate.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_x1",
+   "title": "The hill lamps",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_line",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_refuge",
+     "text": "Go to the hill village.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x21",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "wild_refuge",
+     "text": "Light the village lamps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_refuge",
+     "text": "Hunt the field ghost.",
+     "how": "Follow the gold marker.",
+     "name": "The Field Ghost",
+     "foe": "guard",
+     "trait": "blink",
+     "title": "The field ghost",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ]
+  },
+  {
+   "id": "c2_x2",
+   "title": "Under the arches",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_aqueduct",
+     "text": "Go to the aqueduct.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x22",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_aqueduct",
+     "text": "Bring the hidden wagon home.",
+     "how": "Follow the gold marker.",
+     "title": "The hidden wagon",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "wild_aqueduct",
+     "text": "Repeat the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_aqueduct",
+     "text": "Hold this place.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ]
+  },
+  {
+   "id": "c2_x3",
+   "title": "The last prisoners",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_siege_crater",
+     "text": "Go to the crater.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x23",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_siege_crater",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_siege_crater",
+     "short": "Brod",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Jailer Brod",
+     "foe": "brute",
+     "trait": "charge",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_x4",
+   "title": "The long ditch",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_siege_ridge",
+     "text": "Go to the ridge road.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x24",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_siege_ridge",
+     "text": "Take the ditch.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The long ditch",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_siege_ridge",
+     "short": "Stone thrower",
+     "text": "Break the stone throwers.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "The stone throwers",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_siege_ridge",
+     "text": "Run the ditch before they close it.",
+     "how": "Follow the gold marker.",
+     "count": 12,
+     "title": "Out of the ditch",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_x5",
+   "title": "Eight hundred candles",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_siege_gate",
+     "text": "Go to the broken gate.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x25",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_siege_gate",
+     "text": "Light the candles.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Eight hundred candles",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_siege_gate",
+     "text": "Hunt the grave robber.",
+     "how": "Follow the gold marker.",
+     "name": "The Grave Robber",
+     "foe": "wraith",
+     "trait": "blink",
+     "title": "The grave robber",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 140
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c2_krag",
+   "title": "The man who never lost",
+   "act": 2,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_siege_camp",
+     "text": "Go to Krag's tent.",
+     "how": "He is waiting in the ruined camp.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_krag",
+     "id": "s2"
+    },
+    {
+     "type": "boss",
+     "target": "boss_krag",
+     "text": "Beat Krag.",
+     "how": "He charges in a straight line. Step to the side.",
+     "at": {
+      "poi": "loc_siege_camp"
+     },
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_krag2",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "siege_fields"
+  },
+  {
+   "id": "c3_mine",
+   "title": "Under the hill",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c2_krag",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_mine",
+     "text": "Walk to the old mine.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_mine",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_mine",
+     "text": "Free the miners.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Free the miners",
+     "done": "THE MINERS ARE FREE",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_mine",
+     "text": "Bring fire to the mine lamps.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ]
+  },
+  {
+   "id": "c3_ore",
+   "title": "Sun in the stone",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_mine",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_ore",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_mine",
+     "text": "Bring the sun cart home.",
+     "how": "Follow the gold marker.",
+     "ambushes": [
+      0.1,
+      0.3,
+      0.52,
+      0.76
+     ],
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_mine",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Overseer Voll",
+     "foe": "smith",
+     "trait": "call",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ]
+  },
+  {
+   "id": "q201",
+   "title": "The stolen forge",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_ore",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_foundry_workshop",
+     "text": "Walk to the Forge Bastion.",
+     "how": "Follow the gold marker down the road.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_forge",
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_ash_market",
+     "short": "Furnace",
+     "text": "Break the light furnaces.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "machine": "eng_furnace",
+     "title": "Break the furnaces",
+     "done": "THE FURNACES ARE COLD",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "c3_hammer",
+   "title": "The good hammer",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q201",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_hammer",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_ash_market",
+     "text": "Find Pillai's tools.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Tool",
+     "title": "Pillai's tools",
+     "done": "ALL THE TOOLS",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_chain_lift",
+     "short": "Thief",
+     "text": "Catch the hammer thief.",
+     "how": "Follow the gold marker.",
+     "name": "Hammer Thief",
+     "title": "The hammer thief",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_bell_foundry",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "q202",
+   "title": "Break the sword makers",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_hammer",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_bell_foundry",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "loc_bell_foundry",
+     "text": "Go to the Bell Foundry.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "combat",
+     "target": "enc_forge_crew",
+     "text": "Beat the sword makers.",
+     "how": "Dash out of trouble with {key:dash}.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_bell_foundry",
+     "text": "Hold the foundry.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "c3_pass",
+   "title": "The mountain fort",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q202",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_pass",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "wild_passfort",
+     "text": "Walk to the mountain fort.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_passfort",
+     "text": "Break the fort's cannons.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Break the cannons",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_passfort",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Gatekeeper Orm",
+     "foe": "brute",
+     "trait": "charge",
+     "hp": 1.2,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "wild_passfort",
+     "text": "Light our signal fires.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Signal fires",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ]
+  },
+  {
+   "id": "c3_x1",
+   "title": "Fire in the pass",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_pass",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_passfort",
+     "text": "Go to the mountain fort.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x31",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_passfort",
+     "text": "Take the fort again.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "wild_passfort",
+     "short": "Scout",
+     "text": "Stop the scouts.",
+     "how": "Follow the gold marker.",
+     "name": "Scout",
+     "count": 2,
+     "title": "Stop the scouts",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ]
+  },
+  {
+   "id": "c3_x2",
+   "title": "The deep mine",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_mine",
+     "text": "Go to the old mine.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x32",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_mine",
+     "text": "Hunt the mine beast.",
+     "how": "Follow the gold marker.",
+     "name": "The Mine Beast",
+     "foe": "smith",
+     "trait": "charge",
+     "title": "The mine beast",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "wild_mine",
+     "text": "Light the lamps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ]
+  },
+  {
+   "id": "c3_x3",
+   "title": "Swords for everyone",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_chain_lift",
+     "text": "Go to the chain lift.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x33",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_chain_lift",
+     "text": "Bring the sword cart home.",
+     "how": "Follow the gold marker.",
+     "title": "The sword cart",
+     "ambushes": [
+      0.1,
+      0.35,
+      0.6,
+      0.82
+     ],
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_chain_lift",
+     "short": "Furnace",
+     "text": "Break the last furnaces.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "machine": "eng_furnace",
+     "title": "The last furnaces",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_ash_market",
+     "short": "Ode",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Master Smith Ode",
+     "foe": "smith",
+     "trait": "call",
+     "hp": 1.2,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "c3_x4",
+   "title": "The bell that will not ring",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_bell_foundry",
+     "text": "Go to the Bell Foundry.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x34",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_bell_foundry",
+     "text": "Bring fire to the bell ovens.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "The bell ovens",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_bell_foundry",
+     "text": "Ring the song of the Forge.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "title": "The song of the Forge",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_bell_foundry",
+     "text": "Hold this place.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "c3_x5",
+   "title": "Pay day",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_freight_yards",
+     "text": "Go to the Slag Yard.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x35",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_freight_yards",
+     "text": "Find the pay chests.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "what": "Chest",
+     "title": "The pay chests",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_freight_yards",
+     "text": "Free the workers.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_freight_yards",
+     "short": "Crull",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Paymaster Crull",
+     "foe": "brute",
+     "trait": "split",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 180
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "q203",
+   "title": "The Counting Knight",
+   "act": 3,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c3_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_freight_yards",
+     "text": "Go to the Slag Yard.",
+     "how": "Someone is waiting there.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_04",
+     "id": "s2"
+    },
+    {
+     "type": "boss",
+     "target": "boss_drusilla",
+     "text": "Beat Drusilla.",
+     "how": "Step back when she swings. Then hit.",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_04b",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "foundry_row"
+  },
+  {
+   "id": "c4_ice",
+   "title": "The glacier",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q203",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_ice",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "wild_glacier",
+     "text": "Walk to the glacier.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "wild_glacier",
+     "text": "Cross the ice before it closes.",
+     "how": "Follow the gold marker.",
+     "count": 14,
+     "title": "Cross the ice",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_hunters",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_glacier",
+     "text": "Hunt the ice stalker.",
+     "how": "Follow the gold marker.",
+     "name": "The Ice Stalker",
+     "foe": "stalker",
+     "trait": "blink",
+     "title": "The ice stalker",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ]
+  },
+  {
+   "id": "c4_beacon",
+   "title": "The highest fire",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_ice",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_beacon",
+     "text": "Climb to the beacon.",
+     "how": "It is on the summit.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_beacon",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_beacon",
+     "text": "Bring fire to the beacon.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Light the beacon",
+     "done": "WE ARE STILL HERE",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_beacon",
+     "text": "Hold the summit.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ]
+  },
+  {
+   "id": "q301",
+   "title": "The broken towers",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_beacon",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_skybridge",
+     "text": "Walk to the Spires.",
+     "how": "Follow the gold marker down from the summit.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_spires",
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_storm_court",
+     "text": "Free the people in the towers.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c4_lens",
+   "title": "Stolen starlight",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q301",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_lens",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_fallen_tower",
+     "short": "Light trap",
+     "text": "Break the light traps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_lens",
+     "title": "Break the light traps",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_fallen_tower",
+     "text": "Catch the falling light.",
+     "how": "Follow the gold marker.",
+     "count": 16,
+     "title": "The falling light",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_storm_court",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "q302",
+   "title": "Free the trapped people",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_lens",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_skybridge",
+     "id": "s1"
+    },
+    {
+     "type": "combat",
+     "target": "enc_sky_guards",
+     "text": "Beat the prison guards.",
+     "how": "They are at the Skybridge.",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_skybridge",
+     "text": "Open the tower with the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_skybridge",
+     "short": "Spy",
+     "text": "Stop the spies.",
+     "how": "Follow the gold marker.",
+     "name": "Spy",
+     "count": 2,
+     "title": "Stop the spies",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c4_heart",
+   "title": "What the machine eats",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q302",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_heart",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_storm_court",
+     "short": "Captain Sel",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Captain Sel",
+     "foe": "stalker",
+     "trait": "blink",
+     "hp": 1.2,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_meridian",
+     "short": "Power line",
+     "text": "Cut the power to the tower.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Cut the power",
+     "done": "THE POWER IS OFF",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c4_x1",
+   "title": "The frozen patrol",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_heart",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_glacier",
+     "text": "Go to the glacier.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x41",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_glacier",
+     "text": "Free the frozen patrol.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The frozen patrol",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "wild_glacier",
+     "text": "Find their name tags.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "what": "Name tag",
+     "title": "The name tags",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ]
+  },
+  {
+   "id": "c4_x2",
+   "title": "Eyes on the summit",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_beacon",
+     "text": "Go to the beacon.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x42",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_beacon",
+     "short": "Glass eye",
+     "text": "Break the glass eyes.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "machine": "eng_lens",
+     "title": "The glass eyes",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_beacon",
+     "short": "Ives",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Watcher Ives",
+     "foe": "stalker",
+     "trait": "rain",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "wild_beacon",
+     "text": "Bring the news down the mountain.",
+     "how": "Follow the gold marker.",
+     "count": 16,
+     "title": "Down the mountain",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ]
+  },
+  {
+   "id": "c4_x3",
+   "title": "Storm in the court",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_storm_court",
+     "text": "Go to the Storm Court.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x43",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_storm_court",
+     "text": "Hold this place.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_fallen_tower",
+     "text": "Bring fire to the cold lamps.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c4_x4",
+   "title": "The falling stairs",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_skybridge",
+     "text": "Go to the skybridge.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x44",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_skybridge",
+     "text": "Reach them before the bridge falls.",
+     "how": "Follow the gold marker.",
+     "count": 14,
+     "title": "The falling stairs",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_skybridge",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_skybridge",
+     "text": "Hunt the storm rider.",
+     "how": "Follow the gold marker.",
+     "name": "The Storm Rider",
+     "foe": "stalker",
+     "trait": "charge",
+     "title": "The storm rider",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c4_x5",
+   "title": "Steal the thunder",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_meridian",
+     "text": "Go to the Meridian Spire.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x45",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_meridian",
+     "text": "Find the thunder jars.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "what": "Jar",
+     "title": "The thunder jars",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_meridian",
+     "text": "Bring the jars away.",
+     "how": "Follow the gold marker.",
+     "title": "The thunder cart",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 220
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "q303",
+   "title": "The machine",
+   "act": 4,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c4_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 4
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_meridian",
+     "text": "Go to the Meridian Spire.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_gorrow",
+     "id": "s2"
+    },
+    {
+     "type": "boss",
+     "target": "boss_gorrow",
+     "text": "Beat Gorrow.",
+     "how": "He is slow. Circle around him.",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_ember3",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "spires"
+  },
+  {
+   "id": "c5_ropes",
+   "title": "The rope bridges",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q303",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_ropebridge",
+     "text": "Walk to the rope bridges.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_ropes",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_ropebridge",
+     "text": "Bring the sun cart home.",
+     "how": "Follow the gold marker.",
+     "ambushes": [
+      0.1,
+      0.35,
+      0.6,
+      0.85
+     ],
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_ropebridge",
+     "text": "Hold the bridge.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_ropebridge",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Rope Cutter Nim",
+     "foe": "bomber",
+     "trait": "blink",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ]
+  },
+  {
+   "id": "c5_shrine",
+   "title": "The lake that remembers",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_ropes",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_lakeshrine",
+     "text": "Walk to the lake shrine.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_shrine",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "wild_lakeshrine",
+     "text": "Repeat the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "wild_lakeshrine",
+     "text": "Find the lost voices.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "what": "Voice",
+     "title": "The lost voices",
+     "done": "THEY SING AGAIN",
+     "id": "s4"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_shrine2",
+     "id": "s5"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s6"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ]
+  },
+  {
+   "id": "q401",
+   "title": "The song below",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_shrine",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_drowned_station",
+     "text": "Walk to the Sunken Crypts.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_crypt",
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_bone_steps",
+     "text": "Bring fire down the steps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Fire for the dark",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c5_chain",
+   "title": "Iron on the song",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q401",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_chain",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_low_well",
+     "short": "Chain pillar",
+     "text": "Break the chain pillars.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_chain",
+     "title": "Break the chains",
+     "done": "THE CHAINS ARE BROKEN",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_low_well",
+     "text": "Hunt the jailer.",
+     "how": "Follow the gold marker.",
+     "name": "The Jailer",
+     "foe": "guard",
+     "trait": "charge",
+     "title": "The jailer",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "q402",
+   "title": "Chains in the vault",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_chain",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_hollow_market",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "loc_hollow_market",
+     "text": "Go to the Whisper Vaults.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "combat",
+     "target": "enc_vault",
+     "text": "Beat the jailers.",
+     "how": "Use your Special: {key:ability}.",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_hollow_market",
+     "text": "Free the people in the vault.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c5_mirror",
+   "title": "The last verse",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q402",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_mirror",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_bone_steps",
+     "text": "Hold the steps.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_bone_steps",
+     "text": "Learn the last verse.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "The last verse",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_drowned_station",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c5_x1",
+   "title": "The bridge keeper",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_mirror",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_ropebridge",
+     "text": "Go to the rope bridges.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x51",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "wild_ropebridge",
+     "text": "Find the keeper's tools.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "what": "Tool",
+     "title": "The keeper's tools",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_ropebridge",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "wild_ropebridge",
+     "short": "Thief",
+     "text": "Catch the rope thieves.",
+     "how": "Follow the gold marker.",
+     "name": "Rope Thief",
+     "count": 2,
+     "title": "The rope thieves",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ]
+  },
+  {
+   "id": "c5_x2",
+   "title": "Drums on the lake",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_lakeshrine",
+     "text": "Go to the lake shrine.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x52",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_lakeshrine",
+     "text": "Stop the drums.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_lakeshrine",
+     "short": "Karr",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Drummer Karr",
+     "foe": "brute",
+     "trait": "rain",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ]
+  },
+  {
+   "id": "c5_x3",
+   "title": "Lights for the lost",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_low_well",
+     "text": "Go to the Low Well.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x53",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_low_well",
+     "text": "Light the way for the lost.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_low_well",
+     "text": "Walk the lost souls home.",
+     "how": "Follow the gold marker.",
+     "title": "The lost souls",
+     "ambushes": [
+      0.1,
+      0.3,
+      0.5,
+      0.7
+     ],
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c5_x4",
+   "title": "The bone steps",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_bone_steps",
+     "text": "Go to the Bone Steps.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x54",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_bone_steps",
+     "text": "Find the lost names.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Name",
+     "title": "The lost names",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_bone_steps",
+     "text": "Sing the names.",
+     "how": "Follow the gold marker.",
+     "count": 3,
+     "title": "Sing the names",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_bone_steps",
+     "short": "Name Eater",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "The Name Eater",
+     "foe": "wraith",
+     "trait": "mend",
+     "hp": 1.1,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c5_x5",
+   "title": "A market for ghosts",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_hollow_market",
+     "text": "Go to the Whisper Vaults.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x55",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_hollow_market",
+     "short": "Seller",
+     "text": "Catch the ghost sellers.",
+     "how": "Follow the gold marker.",
+     "name": "Ghost Seller",
+     "count": 2,
+     "title": "The ghost sellers",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_hollow_market",
+     "short": "Cage",
+     "text": "Break the cages.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "machine": "eng_chain",
+     "title": "The cages",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 260
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "q403",
+   "title": "The Choir",
+   "act": 5,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c5_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 5
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_drowned_station",
+     "text": "Go back to the cathedral.",
+     "how": "The singing got louder.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_choir",
+     "id": "s2"
+    },
+    {
+     "type": "boss",
+     "target": "boss_choir",
+     "text": "Beat the Choir. Set them free.",
+     "how": "Keep moving. Their songs fly in a fan.",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_ember4",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "undercity"
+  },
+  {
+   "id": "c6_lodge",
+   "title": "The hunters",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q403",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "travel",
+     "target": "wild_lodge",
+     "text": "Walk into the Sun Gate.",
+     "how": "It takes you to the hunters' lodge, far in the east.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_lodge",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_lodge",
+     "text": "Free the hunters.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Free the hunters",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_lodge",
+     "text": "Hunt the root beast.",
+     "how": "Follow the gold marker.",
+     "name": "The Root Beast",
+     "foe": "splitter",
+     "trait": "charge",
+     "title": "The root beast",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "c6_snow",
+   "title": "The mountain falls",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_lodge",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_avalanche",
+     "text": "Walk to the snow field.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_snow",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "wild_avalanche",
+     "text": "Outrun the snow.",
+     "how": "Follow the gold marker.",
+     "count": 16,
+     "seconds": 7,
+     "title": "Outrun the snow",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_avalanche",
+     "text": "Break the powder machines.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "Break the powder machines",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_avalanche",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Powder Jo",
+     "foe": "bomber",
+     "trait": "burst",
+     "hp": 1.2,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "c6_wood",
+   "title": "Into the grove",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_snow",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_root_gate",
+     "text": "Walk to the Withered Grove.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_wood",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_root_gate",
+     "short": "Dark heart",
+     "text": "Break the dark hearts.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_heart",
+     "title": "Break the dark hearts",
+     "done": "THE WOOD BREATHES",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "toward": "loc_moth_glade",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_moths",
+   "title": "The light moths",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_wood",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_moths",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_moth_glade",
+     "text": "Find the light moths.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "what": "Moth",
+     "title": "The light moths",
+     "done": "THEY FLY AGAIN",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_moth_glade",
+     "text": "Light the lamps.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_moth_glade",
+     "short": "Moth catcher",
+     "text": "Catch the moth catcher.",
+     "how": "Follow the gold marker.",
+     "name": "Moth Catcher",
+     "count": 2,
+     "title": "The moth catchers",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_stars",
+   "title": "The old observatory",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_moths",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_observatory",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_stars",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_observatory",
+     "text": "Bring fire to the telescope.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_observatory",
+     "text": "Set the star dials.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The star dials",
+     "done": "THE SKY OPENS",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_x1",
+   "title": "The last hunt",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_stars",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_lodge",
+     "text": "Go to the hunters' lodge.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x61",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_lodge",
+     "text": "Be the bait.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Be the bait",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_lodge",
+     "short": "Grall",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Alpha Grall",
+     "foe": "splitter",
+     "trait": "charge",
+     "hp": 1.2,
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "c6_x2",
+   "title": "Under the snow",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_avalanche",
+     "text": "Go to the snow field.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x62",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_avalanche",
+     "text": "Free the people under the snow.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_avalanche",
+     "text": "Bring them fire.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "c6_x3",
+   "title": "Seeds",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_observatory",
+     "text": "Go to the observatory.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x63",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_observatory",
+     "text": "Find the seeds.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Seed",
+     "title": "The seeds",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_observatory",
+     "text": "Bring the seeds home.",
+     "how": "Follow the gold marker.",
+     "title": "The seed cart",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_moth_glade",
+     "text": "Hunt the rot wolf.",
+     "how": "Follow the gold marker.",
+     "name": "The Rot Wolf",
+     "foe": "splitter",
+     "trait": "blink",
+     "title": "The rot wolf",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_x4",
+   "title": "The lake has teeth",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_quiet_lake",
+     "text": "Go to the quiet lake.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x64",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_quiet_lake",
+     "text": "Hunt the lake beast.",
+     "how": "Follow the gold marker.",
+     "name": "The Lake Beast",
+     "foe": "splitter",
+     "trait": "mend",
+     "title": "The lake beast",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_quiet_lake",
+     "text": "Light the shore.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_quiet_lake",
+     "text": "Hold the shore.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_x5",
+   "title": "Moth fire",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_moth_glade",
+     "text": "Go to the moth glade.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x65",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_moth_glade",
+     "short": "Root heart",
+     "text": "Break the root hearts.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "machine": "eng_heart",
+     "title": "The root hearts",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_moth_glade",
+     "text": "Bring fire to the roots.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "Fire for the roots",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_moth_glade",
+     "text": "Follow the moths out.",
+     "how": "Follow the gold marker.",
+     "count": 14,
+     "title": "Follow the moths",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c6_thorn",
+   "title": "Mother Thorn",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_root_gate",
+     "text": "Go back to the Root Gate.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_root_gate",
+     "text": "Hold against the wood.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s2"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_thorn",
+     "id": "s3"
+    },
+    {
+     "type": "boss",
+     "target": "boss_thorn",
+     "text": "Beat Mother Thorn.",
+     "how": "Red circles on the ground mean roots. Step out.",
+     "at": {
+      "poi": "loc_root_gate"
+     },
+     "id": "s4"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_thorn2",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 360
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "q501",
+   "title": "Tell her the truth",
+   "act": 6,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c6_thorn",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 6
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_quiet_lake",
+     "text": "Go to Quiet Lake.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_lake",
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ],
+   "district": "greenreach"
+  },
+  {
+   "id": "c7_monks",
+   "title": "The silent house",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q501",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_monks",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "wild_monastery",
+     "text": "Walk to the monastery.",
+     "how": "Follow the gold marker.",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_monastery",
+     "text": "Free the monks.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Free the monks",
+     "done": "THE MONKS ARE FREE",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_monks2",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "wild_monastery",
+     "text": "Repeat the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ]
+  },
+  {
+   "id": "c7_crater",
+   "title": "The lake in the crater",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_monks",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_crater",
+     "text": "Walk to the crater lake.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_crater",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_crater",
+     "text": "Hunt the lake demon.",
+     "how": "Follow the gold marker.",
+     "name": "The Lake Demon",
+     "foe": "wraith",
+     "trait": "blink",
+     "title": "The lake demon",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_crater",
+     "text": "Bring the star stone home.",
+     "how": "Follow the gold marker.",
+     "title": "The star stone",
+     "ambushes": [
+      0.1,
+      0.32,
+      0.55,
+      0.78
+     ],
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_crater",
+     "text": "Hold the shore.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ]
+  },
+  {
+   "id": "c7_circle",
+   "title": "The Choirstone",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_crater",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_choirstone",
+     "text": "Walk to the Choirstone.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_circle",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_echo_field",
+     "short": "Idol",
+     "text": "Break the black idols.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "machine": "eng_idol",
+     "title": "Break the idols",
+     "done": "THE IDOLS FALL",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "toward": "loc_star_steps",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_trials",
+   "title": "Trial of feet",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_circle",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_trial1",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_star_steps",
+     "text": "Run through the rings of light.",
+     "how": "Follow the gold marker.",
+     "count": 18,
+     "seconds": 7,
+     "title": "Trial of feet",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_star_steps",
+     "short": "Shadow",
+     "text": "Catch the Keeper's shadows.",
+     "how": "Follow the gold marker.",
+     "name": "Shadow",
+     "count": 3,
+     "title": "Catch the shadows",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_old_camp",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_trials2",
+   "title": "Trial of ears",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_trials",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_trial2",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_old_camp",
+     "text": "Repeat the song of the stones.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Trial of ears",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_old_camp",
+     "text": "Find the pages of the song.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "what": "Page",
+     "title": "The pages of the song",
+     "done": "THE SONG IS WHOLE",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_echo_field",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_trials3",
+   "title": "Trial of hands",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_trials2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_trial3",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_echo_field",
+     "short": "Ilo",
+     "text": "Beat the first student.",
+     "how": "Follow the gold marker.",
+     "name": "Ilo the Fast",
+     "foe": "stalker",
+     "trait": "blink",
+     "hp": 1.2,
+     "title": "Ilo the Fast",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_star_steps",
+     "short": "Tam",
+     "text": "Beat the second student.",
+     "how": "Follow the gold marker.",
+     "name": "Tam the Strong",
+     "foe": "guard",
+     "trait": "charge",
+     "hp": 1.4,
+     "title": "Tam the Strong",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_star_steps",
+     "text": "Beat the whole class.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "The whole class",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_x1",
+   "title": "The monks' tea",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_trials3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_monastery",
+     "text": "Go to the monastery.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x71",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "wild_monastery",
+     "short": "Tea thief",
+     "text": "Get the tea back.",
+     "how": "Follow the gold marker.",
+     "name": "Tea Thief",
+     "count": 2,
+     "title": "The tea thieves",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_monastery",
+     "text": "Guard the tea.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "wild_monastery",
+     "text": "Light the prayer lamps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ]
+  },
+  {
+   "id": "c7_x2",
+   "title": "Star fall",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_crater",
+     "text": "Go to the crater lake.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x72",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "wild_crater",
+     "text": "Find the star pieces.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Star piece",
+     "title": "The star pieces",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "wild_crater",
+     "text": "Run around the lake.",
+     "how": "Follow the gold marker.",
+     "count": 18,
+     "title": "Around the lake",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ]
+  },
+  {
+   "id": "c7_x3",
+   "title": "The bully",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_old_camp",
+     "text": "Go to the Old Camp.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x73",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_old_camp",
+     "short": "Bas",
+     "text": "Beat the third student.",
+     "how": "Follow the gold marker.",
+     "name": "Bas the Bully",
+     "foe": "brute",
+     "trait": "rain",
+     "hp": 1.4,
+     "title": "Bas the Bully",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_echo_field",
+     "short": "Idol",
+     "text": "Break the last idols.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_idol",
+     "title": "The last idols",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_x4",
+   "title": "The echo thief",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_echo_field",
+     "text": "Go to the Echo Field.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x74",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_echo_field",
+     "short": "Echo thief",
+     "text": "Catch the echo thief.",
+     "how": "Follow the gold marker.",
+     "name": "Echo Thief",
+     "count": 3,
+     "title": "The echo thief",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "loc_echo_field",
+     "text": "Finish the song.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "Finish the song",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_x5",
+   "title": "A thousand steps",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_star_steps",
+     "text": "Go to the Star Steps.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x75",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_star_steps",
+     "text": "Climb the thousand steps.",
+     "how": "Follow the gold marker.",
+     "count": 18,
+     "title": "A thousand steps",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_star_steps",
+     "text": "Light the star lamps.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The star lamps",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_star_steps",
+     "short": "Horse Master",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "The Horse Master",
+     "foe": "stalker",
+     "trait": "charge",
+     "hp": 1.2,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 340
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c7_keeper",
+   "title": "The Keeper",
+   "act": 7,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 7
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_choirstone",
+     "text": "Go to the Choirstone.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_keeper",
+     "id": "s2"
+    },
+    {
+     "type": "boss",
+     "target": "boss_keeper",
+     "text": "Beat the Keeper.",
+     "how": "He jumps through the air. Watch the red ring.",
+     "at": {
+      "poi": "loc_choirstone"
+     },
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_keeper2",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "choirstone_hill"
+  },
+  {
+   "id": "c8_caves",
+   "title": "The sea caves",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c7_keeper",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "travel",
+     "target": "wild_seacaves",
+     "text": "Walk into the Sun Gate.",
+     "how": "It takes you to the sea caves, near the coast.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_caves",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_seacaves",
+     "text": "Bring fire into the caves.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_seacaves",
+     "text": "Hold the cave.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_seacaves",
+     "text": "Bring Maren's things to the boat.",
+     "how": "Follow the gold marker.",
+     "title": "Maren's things",
+     "ambushes": [
+      0.08,
+      0.3,
+      0.52,
+      0.74
+     ],
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ]
+  },
+  {
+   "id": "c8_light",
+   "title": "The lighthouse",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_caves",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_lighthouse",
+     "text": "Walk to the lighthouse.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_light",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "wild_lighthouse",
+     "text": "Light the lighthouse.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "title": "Light the lighthouse",
+     "done": "SHIPS CAN SEE US",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_lighthouse",
+     "short": "Harpoon gun",
+     "text": "Break the harpoon guns.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_harpoon",
+     "title": "Break the harpoon guns",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_lighthouse",
+     "short": "Admiral Quill",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Admiral Quill",
+     "foe": "mender",
+     "trait": "rain",
+     "hp": 1.3,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ]
+  },
+  {
+   "id": "c8_beach",
+   "title": "The wrecks",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_light",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_wreck_beach",
+     "text": "Walk down to the coast.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_beach",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_wreck_beach",
+     "text": "Free the sailors.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Free the sailors",
+     "done": "THE SAILORS ARE FREE",
+     "id": "s3"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "toward": "loc_salt_market",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c8_market",
+   "title": "The salt market",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_beach",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_market",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_salt_market",
+     "text": "Hunt the Tide Witch.",
+     "how": "Follow the gold marker.",
+     "name": "The Tide Witch",
+     "foe": "stalker",
+     "trait": "rain",
+     "hp": 1.2,
+     "title": "The Tide Witch",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_salt_market",
+     "short": "Messenger",
+     "text": "Stop the letter to Vex.",
+     "how": "Follow the gold marker.",
+     "name": "Royal Messenger",
+     "count": 3,
+     "title": "Stop the letter",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "loc_salt_market",
+     "text": "Beat the tide.",
+     "how": "Follow the gold marker.",
+     "count": 18,
+     "seconds": 6.6,
+     "title": "Beat the tide",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c8_archive",
+   "title": "The king's diary",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_market",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_venn_archive",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_archive",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_venn_archive",
+     "text": "Find the pages of the diary.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "what": "Page",
+     "title": "The king's diary",
+     "done": "NOW WE KNOW",
+     "id": "s3"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_archive2",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_venn_archive",
+     "text": "Hold the archive.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c8_x1",
+   "title": "The boat",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_archive",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_seacaves",
+     "text": "Go to the sea caves.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x81",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "wild_seacaves",
+     "text": "Find sails and rope.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Part",
+     "title": "Parts for the boat",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_seacaves",
+     "short": "Fenn",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Harbor Master Fenn",
+     "foe": "guard",
+     "trait": "call",
+     "hp": 1.2,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ]
+  },
+  {
+   "id": "c8_x2",
+   "title": "The night ship",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_lighthouse",
+     "text": "Go to the lighthouse.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x82",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_lighthouse",
+     "text": "Defend the lighthouse.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "wild_lighthouse",
+     "short": "Torch man",
+     "text": "Stop the men with the torches.",
+     "how": "Follow the gold marker.",
+     "name": "Torch Man",
+     "count": 2,
+     "title": "The torch men",
+     "id": "s4"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ]
+  },
+  {
+   "id": "c8_x3",
+   "title": "Salt and iron",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_salt_market",
+     "text": "Go to the Salt Market.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x83",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_salt_market",
+     "short": "Harpoon gun",
+     "text": "Break the harpoon guns.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_harpoon",
+     "title": "The harpoon guns",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_salt_market",
+     "text": "Free the people.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_wreck_beach",
+     "short": "Isolde",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Captain Isolde",
+     "foe": "stalker",
+     "trait": "charge",
+     "hp": 1.3,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c8_x4",
+   "title": "The wrecks",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_wreck_beach",
+     "text": "Go to the Wreck Beach.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x84",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_wreck_beach",
+     "text": "Free the old crew.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The old crew",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_wreck_beach",
+     "text": "Walk the crew home.",
+     "how": "Follow the gold marker.",
+     "title": "The crew goes home",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_wreck_beach",
+     "text": "Hold the beach.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c8_x5",
+   "title": "Burn the books",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_venn_archive",
+     "text": "Go to the Venn Archive.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x85",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "search",
+     "target": "loc_venn_archive",
+     "text": "Find the contracts.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "what": "Contract",
+     "title": "The contracts",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_venn_archive",
+     "text": "Burn the contracts.",
+     "how": "Follow the gold marker.",
+     "count": 4,
+     "title": "Burn the contracts",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_venn_archive",
+     "short": "Pell",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "Lawyer Pell",
+     "foe": "guard",
+     "trait": "mend",
+     "hp": 1.2,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 380
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "q502",
+   "title": "The last Ember",
+   "act": 8,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c8_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 8
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "toward": "loc_resonator",
+     "id": "s1"
+    },
+    {
+     "type": "goto",
+     "target": "loc_resonator",
+     "text": "Go to the Resonator Ring.",
+     "how": "The last Ember is there.",
+     "id": "s2"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_coast",
+     "branch": [
+      {
+       "when": "drusilla_redeemed",
+       "goto": "shadow"
+      }
+     ],
+     "id": "s3"
+    },
+    {
+     "type": "boss",
+     "target": "boss_drusilla2",
+     "text": "Beat Drusilla.",
+     "how": "She is faster now.",
+     "id": "knight",
+     "next": "end5"
+    },
+    {
+     "type": "boss",
+     "target": "boss_shadow",
+     "text": "Beat the Regent's Shadow.",
+     "how": "It fights like Vex. Learn his moves.",
+     "id": "shadow"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_ember5",
+     "id": "end5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 500
+    }
+   ],
+   "district": "lattice_coast"
+  },
+  {
+   "id": "c9_road",
+   "title": "The war road",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "q502",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "travel",
+     "target": "wild_warroad",
+     "text": "Walk into the Sun Gate.",
+     "how": "It takes you to the war road, below the last castle.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_war",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_warroad",
+     "text": "Hold the war road.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_warroad",
+     "short": "Banner",
+     "text": "Tear down his banners.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "machine": "eng_standard",
+     "title": "Tear down his banners",
+     "done": "NO MORE KING",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "wild_warroad",
+     "short": "General Aske",
+     "text": "Beat the captain.",
+     "how": "Follow the gold marker.",
+     "name": "General Aske",
+     "foe": "brute",
+     "trait": "call",
+     "hp": 1.5,
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ]
+  },
+  {
+   "id": "c9_bones",
+   "title": "The dragon bones",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_road",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_dragonbone",
+     "text": "Walk through the canyon.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_bones",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "wild_dragonbone",
+     "text": "Hunt the Night Beast.",
+     "how": "Follow the gold marker.",
+     "name": "The Night Beast",
+     "foe": "wraith",
+     "trait": "charge",
+     "hp": 1.3,
+     "title": "The Night Beast",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "wild_dragonbone",
+     "text": "Bring the five Embers through.",
+     "how": "Follow the gold marker.",
+     "title": "Five Embers",
+     "ambushes": [
+      0.06,
+      0.24,
+      0.42,
+      0.6,
+      0.78
+     ],
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "race",
+     "target": "wild_dragonbone",
+     "text": "Run through the canyon.",
+     "how": "Follow the gold marker.",
+     "count": 20,
+     "seconds": 6.6,
+     "title": "The canyon run",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ]
+  },
+  {
+   "id": "c9_gate",
+   "title": "The black gate",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_bones",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_black_gate",
+     "text": "Walk to the black gate.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_gate",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "lamps",
+     "target": "loc_black_gate",
+     "text": "Light the way.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_beast_pens",
+     "text": "Free his prisoners.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "Free his prisoners",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_victory_road",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "c9_guard",
+   "title": "The three captains",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_gate",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_guard",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_victory_road",
+     "short": "Rook",
+     "text": "Beat Captain Rook.",
+     "how": "Follow the gold marker.",
+     "name": "Captain Rook",
+     "foe": "guard",
+     "trait": "charge",
+     "hp": 1.3,
+     "title": "Captain Rook",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_beast_pens",
+     "short": "Lark",
+     "text": "Beat Captain Lark.",
+     "how": "Follow the gold marker.",
+     "name": "Captain Lark",
+     "foe": "stalker",
+     "trait": "blink",
+     "hp": 1.3,
+     "title": "Captain Lark",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "duel",
+     "target": "loc_black_gate",
+     "short": "Stone",
+     "text": "Beat Captain Stone.",
+     "how": "Follow the gold marker.",
+     "name": "Captain Stone",
+     "foe": "brute",
+     "trait": "rain",
+     "hp": 1.5,
+     "title": "Captain Stone",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "toward": "loc_cinder_hall",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "c9_dark",
+   "title": "The longest night",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_guard",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "cutscene",
+     "target": "js_dark",
+     "id": "s1"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "loc_victory_road",
+     "text": "Bring the last fires.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_beast_pens",
+     "text": "Hold out until the drums stop.",
+     "how": "Follow the gold marker.",
+     "count": 8,
+     "title": "The longest night",
+     "id": "s3"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "c9_x1",
+   "title": "The road behind us",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_dark",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_warroad",
+     "text": "Go to the war road.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x91",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "wild_warroad",
+     "text": "Save the goat.",
+     "how": "Follow the gold marker.",
+     "count": 7,
+     "title": "Save the goat",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "carry",
+     "target": "wild_warroad",
+     "text": "Light the camp fires.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 4,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ]
+  },
+  {
+   "id": "c9_x2",
+   "title": "Teeth of the dragon",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_x1",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "wild_dragonbone",
+     "text": "Go to the dragon bones.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x92",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "wild_dragonbone",
+     "text": "Break the last machines.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "The last machines",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "wild_dragonbone",
+     "text": "Free the sailors.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "bells",
+     "target": "wild_dragonbone",
+     "text": "Wake the dragon's song.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The dragon's song",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ]
+  },
+  {
+   "id": "c9_x3",
+   "title": "The empty seats",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_x2",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_beast_pens",
+     "text": "Go to the Beast Pens.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x93",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_beast_pens",
+     "text": "Hunt the arena beast.",
+     "how": "Follow the gold marker.",
+     "name": "The Arena Beast",
+     "foe": "wraith",
+     "trait": "rain",
+     "hp": 1.4,
+     "title": "The arena beast",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "chase",
+     "target": "loc_victory_road",
+     "short": "Drummer",
+     "text": "Stop the drummers.",
+     "how": "Follow the gold marker.",
+     "name": "Drummer",
+     "count": 3,
+     "title": "The drummers",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "c9_x4",
+   "title": "The victory road",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_x3",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_victory_road",
+     "text": "Go to the Victory Road.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x94",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "waves",
+     "target": "loc_victory_road",
+     "text": "Take the road.",
+     "how": "Follow the gold marker.",
+     "count": 6,
+     "title": "The victory road",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "engines",
+     "target": "loc_victory_road",
+     "short": "Statue",
+     "text": "Break his statues.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "machine": "eng_idol",
+     "title": "His statues",
+     "id": "s4"
+    },
+    {
+     "type": "job",
+     "job": "escort",
+     "target": "loc_victory_road",
+     "text": "Bring our own parade home.",
+     "how": "Follow the gold marker.",
+     "title": "Our own parade",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "c9_x5",
+   "title": "The last cage",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_x4",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_beast_pens",
+     "text": "Go to the Beast Pens.",
+     "how": "Follow the gold marker.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "js_x95",
+     "id": "s2"
+    },
+    {
+     "type": "job",
+     "job": "hunt",
+     "target": "loc_beast_pens",
+     "text": "Hunt the keeper of the keys.",
+     "how": "Follow the gold marker.",
+     "name": "The Key Keeper",
+     "foe": "brute",
+     "trait": "blink",
+     "hp": 1.2,
+     "title": "The keeper of the keys",
+     "id": "s3"
+    },
+    {
+     "type": "job",
+     "job": "rescue",
+     "target": "loc_beast_pens",
+     "text": "Open the cages.",
+     "how": "Follow the gold marker.",
+     "count": 5,
+     "title": "The last cage",
+     "id": "s4"
+    },
+    {
+     "type": "flares",
+     "count": 5,
+     "text": "Win Flares.",
+     "id": "s5"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 420
+    }
+   ],
+   "district": "ashen_reach"
+  },
+  {
+   "id": "q601",
+   "title": "Bring back the dawn",
+   "act": 9,
+   "kind": "main",
+   "requires": {
+    "all": [
+     {
+      "quest": "c9_x5",
+      "state": "complete"
+     },
+     {
+      "flag": "act",
+      "gte": 9
+     }
+    ]
+   },
+   "steps": [
+    {
+     "type": "goto",
+     "target": "loc_cinder_hall",
+     "text": "Go into the Colosseum.",
+     "how": "He is waiting inside.",
+     "id": "s1"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_arena",
+     "id": "s2"
+    },
+    {
+     "type": "flares",
+     "count": 3,
+     "text": "Win Flares.",
+     "toward": "loc_cinder_hall",
+     "id": "s3"
+    },
+    {
+     "type": "combat",
+     "target": "enc_last_guard",
+     "text": "Beat his last guards.",
+     "how": "Everything you learned. Now.",
+     "id": "s4"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_vex",
+     "id": "s5"
+    },
+    {
+     "type": "boss",
+     "target": "boss_vex",
+     "text": "Beat Regent Vex.",
+     "how": "Dodge first. Hit second.",
+     "id": "s6"
+    },
+    {
+     "type": "cutscene",
+     "target": "cs_choice",
+     "id": "s7"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 600
+    }
+   ],
+   "district": "ashen_reach"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "factions": [
+  {
+   "id": "lanternside_council",
+   "name": "Citadel Council",
+   "leader": "Marguerite Ostrow"
+  },
+  {
+   "id": "foundry_union",
+   "name": "Foundry Union",
+   "leader": "Dev Pillai"
+  },
+  {
+   "id": "venn_foundation",
+   "name": "Venn Foundation",
+   "leader": "Dr. Priya Haldane"
+  },
+  {
+   "id": "undercity_network",
+   "name": "Crypt Network",
+   "leader": "Mole Okafor"
+  },
+  {
+   "id": "karthal_remnants",
+   "name": "Karthal Remnants",
+   "leader": "Elder Soreth"
+  }
+ ]
+}

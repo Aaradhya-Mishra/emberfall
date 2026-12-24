@@ -1,0 +1,251 @@
+{
+ "_note": "Words only. Shots, acting and effects: src/framework/scenes/intros.js",
+ "cutscenes": [
+  {
+   "id": "cs_intro_juno",
+   "title": "Juno Vale: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "BELOW THE CITADEL · THE VILLAGE",
+     "text": "The sun just went out. The Regent's army is at the gate."
+    },
+    {
+     "speaker": "JUNO",
+     "text": "I keep the lights on. Tonight, I am the light."
+    },
+    {
+     "speaker": "JUNO",
+     "text": "Three raiders. Easy."
+    },
+    {
+     "speaker": "JUNO",
+     "text": "Time for the big one."
+    },
+    {
+     "speaker": "JUNO",
+     "text": "Anyone else?"
+    },
+    {
+     "speaker": "JUNO",
+     "text": "That is Vex. He has our sun in his hand."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "JUNO",
+     "text": "Captain, I am on my way."
+    }
+   ]
+  },
+  {
+   "id": "cs_intro_imre",
+   "title": "Imre Tolliver: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "THE FORGE BASTION · GANTRY YARD",
+     "text": "The sun just went out. The Regent wants every forge we have."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "I build things that last. I am here to fix the sky."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "They want my forge. They will not get it."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "One more. Make it count."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "Built to last."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "No. He is breaking the sun into pieces."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "IMRE",
+     "text": "If it can be broken, I can fix it. Coming."
+    }
+   ]
+  },
+  {
+   "id": "cs_intro_ana",
+   "title": "Ana Sorrel: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "THE SHATTERED SPIRES · SKYBRIDGE",
+     "text": "The sun just went out. One pilot is still in the air."
+    },
+    {
+     "speaker": "ANA",
+     "text": "I carry people out of danger. Faster than anything chasing them."
+    },
+    {
+     "speaker": "ANA",
+     "text": "Raiders on the bridge."
+    },
+    {
+     "speaker": "ANA",
+     "text": "Big one. Watch the wings."
+    },
+    {
+     "speaker": "ANA",
+     "text": "Catch me if you can."
+    },
+    {
+     "speaker": "ANA",
+     "text": "He took the sun. He actually took the sun."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "ANA",
+     "text": "Captain, I am already in the air."
+    }
+   ]
+  },
+  {
+   "id": "cs_intro_brannoch",
+   "title": "Brannoch Teague: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "BELOW THE CITADEL · THE GATEHOUSE",
+     "text": "The sun just went out. One wall stands between raiders and people."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "My crew did not come home. Everyone else will."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "Hold the line."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "Come on, then."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "Nobody gets past me."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "So that is Vex. He is smaller than I hoped."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "BRANNOCH",
+     "text": "Hold the door, Captain. I am coming."
+    }
+   ]
+  },
+  {
+   "id": "cs_intro_sable",
+   "title": "Iwa Nakagawa: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "THE SIEGE PIT · SOUTH WALL",
+     "text": "The sun just went out. A thief is having a very bad night."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "I have stolen everything there is. Never a sun."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "They found me. Good."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "Hold still."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "You will not see me coming."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "He stole the sun. Now I have to steal it back."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "SABLE",
+     "text": "Fine, Captain. But I keep what I find."
+    }
+   ]
+  },
+  {
+   "id": "cs_intro_echo",
+   "title": "Tomas Adeyemi-Lind: Opening",
+   "skippable": true,
+   "letterbox": true,
+   "task": "${intro_task}",
+   "steps": [
+    {
+     "speaker": "FALLEN BANNER SQUARE",
+     "text": "The sun just went out. One man has seen this before."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "Vex took the sun from my world too. Not this one."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "They remember nothing. I remember everything."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "Let me show you how it ends."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "I have seen how this ends."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "It is starting again. This time I am ready."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "This is Captain Ostrow at the Gatehouse. The sun is gone. If you can fight, come to me."
+    },
+    {
+     "speaker": "ECHO",
+     "text": "I hear you, Captain. I know how he fights."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "_note": "Act II stubs: they prove gating, district unlocks and phase changes. The story thread replaces these with the full chain from docs/campaign-structure.md section 5.",
+ "quests": [
+  {
+   "id": "q201",
+   "title": "Check the crash",
+   "act": 2,
+   "kind": "main",
+   "district": "greenreach",
+   "requires": {
+    "all": [
+     {
+      "quest": "q110",
+      "state": "complete"
+     },
+     {
+      "act": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_observatory",
+     "text": "Go to the Observatory."
+    },
+    {
+     "id": "s2",
+     "type": "cutscene",
+     "target": "cs_q201"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q202",
+   "title": "Find echoes",
+   "act": 2,
+   "kind": "main",
+   "district": "greenreach",
+   "requires": {
+    "quest": "q201",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "collect",
+     "target": "echo",
+     "text": "Find 3 Echoes.",
+     "count": 3
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q203",
+   "title": "Go underground",
+   "act": 2,
+   "kind": "main",
+   "district": "undercity",
+   "requires": {
+    "quest": "q202",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_drowned_station",
+     "text": "Go to the Drowned Cathedral."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q204",
+   "title": "Close a rift",
+   "act": 2,
+   "kind": "main",
+   "district": "undercity",
+   "requires": {
+    "quest": "q203",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "incursion",
+     "text": "Close 1 rift.",
+     "count": 1,
+     "template": "inc_hush"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q205",
+   "title": "Stop the courier",
+   "act": 2,
+   "kind": "main",
+   "district": "undercity",
+   "requires": {
+    "quest": "q204",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_hollow_market",
+     "text": "Catch the courier."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    }
+   ]
+  },
+  {
+   "id": "q206",
+   "title": "The stone choir",
+   "act": 2,
+   "kind": "main",
+   "district": "choirstone_hill",
+   "requires": {
+    "quest": "q205",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "goto",
+     "target": "loc_choirstone",
+     "text": "Go to the stones."
+    },
+    {
+     "id": "s2",
+     "type": "boss",
+     "target": "boss_choir",
+     "text": "Beat the Choir."
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 600
+    },
+    {
+     "unlock": "quest:q207"
+    }
+   ]
+  },
+  {
+   "id": "q207",
+   "title": "The shard door",
+   "act": 2,
+   "kind": "main",
+   "district": "lattice_coast",
+   "requires": {
+    "quest": "q206",
+    "state": "complete"
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "wait",
+     "text": "More story coming soon.",
+     "seconds": 5
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 500
+    }
+   ]
+  }
+ ]
+}

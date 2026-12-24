@@ -1,0 +1,798 @@
+{
+ "_note": "Words: docs/story-v2-script.md. by_hero = the line of the hero being played.",
+ "cutscenes": [
+  {
+   "id": "cs_01",
+   "title": "The Sun Goes Out",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_throne_hall",
+   "cast": [
+    "vex"
+   ],
+   "mood": "threat",
+   "task": "Go to the Gatehouse.",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "Forgive me. My world needs your light more than you do.",
+     "fade": "in",
+     "music": "amb-drone",
+     "dur": 6,
+     "cam": {
+      "mode": "static",
+      "from": [0, 330, 900],
+      "to": [0, 150, 1500],
+      "drift": [
+       0,
+       -10,
+       -40
+      ]
+     }
+    },
+    {
+     "text": "Five Embers. That is all that is left of the sun.",
+     "dur": 5,
+     "sfx": "portal",
+     "cam": {
+      "mode": "static",
+      "from": [
+       -60,
+       18,
+       120
+      ],
+      "to": [
+       0,
+       40,
+       -200
+      ],
+      "drift": [
+       0,
+       6,
+       0
+      ]
+     }
+    },
+    {
+     "text": "H E L I A R C H",
+     "dur": 3.5,
+     "fade": "in",
+     "cam": {
+      "mode": "hero"
+     }
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "cs_station9",
+   "title": "The Plan",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_station9",
+   "cast": [
+    "ostrow",
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Win 3 Flares.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "You came. Good. Here is the plan, and it is simple."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Vex broke our sun into five Embers. We take all five back."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "His raiders carry sparks of it. Beat them, and the light is yours."
+    }
+   ]
+  },
+  {
+   "id": "cs_02",
+   "title": "The Man Who Took the Sun",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_night_market",
+   "cast": [
+    "vex",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat his raiders.",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "You fight well, for someone standing in the dark."
+    },
+    {
+     "speaker": "VEX",
+     "text": "My people sleep in a world with no sun. Yours will wake them."
+    },
+    {
+     "speaker": "VEX",
+     "text": "Hate me if it helps. I will still take it."
+    }
+   ]
+  },
+  {
+   "id": "cs_keep",
+   "title": "The Throne Hall",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_throne_hall",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Go inside. Beat the Keep Warden.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "The first Ember is in our own Throne Hall. How rude."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "The Keep Warden guards it. He is big. You are quicker."
+    }
+   ]
+  },
+  {
+   "id": "cs_ember1",
+   "title": "The First Ember",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_throne_hall",
+   "cast": [
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk out of the gate.",
+   "steps": [
+    {
+     "text": "EMBER 1 OF 5",
+     "dur": 2.4,
+     "sfx": "pickup2",
+     "effects": [
+      {
+       "emit": {
+        "type": "ember.won",
+        "data": {
+         "n": 1
+        }
+       }
+      }
+     ]
+    },
+    {
+     "by_hero": {
+      "juno": "One light back on. Four to go.",
+      "imre": "One piece. I can work with one piece.",
+      "ana": "It is warm. I forgot what warm felt like.",
+      "brannoch": "That is one. Nobody rests until it is five.",
+      "sable": "Best thing I ever stole.",
+      "echo": "My world never got one back. Yours just did."
+     }
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Look up. The sky just got brighter. Next stop, the Forge."
+    }
+   ]
+  },
+  {
+   "id": "cs_forge",
+   "title": "The Stolen Forge",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_foundry_workshop",
+   "cast": [
+    "pillai",
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Win 3 Flares.",
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "They are melting sunlight into swords. My forge! My swords!"
+    },
+    {
+     "speaker": "PILLAI",
+     "text": "Stand in the light and hold it. They hate that."
+    }
+   ]
+  },
+  {
+   "id": "cs_04",
+   "title": "The Counting Knight",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_freight_yards",
+   "cast": [
+    "drusilla",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat Drusilla.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "Seven seconds. That is how long most people last."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "I have a daughter asleep in the dark. I will not lose."
+    }
+   ]
+  },
+  {
+   "id": "cs_04b",
+   "title": "The Second Ember",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_freight_yards",
+   "cast": [
+    "drusilla",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk to the glacier.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "Eight seconds. Hm."
+    },
+    {
+     "text": "She is gone. Inside her helmet is a child's drawing of a sun.",
+     "effects": [
+      {
+       "set_flag": "drusilla_drawing",
+       "value": true
+      }
+     ]
+    },
+    {
+     "text": "EMBER 2 OF 5",
+     "dur": 2.4,
+     "sfx": "pickup2",
+     "effects": [
+      {
+       "emit": {
+        "type": "ember.won",
+        "data": {
+         "n": 2
+        }
+       }
+      }
+     ]
+    },
+    {
+     "by_hero": {
+      "juno": "She is not a monster. That makes it harder.",
+      "imre": "Somebody made that drawing with a lot of care.",
+      "ana": "She is flying home to nobody. I know that feeling.",
+      "brannoch": "She is fighting for her kid. So was I, once.",
+      "sable": "I never steal from children. Vex does.",
+      "echo": "I knew people like her. On my side."
+     }
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Two Embers. Keep the drawing. We may need it."
+    }
+   ]
+  },
+  {
+   "id": "cs_spires",
+   "title": "The Broken Towers",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_skybridge",
+   "cast": [
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Win 3 Flares.",
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "People are trapped up there. So is the third Ember."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Strong ones hunt alone here. Find them first."
+    }
+   ]
+  },
+  {
+   "id": "cs_gorrow",
+   "title": "Gorrow Wakes",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_meridian",
+   "cast": [
+    "gorrow",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat Gorrow.",
+   "steps": [
+    {
+     "speaker": "GORROW",
+     "text": "LIGHT FOUND. LIGHT WILL BE TAKEN."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "That thing runs on our sun. Turn it off."
+    }
+   ]
+  },
+  {
+   "id": "cs_ember3",
+   "title": "The Third Ember",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_meridian",
+   "cast": [
+    "vex",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk to the rope bridges.",
+   "steps": [
+    {
+     "text": "EMBER 3 OF 5",
+     "dur": 2.4,
+     "sfx": "pickup2",
+     "effects": [
+      {
+       "emit": {
+        "type": "ember.won",
+        "data": {
+         "n": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "VEX",
+     "text": "Three Embers in your hands. Warm, is it not?"
+    },
+    {
+     "speaker": "VEX",
+     "text": "You want to keep them. I know. I did too."
+    },
+    {
+     "by_hero": {
+      "juno": "Light is for sharing. Ask any grid.",
+      "imre": "I am a builder, not a king.",
+      "ana": "I travel light, thanks.",
+      "brannoch": "I carry people. Not crowns.",
+      "sable": "I give things back now. It is a new hobby.",
+      "echo": "I remember what you became."
+     }
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Do not listen. Something is singing under the crypts. Go."
+    }
+   ]
+  },
+  {
+   "id": "cs_crypt",
+   "title": "Voices in the Water",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_drowned_station",
+   "cast": [
+    "choir",
+    "hero"
+   ],
+   "mood": "tense",
+   "task": "Win 3 Flares.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "We were the last voices of his world. Come closer."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "I do not like that. Sparks are leaking out. Grab them fast."
+    }
+   ]
+  },
+  {
+   "id": "cs_choir",
+   "title": "The Choir",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_drowned_station",
+   "cast": [
+    "choir",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat the Choir. Set them free.",
+   "steps": [
+    {
+     "speaker": "THE CHOIR",
+     "text": "He put a chain on our song. Break us, and we are free."
+    }
+   ]
+  },
+  {
+   "id": "cs_ember4",
+   "title": "What Vex Did",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_drowned_station",
+   "cast": [
+    "choir",
+    "vex",
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk into the Sun Gate.",
+   "steps": [
+    {
+     "text": "EMBER 4 OF 5",
+     "dur": 2.4,
+     "sfx": "pickup2",
+     "effects": [
+      {
+       "emit": {
+        "type": "ember.won",
+        "data": {
+         "n": 4
+        }
+       }
+      }
+     ]
+    },
+    {
+     "speaker": "THE CHOIR",
+     "text": "He told his army that our sun died. It did not."
+    },
+    {
+     "speaker": "THE CHOIR",
+     "text": "He ate it. And he is still hungry.",
+     "effects": [
+      {
+       "set_flag": "choir_redeemed",
+       "value": true
+      },
+      {
+       "set_flag": "truth_known",
+       "value": true
+      }
+     ]
+    },
+    {
+     "by_hero": {
+      "juno": "He is not saving anyone. He is feeding.",
+      "imre": "So it was never an accident.",
+      "ana": "His whole army is fighting for a lie.",
+      "brannoch": "Then somebody has to tell that mother.",
+      "sable": "Biggest con I have ever seen.",
+      "echo": "All these years I thought it just went dark."
+     }
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "Drusilla deserves to know. She was seen at Quiet Lake."
+    }
+   ]
+  },
+  {
+   "id": "cs_lake",
+   "title": "Quiet Lake",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_quiet_lake",
+   "cast": [
+    "drusilla",
+    "hero"
+   ],
+   "mood": "calm",
+   "task": "Win 3 Flares.",
+   "steps": [
+    {
+     "speaker": "DRUSILLA",
+     "text": "You kept her drawing."
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "The Choir says he ate our sun. Tell me it is a lie."
+    },
+    {
+     "text": "What do you tell her?",
+     "choices": [
+      {
+       "label": "It is true. Fight beside us.",
+       "effects": [
+        {
+         "set_flag": "drusilla_redeemed",
+         "value": true
+        }
+       ],
+       "goto": "with"
+      },
+      {
+       "label": "It is true. But you chose his side.",
+       "effects": [
+        {
+         "set_flag": "drusilla_redeemed",
+         "value": false
+        }
+       ],
+       "goto": "against"
+      }
+     ]
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "Then I am done counting. I am with you.",
+     "id": "with",
+     "goto": "out"
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "Yes. I did. Then we finish this at the coast.",
+     "id": "against"
+    },
+    {
+     "id": "out",
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "cs_coast",
+   "title": "The Last Guard",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_resonator",
+   "cast": [
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat the last guard.",
+   "steps": [
+    {
+     "branch": [
+      {
+       "when": "drusilla_redeemed",
+       "goto": "with"
+      }
+     ]
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "No counting this time.",
+     "goto": "out"
+    },
+    {
+     "speaker": "VEX",
+     "text": "Even you, Drusilla? Then I will send my own shadow.",
+     "id": "with"
+    },
+    {
+     "id": "out",
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "cs_ember5",
+   "title": "The Last Ember",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_resonator",
+   "cast": [
+    "hero"
+   ],
+   "mood": "win",
+   "task": "Walk into the Sun Gate.",
+   "steps": [
+    {
+     "text": "EMBER 5 OF 5",
+     "dur": 2.4,
+     "sfx": "pickup2",
+     "effects": [
+      {
+       "emit": {
+        "type": "ember.won",
+        "data": {
+         "n": 5
+        }
+       }
+      }
+     ]
+    },
+    {
+     "by_hero": {
+      "juno": "All five. Now let us turn the lights on.",
+      "imre": "All the parts are here. Time to build a sun.",
+      "ana": "One more flight. The big one.",
+      "brannoch": "All five. Now we go and end it.",
+      "sable": "Got them all. Now for the thief.",
+      "echo": "Nobody ever got this far. Nobody."
+     }
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "He is waiting in the last castle. Bring him the dawn."
+    }
+   ]
+  },
+  {
+   "id": "cs_arena",
+   "title": "The Regent's Army",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_cinder_hall",
+   "cast": [
+    "vex",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat his last guards.",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "All five, and you carried them here for me. Thank you."
+    },
+    {
+     "by_hero": {
+      "juno": "Come and take them.",
+      "imre": "I brought a hammer too.",
+      "ana": "You will have to catch me.",
+      "brannoch": "Get past me first.",
+      "sable": "You will not even see it happen.",
+      "echo": "This is for my world."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cs_vex",
+   "title": "The Hungry King",
+   "skippable": true,
+   "letterbox": true,
+   "place": "loc_cinder_hall",
+   "cast": [
+    "vex",
+    "hero"
+   ],
+   "mood": "threat",
+   "task": "Beat Regent Vex.",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "I was so cold. You would have done the same."
+    },
+    {
+     "branch": [
+      {
+       "when": {
+        "not": "drusilla_redeemed"
+       },
+       "goto": "out"
+      }
+     ]
+    },
+    {
+     "speaker": "DRUSILLA",
+     "text": "No. We would have shared."
+    },
+    {
+     "id": "out",
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "cs_choice",
+   "title": "The Sun in Your Hands",
+   "skippable": false,
+   "letterbox": true,
+   "place": "loc_cinder_hall",
+   "cast": [
+    "vex",
+    "hero"
+   ],
+   "mood": "calm",
+   "steps": [
+    {
+     "speaker": "VEX",
+     "text": "It is over. I am only an old man, and it is still dark."
+    },
+    {
+     "speaker": "OSTROW",
+     "text": "The sun is yours to place. Choose well."
+    },
+    {
+     "text": "What do you do with the sun?",
+     "choices": [
+      {
+       "label": "Give it back to our sky",
+       "effects": [
+        {
+         "set_flag": "plan",
+         "value": "shut"
+        }
+       ]
+      },
+      {
+       "label": "Share it with both worlds",
+       "effects": [
+        {
+         "set_flag": "plan",
+         "value": "hold"
+        }
+       ]
+      },
+      {
+       "label": "Keep it for yourself",
+       "effects": [
+        {
+         "set_flag": "plan",
+         "value": "open"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_station9",
+   "title": "Captain Ostrow",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Five Embers. One Regent. You have got this."
+    }
+   ]
+  },
+  {
+   "id": "d_council",
+   "title": "Captain Ostrow",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "OSTROW",
+     "text": "Eat something. The sky can wait five minutes."
+    }
+   ]
+  },
+  {
+   "id": "d_workshop",
+   "title": "Dev Pillai",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "PILLAI",
+     "text": "If you see my good hammer, it is the one on fire."
+    }
+   ]
+  },
+  {
+   "id": "d_bell_seller",
+   "title": "The Armorer",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "ARMORER",
+     "text": "Lost lanterns are out there. Each one makes you stronger."
+    }
+   ]
+  }
+ ]
+}

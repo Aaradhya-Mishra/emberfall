@@ -1,0 +1,188 @@
+{
+ "quests": [
+  {
+   "id": "qn0",
+   "title": "Endless Nights",
+   "kind": "main",
+   "district": "lanternside",
+   "repeatable": true,
+   "requires": {
+    "all": [
+     "endless",
+     {
+      "flag": "night_turn",
+      "is": 0
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "flares",
+     "count": 6,
+     "text": "Win Flares."
+    },
+    {
+     "type": "boss",
+     "target": "boss_shadow",
+     "text": "Beat the Regent's Shadow.",
+     "how": "Survive the night.",
+     "id": "s2"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    },
+    {
+     "add": "night",
+     "amount": 1
+    },
+    {
+     "emit": {
+      "type": "night.done",
+      "data": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "qn1",
+   "title": "Endless Nights",
+   "kind": "main",
+   "district": "lanternside",
+   "repeatable": true,
+   "requires": {
+    "all": [
+     "endless",
+     {
+      "flag": "night_turn",
+      "is": 1
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "flares",
+     "count": 6,
+     "text": "Win Flares."
+    },
+    {
+     "type": "boss",
+     "target": "boss_gorrow",
+     "text": "Beat Gorrow.",
+     "how": "Survive the night.",
+     "id": "s2"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    },
+    {
+     "add": "night",
+     "amount": 1
+    },
+    {
+     "emit": {
+      "type": "night.done",
+      "data": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "qn2",
+   "title": "Endless Nights",
+   "kind": "main",
+   "district": "lanternside",
+   "repeatable": true,
+   "requires": {
+    "all": [
+     "endless",
+     {
+      "flag": "night_turn",
+      "is": 2
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "flares",
+     "count": 6,
+     "text": "Win Flares."
+    },
+    {
+     "type": "boss",
+     "target": "boss_choir",
+     "text": "Beat the Choir.",
+     "how": "Survive the night.",
+     "id": "s2"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    },
+    {
+     "add": "night",
+     "amount": 1
+    },
+    {
+     "emit": {
+      "type": "night.done",
+      "data": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "qn3",
+   "title": "Endless Nights",
+   "kind": "main",
+   "district": "lanternside",
+   "repeatable": true,
+   "requires": {
+    "all": [
+     "endless",
+     {
+      "flag": "night_turn",
+      "is": 3
+     }
+    ]
+   },
+   "steps": [
+    {
+     "id": "s1",
+     "type": "flares",
+     "count": 6,
+     "text": "Win Flares."
+    },
+    {
+     "type": "boss",
+     "target": "boss_drusilla2",
+     "text": "Beat the Counting Knight.",
+     "how": "Survive the night.",
+     "id": "s2"
+    }
+   ],
+   "on_complete": [
+    {
+     "xp": 300
+    },
+    {
+     "add": "night",
+     "amount": 1
+    },
+    {
+     "emit": {
+      "type": "night.done",
+      "data": {}
+     }
+    }
+   ]
+  }
+ ]
+}

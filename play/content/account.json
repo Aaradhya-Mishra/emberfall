@@ -1,0 +1,7 @@
+{
+  "_help": "Leave mode as dev until you finish docs/ACCOUNT-SETUP.md. Then set mode to supabase and paste the two values. The anon key is meant to be public (never paste the service_role key).",
+  "mode": "dev",
+  "supabaseUrl": "",
+  "supabaseAnonKey": "",
+  "resendSeconds": 60
+}

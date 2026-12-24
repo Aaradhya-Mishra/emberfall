@@ -1,0 +1,308 @@
+{
+ "config": {
+  "max_active": 3,
+  "spawn_interval": [
+   90,
+   40
+  ],
+  "max_enemies": 22,
+  "default_timeout_minutes": 15,
+  "default_pool": [
+   {
+    "type": "drone",
+    "weight": 4
+   },
+   {
+    "type": "raider",
+    "weight": 3
+   },
+   {
+    "type": "sniper",
+    "weight": 1.5
+   },
+   {
+    "type": "brute",
+    "weight": 1
+   }
+  ]
+ },
+ "templates": [
+  {
+   "id": "inc_fracture",
+   "name": "Fracture Seal",
+   "min_phase": 1,
+   "weights": {
+    "1": 4,
+    "2": 4,
+    "3": 3,
+    "4": 3,
+    "5": 2,
+    "6": 0
+   },
+   "districts": [
+    "lanternside",
+    "foundry_row",
+    "greenreach",
+    "undercity",
+    "spires"
+   ],
+   "variants": [
+    {
+     "id": "fract_a",
+     "best_with": [
+      "echo",
+      "sable"
+     ]
+    },
+    {
+     "id": "fract_b",
+     "best_with": [
+      "juno"
+     ]
+    },
+    {
+     "id": "fract_c",
+     "best_with": [
+      "imre"
+     ]
+    }
+   ],
+   "timeout_minutes": {
+    "phase_1": 20,
+    "phase_4": 12
+   },
+   "radius": 26,
+   "budget": 9,
+   "waves": 2,
+   "xp": 70,
+   "pressure_relief": 2,
+   "closes_fracture": true,
+   "announce": "A Fracture opens",
+   "on_success": [
+    {
+     "add": "pressure",
+     "amount": -1
+    },
+    {
+     "grant": "salvage",
+     "amount": 20
+    }
+   ],
+   "on_timeout": [
+    {
+     "add": "pressure",
+     "amount": 2
+    },
+    {
+     "add": "district_control",
+     "district": "$here",
+     "amount": -6
+    }
+   ]
+  },
+  {
+   "id": "inc_raid",
+   "name": "Salvage Raid",
+   "min_phase": 2,
+   "weights": {
+    "1": 0,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 2,
+    "6": 0
+   },
+   "districts": [
+    "foundry_row",
+    "lanternside",
+    "spires"
+   ],
+   "variants": [
+    {
+     "id": "raid_pier",
+     "best_with": [
+      "brannoch"
+     ]
+    },
+    {
+     "id": "raid_crane",
+     "best_with": [
+      "imre",
+      "juno"
+     ]
+    }
+   ],
+   "timeout_minutes": {
+    "phase_2": 20,
+    "phase_4": 12
+   },
+   "radius": 32,
+   "budget": 14,
+   "xp": 110,
+   "announce": "Salvage Raid",
+   "on_success": [
+    {
+     "add": "pressure",
+     "amount": -2
+    },
+    {
+     "grant": "salvage",
+     "amount": 40
+    }
+   ],
+   "on_timeout": [
+    {
+     "add": "pressure",
+     "amount": 3
+    },
+    {
+     "add": "district_control",
+     "district": "$here",
+     "amount": -10
+    }
+   ]
+  },
+  {
+   "id": "inc_rescue",
+   "name": "Collapse Rescue",
+   "min_phase": 1,
+   "weights": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 2,
+    "6": 0
+   },
+   "districts": [
+    "lanternside",
+    "foundry_row",
+    "greenreach"
+   ],
+   "variants": [
+    {
+     "id": "rescue_block",
+     "best_with": [
+      "brannoch",
+      "juno"
+     ]
+    },
+    {
+     "id": "rescue_tower",
+     "best_with": [
+      "ana"
+     ]
+    }
+   ],
+   "objective": "survive",
+   "survive_seconds": 40,
+   "radius": 24,
+   "budget": 6,
+   "xp": 60,
+   "announce": "Building collapse",
+   "on_success": [
+    {
+     "add": "morale",
+     "amount": 3
+    },
+    {
+     "add_rep": "lanternside_council",
+     "amount": 2
+    }
+   ],
+   "on_timeout": [
+    {
+     "add": "morale",
+     "amount": -4
+    },
+    {
+     "add": "pressure",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "id": "inc_hush",
+   "name": "Hush Pocket",
+   "min_phase": 3,
+   "weights": {
+    "3": 3,
+    "4": 3,
+    "5": 2
+   },
+   "districts": [
+    "undercity",
+    "spires",
+    "lanternside"
+   ],
+   "variants": [
+    {
+     "id": "hush_a",
+     "best_with": [
+      "sable",
+      "echo"
+     ]
+    }
+   ],
+   "radius": 28,
+   "budget": 14,
+   "xp": 140,
+   "announce": "Hush field detected",
+   "on_success": [
+    {
+     "grant": "echoes",
+     "amount": 2
+    }
+   ],
+   "on_timeout": [
+    {
+     "add": "pressure",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "id": "inc_contest",
+   "name": "Contested District",
+   "min_phase": 4,
+   "weights": {
+    "4": 4,
+    "5": 3
+   },
+   "districts": [
+    "lanternside",
+    "foundry_row",
+    "spires",
+    "greenreach"
+   ],
+   "variants": [
+    {
+     "id": "contest_a",
+     "best_with": [
+      "brannoch"
+     ]
+    }
+   ],
+   "objective": "survive",
+   "survive_seconds": 70,
+   "radius": 34,
+   "budget": 18,
+   "xp": 200,
+   "announce": "District contested",
+   "on_success": [
+    {
+     "add": "district_control",
+     "district": "$here",
+     "amount": 12
+    }
+   ],
+   "on_timeout": [
+    {
+     "add": "district_control",
+     "district": "$here",
+     "amount": -15
+    }
+   ]
+  }
+ ]
+}

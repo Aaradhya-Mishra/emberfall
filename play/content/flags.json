@@ -1,0 +1,13 @@
+{
+ "_note": "Flag registry (docs 9.7). Used for debug overlay and validation only; flags may still be created freely.",
+ "flags": {
+  "act": "int",
+  "phase": "int",
+  "pressure": "int",
+  "morale": "int",
+  "plan": "open|hold|shut",
+  "lead_hero": "hero id",
+  "archive_shared": "bool",
+  "act1_evacuation": "ferry|hospital|split"
+ }
+}

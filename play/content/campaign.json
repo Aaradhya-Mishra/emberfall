@@ -1,0 +1,297 @@
+{
+ "start": {
+  "flags": {
+   "act": 1,
+   "phase": 1,
+   "pressure": 45,
+   "morale": 50,
+   "hero_alive_juno": true,
+   "hero_alive_imre": true,
+   "hero_alive_ana": true,
+   "hero_alive_brannoch": true,
+   "hero_alive_sable": true,
+   "hero_alive_echo": true,
+   "fractures_closed": 0,
+   "echoes": 0,
+   "salvage": 0,
+   "embers": 0,
+   "night": 0,
+   "night_turn": 0,
+   "story_version": 3
+  },
+  "hero": "juno",
+  "pos": {
+   "x": -440,
+   "z": 450
+  },
+  "district": "lanternside",
+  "cutscene": "cs_01"
+ },
+ "pressure": {
+  "drift_per_min": 0,
+  "drift_while_main": false
+ },
+ "acts": [
+  {
+   "id": 1,
+   "title": "The Dark Morning",
+   "region": "the Citadel",
+   "main_quests": [
+    "q101",
+    "q102",
+    "q103",
+    "c1_doors",
+    "c1_lamps",
+    "c1_pit",
+    "c1_song",
+    "c1_x1",
+    "c1_x2",
+    "c1_x3",
+    "c1_x4",
+    "q104"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q104",
+    "state": "complete"
+   },
+   "ember": 1
+  },
+  {
+   "id": 2,
+   "title": "The Long Road",
+   "region": "the Siege Fields",
+   "main_quests": [
+    "c2_road",
+    "c2_fires",
+    "c2_water",
+    "c2_camp",
+    "c2_cart",
+    "c2_line",
+    "c2_x1",
+    "c2_x2",
+    "c2_x3",
+    "c2_x4",
+    "c2_x5",
+    "c2_krag"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "c2_krag",
+    "state": "complete"
+   }
+  },
+  {
+   "id": 3,
+   "title": "Seven Seconds",
+   "region": "the Forge Bastion",
+   "main_quests": [
+    "c3_mine",
+    "c3_ore",
+    "q201",
+    "c3_hammer",
+    "q202",
+    "c3_pass",
+    "c3_x1",
+    "c3_x2",
+    "c3_x3",
+    "c3_x4",
+    "c3_x5",
+    "q203"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q203",
+    "state": "complete"
+   },
+   "ember": 2
+  },
+  {
+   "id": 4,
+   "title": "The Machine",
+   "region": "the Shattered Spires",
+   "main_quests": [
+    "c4_ice",
+    "c4_beacon",
+    "q301",
+    "c4_lens",
+    "q302",
+    "c4_heart",
+    "c4_x1",
+    "c4_x2",
+    "c4_x3",
+    "c4_x4",
+    "c4_x5",
+    "q303"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q303",
+    "state": "complete"
+   },
+   "ember": 3
+  },
+  {
+   "id": 5,
+   "title": "The Song Below",
+   "region": "the Sunken Crypts",
+   "main_quests": [
+    "c5_ropes",
+    "c5_shrine",
+    "q401",
+    "c5_chain",
+    "q402",
+    "c5_mirror",
+    "c5_x1",
+    "c5_x2",
+    "c5_x3",
+    "c5_x4",
+    "c5_x5",
+    "q403"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q403",
+    "state": "complete"
+   },
+   "ember": 4
+  },
+  {
+   "id": 6,
+   "title": "The Sleeping Wood",
+   "region": "the Withered Grove",
+   "main_quests": [
+    "c6_lodge",
+    "c6_snow",
+    "c6_wood",
+    "c6_moths",
+    "c6_stars",
+    "c6_x1",
+    "c6_x2",
+    "c6_x3",
+    "c6_x4",
+    "c6_x5",
+    "c6_thorn",
+    "q501"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q501",
+    "state": "complete"
+   }
+  },
+  {
+   "id": 7,
+   "title": "The Circle",
+   "region": "the Choirstone Circle",
+   "main_quests": [
+    "c7_monks",
+    "c7_crater",
+    "c7_circle",
+    "c7_trials",
+    "c7_trials2",
+    "c7_trials3",
+    "c7_x1",
+    "c7_x2",
+    "c7_x3",
+    "c7_x4",
+    "c7_x5",
+    "c7_keeper"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "c7_keeper",
+    "state": "complete"
+   }
+  },
+  {
+   "id": 8,
+   "title": "The Truth",
+   "region": "the Rift Coast",
+   "main_quests": [
+    "c8_caves",
+    "c8_light",
+    "c8_beach",
+    "c8_market",
+    "c8_archive",
+    "c8_x1",
+    "c8_x2",
+    "c8_x3",
+    "c8_x4",
+    "c8_x5",
+    "q502"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q502",
+    "state": "complete"
+   },
+   "ember": 5
+  },
+  {
+   "id": 9,
+   "title": "The Last Castle",
+   "region": "the Ashen Colosseum",
+   "main_quests": [
+    "c9_road",
+    "c9_bones",
+    "c9_gate",
+    "c9_guard",
+    "c9_dark",
+    "c9_x1",
+    "c9_x2",
+    "c9_x3",
+    "c9_x4",
+    "c9_x5",
+    "q601"
+   ],
+   "on_gate": [],
+   "gate": {
+    "quest": "q601",
+    "state": "complete"
+   }
+  }
+ ],
+ "phases": [
+  {
+   "id": 1,
+   "name": "The Dark",
+   "pressure_floor": 0,
+   "pressure_ceiling": 100
+  }
+ ],
+ "ending_quest": "q601",
+ "story_version": 3,
+ "chapters": [
+  {
+   "n": 1,
+   "name": "The Stolen Forge",
+   "line": "They melt sunlight into swords.",
+   "after": "cs_ember1"
+  },
+  {
+   "n": 2,
+   "name": "The Armor That Walks",
+   "line": "Nobody is inside it.",
+   "after": "cs_04b"
+  },
+  {
+   "n": 3,
+   "name": "The Drowned Song",
+   "line": "Something sings under the crypts.",
+   "after": "cs_ember3"
+  },
+  {
+   "n": 4,
+   "name": "The King Who Ate the Sun",
+   "line": "One mother deserves the truth.",
+   "after": "cs_ember4"
+  },
+  {
+   "n": 5,
+   "name": "Emberfall",
+   "line": "All five Embers. One last castle.",
+   "after": "cs_ember5"
+  }
+ ]
+}

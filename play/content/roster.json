@@ -1,0 +1,285 @@
+{
+ "startHero": "juno",
+ "swapCooldown": 1.5,
+ "heroes": [
+  {
+   "id": "juno",
+   "name": "Juno Vale",
+   "codename": "Stormline",
+   "color": "#c8782e",
+   "model": {
+    "scale": 1,
+    "armor": "#1d2a4a",
+    "trim": "#c8782e",
+    "glow": "#ffb060",
+    "cape": null
+   },
+   "kit": {
+    "hp": 125,
+    "energy": 100,
+    "speed": 9.5,
+    "sprint": 16.15,
+    "jump": 12,
+    "fly": {
+     "speed": 30,
+     "cost": 6
+    },
+    "strike": {
+     "dmg": 26,
+     "range": 3.4,
+     "cd": 0.4
+    },
+    "blast": {
+     "dmg": 24,
+     "cost": 9,
+     "cd": 0.3,
+     "speed": 75,
+     "size": 0.32,
+     "color": "#ffc070"
+    },
+    "dash": {
+     "dist": 9,
+     "cd": 1.6,
+     "cost": 10
+    }
+   },
+   "ability": {
+    "name": "Chain Bolt",
+    "icon": "⚡",
+    "desc": "Lightning jumps between up to 4 nearby foes."
+   }
+  },
+  {
+   "id": "imre",
+   "name": "Imre Tolliver",
+   "codename": "Gantry",
+   "color": "#e07a28",
+   "model": {
+    "scale": 1.05,
+    "bulk": 1.2,
+    "armor": "#3a3a40",
+    "trim": "#e07a28",
+    "glow": "#ffa040"
+   },
+   "kit": {
+    "hp": 162,
+    "energy": 110,
+    "speed": 8.2,
+    "sprint": 13.939999999999998,
+    "jump": 10,
+    "fly": null,
+    "strike": {
+     "dmg": 30,
+     "range": 3.4,
+     "cd": 0.5
+    },
+    "blast": {
+     "dmg": 34,
+     "cost": 14,
+     "cd": 0.55,
+     "speed": 60,
+     "size": 0.45,
+     "color": "#ffa040"
+    },
+    "dash": {
+     "dist": 7,
+     "cd": 2.2,
+     "cost": 12
+    }
+   },
+   "ability": {
+    "name": "Ground Slam",
+    "icon": "✊",
+    "desc": "Smash the ground. Foes around you are hurt and flung back."
+   }
+  },
+  {
+   "id": "ana",
+   "name": "Ana Sorrel",
+   "codename": "Tailwind",
+   "color": "#b8452e",
+   "model": {
+    "scale": 0.95,
+    "armor": "#c7b9a0",
+    "trim": "#b8452e",
+    "glow": "#ff7a5a",
+    "cape": "#8e2a1e",
+    "capeW": 0.9,
+    "capeH": 1.0
+   },
+   "kit": {
+    "hp": 106,
+    "energy": 100,
+    "speed": 11,
+    "sprint": 18.7,
+    "jump": 13,
+    "fly": {
+     "speed": 36,
+     "cost": 4
+    },
+    "strike": {
+     "dmg": 20,
+     "range": 3,
+     "cd": 0.26
+    },
+    "blast": {
+     "dmg": 15,
+     "cost": 6,
+     "cd": 0.2,
+     "speed": 85,
+     "size": 0.25,
+     "color": "#ff7a5a"
+    },
+    "dash": {
+     "dist": 12,
+     "cd": 1.2,
+     "cost": 8,
+     "free": true
+    }
+   },
+   "ability": {
+    "name": "Sky Volley",
+    "icon": "➶",
+    "desc": "Fire a fan of five fast shots ahead of you."
+   }
+  },
+  {
+   "id": "brannoch",
+   "name": "Brannoch Teague",
+   "codename": "Firebreak",
+   "color": "#e0b020",
+   "model": {
+    "scale": 1.2,
+    "bulk": 1.45,
+    "armor": "#2c2f36",
+    "trim": "#e0b020",
+    "glow": "#ffd040"
+   },
+   "kit": {
+    "hp": 238,
+    "energy": 80,
+    "speed": 7.4,
+    "sprint": 12.58,
+    "jump": 11,
+    "fly": null,
+    "strike": {
+     "dmg": 42,
+     "range": 4.4,
+     "cd": 0.6
+    },
+    "blast": {
+     "dmg": 30,
+     "cost": 16,
+     "cd": 0.7,
+     "speed": 50,
+     "size": 0.5,
+     "color": "#ffd040"
+    },
+    "dash": {
+     "dist": 6,
+     "cd": 2.4,
+     "cost": 14
+    }
+   },
+   "ability": {
+    "name": "Iron Wall",
+    "icon": "⛨",
+    "desc": "Raise a shield. You take no damage for 3 seconds."
+   }
+  },
+  {
+   "id": "sable",
+   "name": "Iwa Nakagawa",
+   "codename": "Latchkey",
+   "color": "#8a4adf",
+   "model": {
+    "scale": 0.97,
+    "armor": "#15151c",
+    "trim": "#8a4adf",
+    "glow": "#b080ff",
+    "cape": null
+   },
+   "kit": {
+    "hp": 100,
+    "energy": 100,
+    "speed": 10.5,
+    "sprint": 17.849999999999998,
+    "jump": 12,
+    "fly": null,
+    "strike": {
+     "dmg": 28,
+     "range": 3,
+     "cd": 0.3
+    },
+    "blast": {
+     "dmg": 18,
+     "cost": 7,
+     "cd": 0.25,
+     "speed": 80,
+     "size": 0.25,
+     "color": "#b080ff"
+    },
+    "dash": {
+     "dist": 14,
+     "cd": 0.9,
+     "cost": 6,
+     "free": true
+    }
+   },
+   "ability": {
+    "name": "Shadow Step",
+    "icon": "◐",
+    "desc": "Vanish and reappear ahead. Foes where you land are struck."
+   }
+  },
+  {
+   "id": "echo",
+   "name": "Tomas Adeyemi-Lind",
+   "codename": "Hourless",
+   "color": "#8ad0ff",
+   "model": {
+    "scale": 1,
+    "armor": "#7a7f88",
+    "trim": "#8ad0ff",
+    "glow": "#a0e8ff",
+    "cape": "#4a5060",
+    "capeW": 0.6,
+    "capeH": 1.1
+   },
+   "kit": {
+    "hp": 119,
+    "energy": 120,
+    "speed": 9,
+    "sprint": 15.299999999999999,
+    "jump": 12,
+    "fly": {
+     "speed": 28,
+     "cost": 5
+    },
+    "strike": {
+     "dmg": 22,
+     "range": 3.4,
+     "cd": 0.42
+    },
+    "blast": {
+     "dmg": 20,
+     "cost": 10,
+     "cd": 0.4,
+     "speed": 65,
+     "size": 0.4,
+     "color": "#a0e8ff"
+    },
+    "dash": {
+     "dist": 10,
+     "cd": 1.7,
+     "cost": 10
+    }
+   },
+   "ability": {
+    "name": "Time Snare",
+    "icon": "⌛",
+    "desc": "Pull foes in and freeze their attacks for 3 seconds."
+   }
+  }
+ ]
+}

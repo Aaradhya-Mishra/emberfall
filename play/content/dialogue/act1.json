@@ -1,0 +1,526 @@
+{
+ "cutscenes": [
+  {
+   "id": "cs_01",
+   "title": "Blackout",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "static",
+      "from": [
+       0,
+       230,
+       260
+      ],
+      "to": [
+       0,
+       40,
+       -60
+      ],
+      "drift": [
+       0,
+       -10,
+       -40
+      ]
+     },
+     "text": "...we are getting reports from across the fields. No power. No signal. People are saying the sky is... splitting.",
+     "speaker": "NEWS ANCHOR",
+     "fade": "in",
+     "music": "amb-drone",
+     "dur": 6
+    },
+    {
+     "cam": {
+      "mode": "static",
+      "from": [
+       -60,
+       18,
+       120
+      ],
+      "to": [
+       0,
+       40,
+       -200
+      ],
+      "drift": [
+       0,
+       6,
+       0
+      ]
+     },
+     "text": "Gatehouse, all units, this is Teague. I need every fighter we've got.",
+     "speaker": "BRANNOCH",
+     "dur": 5,
+     "sfx": "portal"
+    },
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "text": "E M B E R F A L L",
+     "dur": 3.5,
+     "fade": "in"
+    }
+   ],
+   "letterbox": true,
+   "once": true
+  },
+  {
+   "id": "cs_station9",
+   "title": "The Gatehouse",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "speaker": "BRANNOCH",
+     "text": "Every torch in the Citadel is dark. The sky is cracking and you walked in. Good. The Citadel is first. Start at the War Camp."
+    },
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "speaker": "BRANNOCH",
+     "text": "Swap with anyone on the roster when you need a different edge. Press {key:swap} for the next hero, or {key:hero1}-{key:hero6}."
+    }
+   ]
+  },
+  {
+   "id": "cs_02",
+   "title": "The First Landing",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_night_market"
+      },
+      "radius": 42,
+      "height": 16,
+      "speed": 0.15
+     },
+     "text": "A piece of a stone plaza falls through the sky and lands in the middle of the war camp.",
+     "dur": 4.5,
+     "sfx": "portal"
+    },
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_night_market"
+      },
+      "radius": 16,
+      "height": 3,
+      "speed": 0.1
+     },
+     "speaker": "VEX",
+     "text": "Don't run. Running is for those who think there's somewhere to go.",
+     "dur": 4.5,
+     "spawn": [
+      {
+       "actor": "vex",
+       "model": "boss",
+       "at": [
+        96,
+        0,
+        -62
+       ],
+       "scale": 1.9
+      }
+     ]
+    },
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "actor": "vex"
+      },
+      "radius": 9,
+      "height": 3,
+      "speed": 0.1
+     },
+     "speaker": "VEX",
+     "text": "Child, I have been the civilians. I have watched a sun go out. You will understand soon.",
+     "dur": 5.5
+    },
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "actor": "vex"
+      },
+      "radius": 7,
+      "height": 2.2,
+      "speed": 0.05
+     },
+     "speaker": "VEX",
+     "text": "Your world is already a ruin. I am only counting the days.",
+     "dur": 4.5,
+     "despawn": [
+      "vex"
+     ],
+     "sfx": "zap",
+     "effects": [
+      {
+       "set_flag": "vex_seen",
+       "value": true
+      }
+     ]
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_03",
+   "title": "What Imre Knew",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "static",
+      "from": [
+       -488,
+       8,
+       -26
+      ],
+      "to": [
+       -500,
+       3,
+       -40
+      ]
+     },
+     "speaker": "IMRE",
+     "text": "I was there the night it opened. I told them it was unstable. They ran it anyway.",
+     "dur": 5
+    },
+    {
+     "cam": {
+      "mode": "static",
+      "from": [
+       -492,
+       6,
+       -32
+      ],
+      "to": [
+       -500,
+       3,
+       -40
+      ]
+     },
+     "speaker": "ANA",
+     "text": "And you left.",
+     "dur": 2.5
+    },
+    {
+     "cam": {
+      "mode": "static",
+      "from": [
+       -488,
+       8,
+       -26
+      ],
+      "to": [
+       -500,
+       3,
+       -40
+      ]
+     },
+     "speaker": "IMRE",
+     "text": "I left. Because I thought if I wasn't there, it wasn't mine. Now I think the only person who can close this is the one who helped open it.",
+     "dur": 7,
+     "effects": [
+      {
+       "set_flag": "imre_confessed",
+       "value": true
+      }
+     ]
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_04",
+   "title": "The Hollow Knight",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_freight_yards"
+      },
+      "radius": 34,
+      "height": 22,
+      "speed": 0.08
+     },
+     "speaker": "DRUSILLA",
+     "text": "Seven seconds. That's how long it takes a trained soldier to decide whether you're worth killing.",
+     "dur": 6,
+     "spawn": [
+      {
+       "actor": "drusilla",
+       "model": "boss",
+       "at": [
+        -420,
+        0,
+        80
+       ],
+       "scale": 1.5
+      }
+     ]
+    },
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "actor": "drusilla"
+      },
+      "radius": 10,
+      "height": 3,
+      "speed": 0.1
+     },
+     "speaker": "DRUSILLA",
+     "text": "You're at six.",
+     "dur": 3,
+     "despawn": [
+      "drusilla"
+     ]
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_04b",
+   "title": "The Hollow Knight (after)",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_freight_yards"
+      },
+      "radius": 20,
+      "height": 6,
+      "speed": 0.1
+     },
+     "speaker": "DRUSILLA",
+     "text": "The Regent doesn't need me to win. He only needs me to finish.",
+     "dur": 5
+    },
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_freight_yards"
+      },
+      "radius": 14,
+      "height": 4,
+      "speed": 0.1
+     },
+     "text": "She rift-steps away. Her helmet is left on the ground, cracked. Inside, a child's drawing of a sun.",
+     "dur": 5,
+     "effects": [
+      {
+       "set_flag": "drusilla_helmet",
+       "value": true
+      }
+     ]
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_05",
+   "title": "The Evacuation",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_ferry"
+      },
+      "radius": 40,
+      "height": 18,
+      "speed": 0.1
+     },
+     "speaker": "BRANNOCH",
+     "text": "I can hold the gate. One of you take the infirmary.",
+     "dur": 5
+    },
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "text": "Where do you go?",
+     "dur": 0.5,
+     "choices": [
+      {
+       "label": "Save the gate",
+       "effects": [
+        {
+         "set_flag": "act1_evacuation",
+         "value": "ferry"
+        },
+        {
+         "add": "morale",
+         "amount": 6
+        },
+        {
+         "add_rep": "foundry_union",
+         "amount": 5
+        }
+       ],
+       "goto": "after"
+      },
+      {
+       "label": "Save the infirmary",
+       "effects": [
+        {
+         "set_flag": "act1_evacuation",
+         "value": "hospital"
+        },
+        {
+         "add_rep": "venn_foundation",
+         "amount": 10
+        },
+        {
+         "add_rep": "foundry_union",
+         "amount": -10
+        }
+       ],
+       "goto": "after"
+      },
+      {
+       "label": "Split the team",
+       "effects": [
+        {
+         "set_flag": "act1_evacuation",
+         "value": "split"
+        },
+        {
+         "add": "pressure",
+         "amount": 2
+        }
+       ],
+       "goto": "after"
+      }
+     ]
+    },
+    {
+     "id": "after",
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_ferry"
+      },
+      "radius": 30,
+      "height": 10,
+      "speed": 0.1
+     },
+     "text": "Whatever you chose, the Citadel will remember.",
+     "dur": 3.5
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_aftermath",
+   "title": "Aftermath",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "speaker": "BRANNOCH",
+     "text": "${act1_evacuation} is what we chose, and we live with it. Now the real work starts."
+    }
+   ]
+  },
+  {
+   "id": "cs_phase2",
+   "title": "The Salvage",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "orbit",
+      "target": {
+       "poi": "loc_station9"
+      },
+      "radius": 60,
+      "height": 50,
+      "speed": 0.1
+     },
+     "text": "Whole towers are being pulled out of other worlds. Vex is salvaging this land.",
+     "dur": 5,
+     "music": "amb-pulse"
+    }
+   ],
+   "letterbox": true
+  },
+  {
+   "id": "cs_q201",
+   "title": "The Map Changes",
+   "skippable": true,
+   "steps": [
+    {
+     "cam": {
+      "mode": "hero"
+     },
+     "speaker": "IMRE",
+     "text": "The Seam is wider than any model I built. Whatever is coming, we are out of time to be careful."
+    }
+   ]
+  },
+  {
+   "id": "d_station9",
+   "title": "Brannoch",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "BRANNOCH",
+     "text": "The forges are cold, but the crew isn't. Keep the Citadel breathing."
+    }
+   ]
+  },
+  {
+   "id": "d_council",
+   "title": "Citadel Council",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "MARGUERITE OSTROW",
+     "text": "We will keep the lanterns lit as long as you keep the sky from falling on them."
+    }
+   ]
+  },
+  {
+   "id": "d_workshop",
+   "title": "Gantry's Workshop",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "IMRE",
+     "text": "Bring me salvage and I'll turn it into something that fights back."
+    }
+   ]
+  },
+  {
+   "id": "d_bell_seller",
+   "title": "The Bell Seller",
+   "skippable": true,
+   "steps": [
+    {
+     "speaker": "BELL SELLER",
+     "text": "A man in bronze armor took my best bell and it sang a song I did not know. Find the echoes he left behind and bring them to me."
+    }
+   ]
+  }
+ ]
+}

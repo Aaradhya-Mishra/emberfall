@@ -1,0 +1,581 @@
+{
+ "_note": "The 30-second loop (src/game/SunLoop.js). kinds = Flare types, boons = pick 1 of 3 after every `per_boon` Flares.",
+ "per_boon": 4,
+ "distance": [
+  52,
+  82
+ ],
+ "streak_seconds": 40,
+ "golden_chance": 0.12,
+ "xp": 34,
+ "heal": 0.2,
+ "energy": 0.5,
+ "scale": {
+  "hp_per_chapter": 1.1,
+  "dmg_per_chapter": 0.42,
+  "hp_per_night": 0.3,
+  "dmg_per_night": 0.1,
+  "boss_per_chapter": 1.4,
+  "hp_base": 1.35,
+  "boss_base": 4
+ },
+ "ember_bonus": 0.08,
+ "coach": [
+  "Hit with {key:attack}.",
+  "Shoot with {key:blast}. Good against gargoyles.",
+  "Press {key:ability} for your Special."
+ ],
+ "kinds": {
+  "smash": {
+   "name": "SMASH",
+   "how": "Beat everyone.",
+   "radius": 17,
+   "from": 1
+  },
+  "hold": {
+   "name": "HOLD THE LIGHT",
+   "how": "Stay inside the ring of light.",
+   "radius": 10,
+   "from": 2,
+   "seconds": 12
+  },
+  "hunt": {
+   "name": "HUNT",
+   "how": "Beat the strong one.",
+   "radius": 17,
+   "from": 3
+  },
+  "run": {
+   "name": "SPARK RUN",
+   "how": "Grab every spark before time runs out.",
+   "radius": 16,
+   "from": 4,
+   "seconds": 16,
+   "sparks": 8
+  }
+ },
+ "order": {
+  "1": [
+   "smash"
+  ],
+  "2": [
+   "smash",
+   "hold"
+  ],
+  "3": [
+   "hold",
+   "smash",
+   "hold"
+  ],
+  "4": [
+   "hunt",
+   "smash",
+   "hold"
+  ],
+  "5": [
+   "run",
+   "smash",
+   "hunt"
+  ],
+  "6": [
+   "smash",
+   "run",
+   "hold"
+  ],
+  "7": [
+   "hunt",
+   "run",
+   "smash"
+  ],
+  "8": [
+   "hold",
+   "hunt",
+   "run",
+   "smash"
+  ],
+  "9": [
+   "smash",
+   "hunt",
+   "hold",
+   "run"
+  ]
+ },
+ "packs": {
+  "1": [
+   [
+    "raider",
+    "drone",
+    "raider",
+    "raider",
+    "drone"
+   ],
+   [
+    "drone",
+    "raider",
+    "drone",
+    "raider",
+    "drone",
+    "raider"
+   ],
+   [
+    "raider",
+    "raider",
+    "raider",
+    "drone",
+    "raider"
+   ]
+  ],
+  "2": [
+   [
+    "raider",
+    "hound",
+    "hound",
+    "raider",
+    "drone",
+    "raider"
+   ],
+   [
+    "hound",
+    "raider",
+    "hound",
+    "drone",
+    "hound",
+    "raider"
+   ],
+   [
+    "raider",
+    "raider",
+    "drone",
+    "drone",
+    "raider",
+    "hound"
+   ],
+   [
+    "bomber",
+    "raider",
+    "raider",
+    "drone",
+    "raider",
+    "bomber"
+   ]
+  ],
+  "3": [
+   [
+    "smith",
+    "raider",
+    "raider",
+    "drone",
+    "smith",
+    "drone"
+   ],
+   [
+    "raider",
+    "smith",
+    "hound",
+    "raider",
+    "hound",
+    "drone"
+   ],
+   [
+    "bomber",
+    "smith",
+    "raider",
+    "drone",
+    "raider",
+    "raider"
+   ]
+  ],
+  "4": [
+   [
+    "raider",
+    "sniper",
+    "raider",
+    "drone",
+    "guard",
+    "drone"
+   ],
+   [
+    "drone",
+    "drone",
+    "raider",
+    "drone",
+    "guard",
+    "raider",
+    "drone"
+   ],
+   [
+    "hound",
+    "sniper",
+    "raider",
+    "hound",
+    "raider",
+    "sniper"
+   ]
+  ],
+  "5": [
+   [
+    "mender",
+    "raider",
+    "raider",
+    "guard",
+    "raider",
+    "drone"
+   ],
+   [
+    "raider",
+    "mender",
+    "bomber",
+    "raider",
+    "bomber",
+    "raider"
+   ],
+   [
+    "raider",
+    "brute",
+    "drone",
+    "mender",
+    "raider",
+    "drone"
+   ]
+  ],
+  "6": [
+   [
+    "splitter",
+    "raider",
+    "hound",
+    "splitter",
+    "drone",
+    "hound"
+   ],
+   [
+    "splitter",
+    "mender",
+    "raider",
+    "splitter",
+    "raider",
+    "drone"
+   ],
+   [
+    "hound",
+    "hound",
+    "splitter",
+    "hound",
+    "sniper",
+    "hound"
+   ]
+  ],
+  "7": [
+   [
+    "stalker",
+    "raider",
+    "guard",
+    "raider",
+    "drone",
+    "drone"
+   ],
+   [
+    "stalker",
+    "stalker",
+    "raider",
+    "sniper",
+    "raider",
+    "drone"
+   ],
+   [
+    "guard",
+    "mender",
+    "stalker",
+    "raider",
+    "guard",
+    "drone"
+   ]
+  ],
+  "8": [
+   [
+    "stalker",
+    "smith",
+    "bomber",
+    "sniper",
+    "raider",
+    "mender"
+   ],
+   [
+    "brute",
+    "guard",
+    "mender",
+    "hound",
+    "hound",
+    "drone"
+   ],
+   [
+    "splitter",
+    "stalker",
+    "sniper",
+    "splitter",
+    "bomber",
+    "hound"
+   ]
+  ],
+  "9": [
+   [
+    "guard",
+    "stalker",
+    "mender",
+    "brute",
+    "smith",
+    "sniper"
+   ],
+   [
+    "splitter",
+    "guard",
+    "bomber",
+    "stalker",
+    "bomber",
+    "mender"
+   ],
+   [
+    "brute",
+    "brute",
+    "mender",
+    "sniper",
+    "hound",
+    "hound",
+    "stalker"
+   ]
+  ]
+ },
+ "hunters": {
+  "1": [
+   "brute"
+  ],
+  "2": [
+   "brute"
+  ],
+  "3": [
+   "brute",
+   "smith"
+  ],
+  "4": [
+   "brute",
+   "brute"
+  ],
+  "5": [
+   "brute",
+   "mender",
+   "brute"
+  ],
+  "6": [
+   "brute",
+   "splitter",
+   "splitter"
+  ],
+  "7": [
+   "wraith",
+   "stalker"
+  ],
+  "8": [
+   "wraith",
+   "guard",
+   "mender"
+  ],
+  "9": [
+   "wraith",
+   "wraith"
+  ]
+ },
+ "boons": [
+  {
+   "id": "edge",
+   "name": "Sharp Edge",
+   "desc": "Your hits do 15% more damage.",
+   "icon": "⚔",
+   "max": 8,
+   "mods": {
+    "strikeDmg": 0.15
+   }
+  },
+  {
+   "id": "shot",
+   "name": "Hot Shot",
+   "desc": "Your shots do 20% more damage.",
+   "icon": "✹",
+   "max": 8,
+   "mods": {
+    "blastDmg": 0.2
+   }
+  },
+  {
+   "id": "skin",
+   "name": "Thick Skin",
+   "desc": "15% more health.",
+   "icon": "⛨",
+   "max": 8,
+   "mods": {
+    "hp": 0.15
+   }
+  },
+  {
+   "id": "breath",
+   "name": "Deep Breath",
+   "desc": "20% more energy, and it refills faster.",
+   "icon": "≋",
+   "max": 5,
+   "mods": {
+    "energy": 0.2,
+    "regen": 0.2
+   }
+  },
+  {
+   "id": "reach",
+   "name": "Long Reach",
+   "desc": "Your hits reach 12% further.",
+   "icon": "↔",
+   "max": 3,
+   "mods": {
+    "strikeRange": 0.12
+   }
+  },
+  {
+   "id": "chain",
+   "name": "Chain Spark",
+   "desc": "Hits jump to one more enemy.",
+   "icon": "ϟ",
+   "max": 3,
+   "proc": "chain"
+  },
+  {
+   "id": "drink",
+   "name": "Drink the Light",
+   "desc": "Heal a little for every enemy you beat.",
+   "icon": "♥",
+   "max": 3,
+   "proc": "drink"
+  },
+  {
+   "id": "burst",
+   "name": "Sunburst",
+   "desc": "Every 4th enemy you beat explodes.",
+   "icon": "✺",
+   "max": 3,
+   "proc": "burst"
+  },
+  {
+   "id": "ready",
+   "name": "Always Ready",
+   "desc": "Your Special comes back 20% faster.",
+   "icon": "◔",
+   "max": 3,
+   "proc": "ready"
+  },
+  {
+   "id": "lucky",
+   "name": "Lucky Star",
+   "desc": "More Golden Flares. They count double.",
+   "icon": "★",
+   "max": 2,
+   "proc": "lucky"
+  }
+ ],
+ "run": {
+  "_note": "src/game/Run.js. per_power = health and damage per point of Power. forge = weapon upgrades, add = bonus per rank.",
+  "per_power": 0.01,
+  "per_boss": 3,
+  "forge": {
+   "sharp": {
+    "name": "Sharpen",
+    "desc": "15% more damage.",
+    "icon": "⚔",
+    "add": 0.15,
+    "max": 8
+   },
+   "fast": {
+    "name": "Balance",
+    "desc": "Hits and shots come 8% faster.",
+    "icon": "»",
+    "add": 0.08,
+    "max": 5
+   },
+   "big": {
+    "name": "Extend",
+    "desc": "10% more reach, bigger shots.",
+    "icon": "↔",
+    "add": 0.1,
+    "max": 5
+   }
+  }
+ },
+ "chapters": 9,
+ "road": [
+  105,
+  165
+ ],
+ "second": 5,
+ "champions": {
+  "1": [
+   "raider"
+  ],
+  "2": [
+   "guard",
+   "raider"
+  ],
+  "3": [
+   "smith",
+   "brute"
+  ],
+  "4": [
+   "guard",
+   "stalker"
+  ],
+  "5": [
+   "guard",
+   "brute"
+  ],
+  "6": [
+   "splitter",
+   "brute"
+  ],
+  "7": [
+   "stalker",
+   "guard"
+  ],
+  "8": [
+   "stalker",
+   "brute"
+  ],
+  "9": [
+   "brute",
+   "wraith"
+  ]
+ },
+ "jobs": {
+  "_note": "src/game/Jobs.js. pack = enemies per group, champion_hp = captain health compared to a normal enemy of its kind.",
+  "power": 2,
+  "xp": 60,
+  "heal": 0.35,
+  "heal_part": 0.12,
+  "champion_hp": 9,
+  "runner_hp": 8,
+  "second": {
+   "rescue": 0.8,
+   "waves": 1,
+   "escort": 0.8,
+   "engines": 0,
+   "search": 0,
+   "carry": 0.7
+  },
+  "pack": {
+   "rescue": 5,
+   "engines": 3,
+   "escort": 5,
+   "waves": 4,
+   "search": 3,
+   "carry": 4
+  }
+ },
+ "warden_seals": {
+  "at": [
+   0.5
+  ],
+  "n": 2
+ }
+}

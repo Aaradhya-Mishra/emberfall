@@ -1,0 +1,266 @@
+{
+ "base": [
+  {
+   "id": "w4_two_dawns",
+   "title": "Two Dawns",
+   "when": {
+    "all": [
+     {
+      "flag": "plan",
+      "is": "hold"
+     },
+     "drusilla_redeemed"
+    ]
+   },
+   "cutscene": "cs_end_w4",
+   "text": "Drusilla has the drawing in her hand. She says yes."
+  },
+  {
+   "id": "w1_our_sun",
+   "title": "Our Sun",
+   "when": {
+    "flag": "plan",
+    "is": "shut"
+   },
+   "cutscene": "cs_end_w1",
+   "text": "Far away, another world stays dark. Somebody should go back for them."
+  },
+  {
+   "id": "w2_two_worlds",
+   "title": "One Sun, Two Worlds",
+   "when": {
+    "flag": "plan",
+    "is": "hold"
+   },
+   "cutscene": "cs_end_w2",
+   "text": "Two skies. One dawn. Nobody is left in the cold."
+  },
+  {
+   "id": "w3_new_regent",
+   "title": "The New Regent",
+   "when": {
+    "flag": "plan",
+    "is": "open"
+   },
+   "cutscene": "cs_end_w3",
+   "text": "Below you, every window goes dark, one by one."
+  }
+ ],
+ "fallback": {
+  "id": "w1_our_sun",
+  "title": "Our Sun",
+  "cutscene": "cs_end_w1",
+  "text": "Far away, another world stays dark. Somebody should go back for them."
+ },
+ "hero": {
+  "juno": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_juno_shut",
+    "title": "Juno",
+    "cutscene": "cs_end_juno_shut",
+    "text": "Juno walks the walls at sunrise, turning off lamps. For the first time in years, she goes home to sleep."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_juno_hold",
+    "title": "Juno",
+    "cutscene": "cs_end_juno_hold",
+    "text": "Juno strings a line of light between two worlds. It never goes out. She checks it every night."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_juno_open",
+    "title": "Juno",
+    "cutscene": "cs_end_juno_open",
+    "text": "Every lamp in the land now burns with Juno's light. Nobody asked her to. Nobody can turn it off."
+   }
+  ],
+  "imre": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_imre_shut",
+    "title": "Imre",
+    "cutscene": "cs_end_imre_shut",
+    "text": "Imre opens his forge and builds the town back, door by door. Every door faces the morning."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_imre_hold",
+    "title": "Imre",
+    "cutscene": "cs_end_imre_hold",
+    "text": "Imre builds a bridge between two skies. He signs it with everyone's names but his own. They add his."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_imre_open",
+    "title": "Imre",
+    "cutscene": "cs_end_imre_open",
+    "text": "Imre builds a machine to hold the sun forever. It works. He cannot remember why he built it."
+   }
+  ],
+  "ana": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_ana_shut",
+    "title": "Ana",
+    "cutscene": "cs_end_ana_shut",
+    "text": "Ana flies one lap around the new sun, just because. Then she lands. She stays for breakfast."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_ana_hold",
+    "title": "Ana",
+    "cutscene": "cs_end_ana_hold",
+    "text": "Ana carries the first letters between two worlds. She is always early."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_ana_open",
+    "title": "Ana",
+    "cutscene": "cs_end_ana_open",
+    "text": "Ana flies higher than anyone ever has. There is nobody left up there to race."
+   }
+  ],
+  "brannoch": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_brannoch_shut",
+    "title": "Brannoch",
+    "cutscene": "cs_end_brannoch_shut",
+    "text": "Brannoch rings the Gatehouse bell. This time, it means come home. Everyone does."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_brannoch_hold",
+    "title": "Brannoch",
+    "cutscene": "cs_end_brannoch_hold",
+    "text": "Brannoch opens the gate and keeps it open. There is soup for whoever walks through."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_brannoch_open",
+    "title": "Brannoch",
+    "cutscene": "cs_end_brannoch_open",
+    "text": "Brannoch stands guard over the light. Nobody gets past him. Not even the people he saved."
+   }
+  ],
+  "sable": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_sable_shut",
+    "title": "Iwa",
+    "cutscene": "cs_end_sable_shut",
+    "text": "Iwa puts the sun back. No one saw who did it. She leaves a note: you are welcome."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_sable_hold",
+    "title": "Iwa",
+    "cutscene": "cs_end_sable_hold",
+    "text": "Iwa stole a sun and gave away both halves. Worst thief alive. Best night of her life."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_sable_open",
+    "title": "Iwa",
+    "cutscene": "cs_end_sable_open",
+    "text": "Iwa finally has the one thing no one can steal. She sits with it, alone, in a very bright room."
+   }
+  ],
+  "echo": [
+   {
+    "when": {
+     "flag": "plan",
+     "is": "shut"
+    },
+    "id": "end_echo_shut",
+    "title": "Tomas",
+    "cutscene": "cs_end_echo_shut",
+    "text": "Tomas watches a sunrise he never got to see at home. He stays until noon."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "hold"
+    },
+    "id": "end_echo_hold",
+    "title": "Tomas",
+    "cutscene": "cs_end_echo_hold",
+    "text": "Tomas steps through and hears birds in a dead world. He was wrong. It does not always end the same way."
+   },
+   {
+    "when": {
+     "flag": "plan",
+     "is": "open"
+    },
+    "id": "end_echo_open",
+    "title": "Tomas",
+    "cutscene": "cs_end_echo_open",
+    "text": "Tomas closes his hand around the sun. Now he remembers where he saw this before."
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "id": "x1_seven_seconds",
+   "title": "Seven Seconds",
+   "when": {
+    "all": [
+     "drusilla_redeemed",
+     {
+      "flag": "plan",
+      "is": "shut"
+     }
+    ]
+   },
+   "cutscene": "cs_end_x1",
+   "text": "She carries one spark, for one small window."
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "_note": "Words only. Shots and effects: src/framework/scenes/endings.js",
+ "cutscenes": [
+  {
+   "id": "cs_end_w1",
+   "title": "Our Sun",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "The sun climbs over Emberfall, whole and bright."
+    },
+    {
+     "text": "The raiders drop their swords and look up."
+    },
+    {
+     "text": "Far away, another world stays dark. Somebody should go back for them."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_w2",
+   "title": "One Sun, Two Worlds",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "The sun rises softer than before. Half of it is somewhere else."
+    },
+    {
+     "text": "Across the dark, a frozen world opens its eyes."
+    },
+    {
+     "text": "Two skies. One dawn. Nobody is left in the cold."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_w3",
+   "title": "The New Regent",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "The light goes in, and it does not come out."
+    },
+    {
+     "text": "It is so warm. You will never be cold again."
+    },
+    {
+     "text": "Below you, every window goes dark, one by one."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_w4",
+   "title": "Two Dawns",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "The sun rises over two worlds at once."
+    },
+    {
+     "text": "A small girl wakes up and asks if it is morning."
+    },
+    {
+     "text": "Drusilla has the drawing in her hand. She says yes."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_x1",
+   "title": "Seven Seconds",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Drusilla counts to seven, then walks home through the last gate."
+    },
+    {
+     "text": "She carries one spark, for one small window."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_juno_shut",
+   "title": "Juno: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Juno walks the walls at sunrise, turning off lamps."
+    },
+    {
+     "text": "For the first time in years, she goes home to sleep."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_juno_hold",
+   "title": "Juno: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Juno strings a line of light between two worlds."
+    },
+    {
+     "text": "It never goes out. She checks it every night."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_juno_open",
+   "title": "Juno: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Every lamp in the land now burns with Juno's light."
+    },
+    {
+     "text": "Nobody asked her to. Nobody can turn it off."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_imre_shut",
+   "title": "Imre: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Imre opens his forge and builds the town back, door by door."
+    },
+    {
+     "text": "Every door faces the morning."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_imre_hold",
+   "title": "Imre: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Imre builds a bridge between two skies."
+    },
+    {
+     "text": "He signs it with everyone's names but his own. They add his."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_imre_open",
+   "title": "Imre: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Imre builds a machine to hold the sun forever."
+    },
+    {
+     "text": "It works. He cannot remember why he built it."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_ana_shut",
+   "title": "Ana: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Ana flies one lap around the new sun, just because."
+    },
+    {
+     "text": "Then she lands. She stays for breakfast."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_ana_hold",
+   "title": "Ana: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Ana carries the first letters between two worlds."
+    },
+    {
+     "text": "She is always early."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_ana_open",
+   "title": "Ana: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Ana flies higher than anyone ever has."
+    },
+    {
+     "text": "There is nobody left up there to race."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_brannoch_shut",
+   "title": "Brannoch: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Brannoch rings the Gatehouse bell. This time, it means come home."
+    },
+    {
+     "text": "Everyone does."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_brannoch_hold",
+   "title": "Brannoch: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Brannoch opens the gate and keeps it open."
+    },
+    {
+     "text": "There is soup for whoever walks through."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_brannoch_open",
+   "title": "Brannoch: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Brannoch stands guard over the light. Nobody gets past him."
+    },
+    {
+     "text": "Not even the people he saved."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_sable_shut",
+   "title": "Iwa: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Iwa puts the sun back. No one saw who did it."
+    },
+    {
+     "text": "She leaves a note: you are welcome."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_sable_hold",
+   "title": "Iwa: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Iwa stole a sun and gave away both halves."
+    },
+    {
+     "text": "Worst thief alive. Best night of her life."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_sable_open",
+   "title": "Iwa: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Iwa finally has the one thing no one can steal."
+    },
+    {
+     "text": "She sits with it, alone, in a very bright room."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_echo_shut",
+   "title": "Tomas: Give it back",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Tomas watches a sunrise he never got to see at home."
+    },
+    {
+     "text": "He stays until noon."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_echo_hold",
+   "title": "Tomas: Share it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Tomas steps through and hears birds in a dead world."
+    },
+    {
+     "text": "He was wrong. It does not always end the same way."
+    }
+   ]
+  },
+  {
+   "id": "cs_end_echo_open",
+   "title": "Tomas: Keep it",
+   "skippable": true,
+   "letterbox": true,
+   "steps": [
+    {
+     "text": "Tomas closes his hand around the sun."
+    },
+    {
+     "text": "Now he remembers where he saw this before."
+    }
+   ]
+  }
+ ]
+}

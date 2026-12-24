@@ -1,0 +1,821 @@
+{
+ "world": {
+  "chunk": 96,
+  "load_radius": 3,
+  "detail_radius": 1,
+  "shadow_map": 1536
+ },
+ "default_theme": {
+  "kind": "urban",
+  "density": 0.3,
+  "height": [
+   10,
+   30
+  ],
+  "colors": [
+   "#6b7285"
+  ],
+  "fog": "#2a2438",
+  "sky": "#8c4838",
+  "fog_density": 0.0042
+ },
+ "districts": [
+  {
+   "id": "lanternside",
+   "name": "Emberfall Citadel",
+   "rect": {
+    "x": 0,
+    "z": 0,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "urban",
+    "density": 0.62,
+    "height": [
+     14,
+     70
+    ],
+    "colors": [
+     "#9a8f9a",
+     "#b08a7a",
+     "#7f8aa8"
+    ],
+    "fog": "#33202a",
+    "sky": "#a04a2e",
+    "fog_density": 0.0046,
+    "ground": "#4a3a38",
+    "lava": 0.12,
+    "weather": "rain"
+   },
+   "unlock": null,
+   "locations": [
+    {
+     "id": "loc_station9",
+     "name": "Gatehouse Barracks",
+     "x": -348,
+     "z": 358, "world": true,
+     "kind": "npc",
+     "radius": 10,
+     "npc": "ostrow",
+     "dialogue": "d_station9"
+    },
+    {
+     "id": "loc_night_market",
+     "name": "War Camp",
+     "x": -350,
+     "z": 480, "world": true,
+     "kind": "place",
+     "radius": 16
+    },
+    {
+     "id": "loc_harbor_clock",
+     "name": "Fallen Banner Square",
+     "x": -440,
+     "z": 350, "world": true,
+     "kind": "place",
+     "radius": 9
+    },
+    {
+     "id": "loc_bell_stall",
+     "name": "Armory Stall",
+     "x": -320,
+     "z": 435, "world": true,
+     "kind": "npc",
+     "radius": 6,
+     "dialogue": "d_bell_seller"
+    },
+    {
+     "id": "loc_council_hall",
+     "name": "War Council",
+     "x": -505,
+     "z": 380, "world": true,
+     "kind": "npc",
+     "radius": 8,
+     "npc": "ostrow",
+     "dialogue": "d_council"
+    },
+    {
+     "id": "loc_drydock",
+     "name": "Siege Pit",
+     "x": -380,
+     "z": 532, "world": true,
+     "kind": "place",
+     "radius": 16
+    },
+    {
+     "id": "loc_ferry",
+     "name": "Watchtower Outpost",
+     "x": -440,
+     "z": 530, "world": true,
+     "kind": "place",
+     "radius": 14
+    },
+    {
+     "id": "echo_l1",
+     "name": "Lost lantern",
+     "x": -415,
+     "z": 295, "world": true,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "echo_l2",
+     "name": "Lost lantern",
+     "x": -545,
+     "z": 450, "world": true,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "echo_l3",
+     "name": "Lost lantern",
+     "x": -295,
+     "z": 400, "world": true,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "loc_throne_hall",
+     "name": "Throne Hall",
+     "x": 0,
+     "z": -68,
+     "kind": "place",
+     "radius": 24
+    },
+    {
+     "id": "echo_l4",
+     "name": "Lost lantern",
+     "x": 0,
+     "z": -76,
+     "kind": "collectible",
+     "radius": 5
+    }
+   ],
+   "sites": [
+    {
+     "x": 60,
+     "z": -60
+    },
+    {
+     "x": 150,
+     "z": 180
+    },
+    {
+     "x": -30,
+     "z": 100
+    },
+    {
+     "x": 30,
+     "z": 60
+    }
+   ]
+  },
+  {
+   "id": "foundry_row",
+   "name": "The Forge Bastion",
+   "rect": {
+    "x": -400,
+    "z": 0,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "industrial",
+    "density": 0.55,
+    "height": [
+     10,
+     40
+    ],
+    "colors": [
+     "#6a5a52",
+     "#7a6a60",
+     "#554a48"
+    ],
+    "fog": "#3c2018",
+    "sky": "#b8501e",
+    "fog_density": 0.0055,
+    "ground": "#3a2a24",
+    "lava": 1.0,
+    "weather": "embers"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 3
+   },
+   "locations": [
+    {
+     "id": "loc_foundry_workshop",
+     "name": "Pillai's Workshop",
+     "x": -430,
+     "z": -30,
+     "kind": "npc",
+     "radius": 12,
+     "npc": "pillai",
+     "dialogue": "d_workshop"
+    },
+    {
+     "id": "loc_freight_yards",
+     "name": "Slag Yard",
+     "x": -380,
+     "z": 70,
+     "kind": "boss",
+     "radius": 20
+    },
+    {
+     "id": "loc_bell_foundry",
+     "name": "The Bell Foundry",
+     "x": -345,
+     "z": 60,
+     "kind": "place",
+     "radius": 14
+    },
+    {
+     "id": "echo_f1",
+     "name": "Lost lantern",
+     "x": -300,
+     "z": 30,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "echo_f2",
+     "name": "Lost lantern",
+     "x": -440,
+     "z": -110,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "loc_ash_market",
+     "name": "Ash Market",
+     "kind": "region",
+     "x": -480,
+     "z": -114,
+     "radius": 12
+    },
+    {
+     "id": "loc_chain_lift",
+     "name": "Chain Lift",
+     "kind": "region",
+     "x": -320,
+     "z": -100,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": -380,
+     "z": 10
+    },
+    {
+     "x": -330,
+     "z": -30
+    },
+    {
+     "x": -440,
+     "z": 50
+    }
+   ]
+  },
+  {
+   "id": "spires",
+   "name": "Shattered Spires",
+   "rect": {
+    "x": 0,
+    "z": -400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "urban",
+    "density": 0.5,
+    "height": [
+     40,
+     170
+    ],
+    "colors": [
+     "#8fa0c0",
+     "#a8b4cc",
+     "#7f8fb0"
+    ],
+    "fog": "#2a2040",
+    "sky": "#6a3a6a",
+    "fog_density": 0.0042,
+    "ground": "#2c2a3a",
+    "lava": 0.3,
+    "weather": "ash"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 4
+   },
+   "locations": [
+    {
+     "id": "loc_meridian",
+     "name": "Meridian Spire",
+     "x": 0,
+     "z": -370,
+     "kind": "place",
+     "radius": 20
+    },
+    {
+     "id": "loc_skybridge",
+     "name": "Skybridge Ruins",
+     "x": -80,
+     "z": -410,
+     "kind": "place",
+     "radius": 14
+    },
+    {
+     "id": "loc_fallen_tower",
+     "name": "Fallen Tower",
+     "kind": "region",
+     "x": 100,
+     "z": -460,
+     "radius": 12
+    },
+    {
+     "id": "loc_storm_court",
+     "name": "Storm Court",
+     "kind": "region",
+     "x": 72,
+     "z": -340,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": -60,
+     "z": -420
+    },
+    {
+     "x": 60,
+     "z": -400
+    }
+   ]
+  },
+  {
+   "id": "greenreach",
+   "name": "Withered Grove",
+   "rect": {
+    "x": 400,
+    "z": 0,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "park",
+    "density": 0.55,
+    "height": [
+     4,
+     12
+    ],
+    "colors": [
+     "#7a8f72",
+     "#6f8470"
+    ],
+    "fog": "#1e2e2c",
+    "sky": "#3a5a4a",
+    "fog_density": 0.0052,
+    "ground": "#2b3630",
+    "lava": 0,
+    "weather": "mist"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 6
+   },
+   "locations": [
+    {
+     "id": "loc_observatory",
+     "name": "Aster Observatory",
+     "x": 400,
+     "z": -30,
+     "kind": "place",
+     "radius": 14
+    },
+    {
+     "id": "loc_quiet_lake",
+     "name": "Quiet Lake",
+     "x": 405,
+     "z": 70,
+     "kind": "place",
+     "radius": 16
+    },
+    {
+     "id": "echo_g1",
+     "name": "Lost lantern",
+     "x": 540,
+     "z": 50,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "loc_root_gate",
+     "name": "Root Gate",
+     "kind": "region",
+     "x": 320,
+     "z": -90,
+     "radius": 12
+    },
+    {
+     "id": "loc_moth_glade",
+     "name": "Moth Glade",
+     "kind": "region",
+     "x": 490,
+     "z": -80,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": 400,
+     "z": 20
+    },
+    {
+     "x": 470,
+     "z": -110
+    }
+   ]
+  },
+  {
+   "id": "undercity",
+   "name": "Sunken Crypts",
+   "rect": {
+    "x": -400,
+    "z": -400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "ruin",
+    "density": 0.5,
+    "height": [
+     6,
+     22
+    ],
+    "colors": [
+     "#4a4f5c",
+     "#3c4350"
+    ],
+    "fog": "#16282a",
+    "sky": "#2a4a4e",
+    "fog_density": 0.0058,
+    "ground": "#2a3234",
+    "lava": 0,
+    "weather": "mist"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 5
+   },
+   "locations": [
+    {
+     "id": "loc_drowned_station",
+     "name": "Drowned Cathedral",
+     "x": -400,
+     "z": -340,
+     "kind": "place",
+     "radius": 16
+    },
+    {
+     "id": "loc_hollow_market",
+     "name": "Whisper Vaults",
+     "x": -330,
+     "z": -370,
+     "kind": "place",
+     "radius": 12
+    },
+    {
+     "id": "loc_bone_steps",
+     "name": "Bone Steps",
+     "kind": "region",
+     "x": -480,
+     "z": -450,
+     "radius": 12
+    },
+    {
+     "id": "loc_low_well",
+     "name": "The Low Well",
+     "kind": "region",
+     "x": -310,
+     "z": -460,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": -400,
+     "z": -320
+    }
+   ]
+  },
+  {
+   "id": "lattice_coast",
+   "name": "Rift Coast",
+   "rect": {
+    "x": 400,
+    "z": -400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "urban",
+    "density": 0.35,
+    "height": [
+     8,
+     30
+    ],
+    "colors": [
+     "#aab4c8",
+     "#8d99b0"
+    ],
+    "fog": "#2a2050",
+    "sky": "#5a3a9a",
+    "fog_density": 0.0044,
+    "ground": "#2a2a3e",
+    "lava": 0.1,
+    "weather": "ash"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 8
+   },
+   "locations": [
+    {
+     "id": "loc_resonator",
+     "name": "Resonator Ring",
+     "x": 400,
+     "z": -400,
+     "kind": "place",
+     "radius": 24
+    },
+    {
+     "id": "loc_venn_archive",
+     "name": "Venn Archive",
+     "x": 450,
+     "z": -440,
+     "kind": "place",
+     "radius": 12
+    },
+    {
+     "id": "loc_wreck_beach",
+     "name": "Wreck Beach",
+     "kind": "region",
+     "x": 320,
+     "z": -330,
+     "radius": 12
+    },
+    {
+     "id": "loc_salt_market",
+     "name": "Salt Market",
+     "kind": "region",
+     "x": 320,
+     "z": -480,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": 400,
+     "z": -345
+    }
+   ]
+  },
+  {
+   "id": "ashen_reach",
+   "name": "Ashen Colosseum",
+   "rect": {
+    "x": 0,
+    "z": 400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "ruin",
+    "density": 0.45,
+    "height": [
+     10,
+     60
+    ],
+    "colors": [
+     "#4a423e",
+     "#5a4a40"
+    ],
+    "fog": "#3a1e18",
+    "sky": "#a8421a",
+    "fog_density": 0.0048,
+    "ground": "#38302e",
+    "lava": 0.7,
+    "weather": "embers"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 9
+   },
+   "locations": [
+    {
+     "id": "loc_cinder_hall",
+     "name": "Ashen Colosseum",
+     "x": 0,
+     "z": 400,
+     "kind": "boss",
+     "radius": 22
+    },
+    {
+     "id": "loc_victory_road",
+     "name": "Victory Road",
+     "kind": "region",
+     "x": -100,
+     "z": 330,
+     "radius": 12
+    },
+    {
+     "id": "loc_beast_pens",
+     "name": "Beast Pens",
+     "kind": "region",
+     "x": 100,
+     "z": 470,
+     "radius": 12
+    },
+    {
+     "id": "loc_black_gate",
+     "name": "Black Gate",
+     "kind": "region",
+     "x": 110,
+     "z": 330,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": 8,
+     "z": 436
+    },
+    {
+     "x": -14,
+     "z": 368
+    }
+   ]
+  },
+  {
+   "id": "choirstone_hill",
+   "name": "Choirstone Circle",
+   "rect": {
+    "x": 400,
+    "z": 400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "ruin",
+    "density": 0.25,
+    "height": [
+     6,
+     20
+    ],
+    "colors": [
+     "#6a6a78"
+    ],
+    "fog": "#241a3a",
+    "sky": "#5a2a8a",
+    "fog_density": 0.0046,
+    "ground": "#2a2a38",
+    "lava": 0.2,
+    "weather": "ash"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 7
+   },
+   "locations": [
+    {
+     "id": "loc_choirstone",
+     "name": "Choirstone Monoliths",
+     "x": 400,
+     "z": 400,
+     "kind": "boss",
+     "radius": 24
+    },
+    {
+     "id": "loc_echo_field",
+     "name": "Echo Field",
+     "kind": "region",
+     "x": 320,
+     "z": 330,
+     "radius": 12
+    },
+    {
+     "id": "loc_star_steps",
+     "name": "Star Steps",
+     "kind": "region",
+     "x": 480,
+     "z": 330,
+     "radius": 12
+    },
+    {
+     "id": "loc_old_camp",
+     "name": "Old Camp",
+     "kind": "region",
+     "x": 330,
+     "z": 480,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": 425,
+     "z": 425
+    },
+    {
+     "x": 375,
+     "z": 375
+    }
+   ]
+  },
+  {
+   "id": "siege_fields",
+   "name": "The Siege Fields",
+   "rect": {
+    "x": -400,
+    "z": 400,
+    "w": 400,
+    "d": 400
+   },
+   "theme": {
+    "kind": "ruin",
+    "density": 0.3,
+    "height": [
+     10,
+     30
+    ],
+    "colors": [
+     "#6b6070"
+    ],
+    "ground": "#33292a",
+    "lava": 0.45,
+    "fog": "#321c18",
+    "sky": "#9a4a24",
+    "fog_density": 0.005,
+    "weather": "embers"
+   },
+   "unlock": {
+    "flag": "act",
+    "gte": 2
+   },
+   "locations": [
+    {
+     "id": "echo_s1",
+     "name": "Lost lantern",
+     "x": -340,
+     "z": 480,
+     "kind": "collectible",
+     "radius": 5
+    },
+    {
+     "id": "loc_siege_camp",
+     "name": "Ruined War Camp",
+     "x": -470,
+     "z": 480,
+     "kind": "place",
+     "radius": 14
+    },
+    {
+     "id": "loc_siege_ridge",
+     "name": "Ridge Road",
+     "kind": "region",
+     "x": -320,
+     "z": 320,
+     "radius": 12
+    },
+    {
+     "id": "loc_siege_crater",
+     "name": "The Crater",
+     "kind": "region",
+     "x": -460,
+     "z": 350,
+     "radius": 12
+    },
+    {
+     "id": "loc_siege_gate",
+     "name": "Broken Gate",
+     "kind": "region",
+     "x": -300,
+     "z": 470,
+     "radius": 12
+    }
+   ],
+   "sites": [
+    {
+     "x": -400,
+     "z": 450
+    },
+    {
+     "x": -390,
+     "z": 338
+    }
+   ]
+  }
+ ]
+}

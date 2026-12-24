@@ -1,0 +1,658 @@
+{
+ "enemies": {
+  "drone": {
+   "name": "Gargoyle",
+   "cost": 1,
+   "hp": 45,
+   "speed": 9,
+   "behavior": "hover",
+   "color": "#ff3050",
+   "scale": 1.3,
+   "damage": 9,
+   "xp": 8,
+   "min_tier": 0,
+   "fire": 2.4
+  },
+  "raider": {
+   "cost": 2,
+   "hp": 82,
+   "speed": 8,
+   "behavior": "chaser",
+   "color": "#ff9a30",
+   "scale": 1.67,
+   "damage": 12,
+   "xp": 14,
+   "min_tier": 0,
+   "melee": 2.6
+  },
+  "sniper": {
+   "name": "Hex Gargoyle",
+   "cost": 3,
+   "hp": 60,
+   "speed": 3,
+   "behavior": "hover",
+   "color": "#a0ff60",
+   "scale": 1.6,
+   "damage": 18,
+   "xp": 20,
+   "min_tier": 1,
+   "fire": 3.4,
+   "range": 70,
+   "keep": 32
+  },
+  "brute": {
+   "cost": 5,
+   "hp": 240,
+   "speed": 6,
+   "behavior": "chaser",
+   "color": "#ff5030",
+   "scale": 2.01,
+   "damage": 25,
+   "xp": 40,
+   "min_tier": 2,
+   "melee": 3.6
+  },
+  "wraith": {
+   "cost": 9,
+   "hp": 380,
+   "speed": 9,
+   "behavior": "chaser",
+   "color": "#b04aff",
+   "scale": 1.74,
+   "damage": 28,
+   "xp": 90,
+   "min_tier": 4,
+   "melee": 3.2,
+   "fire": 3,
+   "bossy": true
+  },
+  "runner": {
+   "cost": 2,
+   "hp": 95,
+   "speed": 12,
+   "behavior": "script",
+   "color": "#ffd040",
+   "scale": 1.45,
+   "damage": 10,
+   "xp": 30,
+   "min_tier": 99,
+   "model": "enemy:raider",
+   "name": "Runner"
+  },
+  "hound": {
+   "cost": 1,
+   "hp": 46,
+   "speed": 12.5,
+   "behavior": "chaser",
+   "color": "#ff5040",
+   "scale": 1.18,
+   "damage": 8,
+   "xp": 10,
+   "min_tier": 99,
+   "melee": 1.7,
+   "model": "enemy:raider",
+   "name": "Swift Raider"
+  },
+  "bomber": {
+   "cost": 2,
+   "hp": 62,
+   "speed": 10,
+   "behavior": "chaser",
+   "color": "#ff5a20",
+   "scale": 1.45,
+   "damage": 15,
+   "xp": 16,
+   "min_tier": 99,
+   "melee": 9,
+   "model": "enemy:raider",
+   "name": "Powder Raider",
+   "trait": "bomb"
+  },
+  "smith": {
+   "cost": 3,
+   "hp": 120,
+   "speed": 7.4,
+   "behavior": "chaser",
+   "color": "#ff8a30",
+   "scale": 1.8,
+   "damage": 15,
+   "xp": 22,
+   "min_tier": 99,
+   "melee": 2.6,
+   "model": "enemy:raider",
+   "name": "Sword Maker",
+   "trait": "burst"
+  },
+  "guard": {
+   "cost": 4,
+   "hp": 170,
+   "speed": 6.4,
+   "behavior": "chaser",
+   "color": "#cfe0ff",
+   "scale": 1.8,
+   "damage": 17,
+   "xp": 28,
+   "min_tier": 99,
+   "melee": 2.8,
+   "model": "enemy:brute",
+   "name": "Shield Guard",
+   "trait": "guard"
+  },
+  "mender": {
+   "cost": 3,
+   "hp": 85,
+   "speed": 6,
+   "behavior": "hover",
+   "color": "#6aff9a",
+   "scale": 1.45,
+   "damage": 8,
+   "xp": 24,
+   "min_tier": 99,
+   "fire": 4.2,
+   "keep": 20,
+   "name": "Mender",
+   "trait": "mend"
+  },
+  "splitter": {
+   "cost": 3,
+   "hp": 150,
+   "speed": 7,
+   "behavior": "chaser",
+   "color": "#d070ff",
+   "scale": 1.75,
+   "damage": 14,
+   "xp": 24,
+   "min_tier": 99,
+   "melee": 2.6,
+   "model": "enemy:raider",
+   "name": "Split Soul",
+   "trait": "split"
+  },
+  "stalker": {
+   "cost": 4,
+   "hp": 135,
+   "speed": 8.6,
+   "behavior": "chaser",
+   "color": "#8a6aff",
+   "scale": 1.6,
+   "damage": 18,
+   "xp": 30,
+   "min_tier": 99,
+   "melee": 2.4,
+   "model": "enemy:wraith",
+   "name": "Stalker",
+   "trait": "blink"
+  },
+  "eng_catapult": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "catapult",
+   "color": "#ff8a30",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Catapult"
+  },
+  "eng_furnace": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "furnace",
+   "color": "#ff6a20",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Light Furnace"
+  },
+  "eng_lens": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "lens",
+   "color": "#9ad0ff",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Light Trap"
+  },
+  "eng_chain": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "chain",
+   "color": "#b090ff",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Chain Pillar"
+  },
+  "eng_heart": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "heart",
+   "color": "#ff4a5a",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Dark Heart"
+  },
+  "eng_idol": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "idol",
+   "color": "#ff7040",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Black Idol"
+  },
+  "eng_harpoon": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "harpoon",
+   "color": "#ffb050",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "Harpoon Gun"
+  },
+  "eng_standard": {
+   "cost": 0,
+   "hp": 780,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "standard",
+   "color": "#ff5030",
+   "scale": 2.2,
+   "damage": 13,
+   "xp": 30,
+   "min_tier": 99,
+   "fire": 3.6,
+   "name": "War Banner"
+  },
+  "ember_seal": {
+   "cost": 0,
+   "hp": 300,
+   "speed": 0,
+   "behavior": "static",
+   "shape": "idol",
+   "color": "#ffc040",
+   "scale": 1.5,
+   "damage": 9,
+   "xp": 12,
+   "min_tier": 99,
+   "fire": 4.2,
+   "name": "Ember Seal"
+  }
+ },
+ "bosses": {
+  "boss_drusilla": {
+   "name": "Drusilla Kane, the Counting Knight",
+   "hp": 1000,
+   "scale": 1.5,
+   "color": "#9fb8d8",
+   "glow": "#cfe8ff",
+   "damage": 14.3,
+   "xp": 300,
+   "speed": 8,
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "Six seconds."
+    }
+   ],
+   "moves": [
+    "charge"
+   ],
+   "seals": {
+    "at": [
+     0.6,
+     0.25
+    ],
+    "n": 2
+   }
+  },
+  "boss_choir": {
+   "name": "The Choir",
+   "hp": 1350,
+   "scale": 1.7,
+   "color": "#8a6adf",
+   "glow": "#d0b0ff",
+   "damage": 16.5,
+   "xp": 450,
+   "speed": 6,
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "Louder. We are almost free."
+    }
+   ],
+   "moves": [
+    "blink",
+    "rain"
+   ],
+   "seals": {
+    "at": [
+     0.65,
+     0.3
+    ],
+    "n": 3
+   }
+  },
+  "boss_vex": {
+   "name": "Regent Ozymar Vex",
+   "hp": 2600,
+   "scale": 1.9,
+   "color": "#2a2420",
+   "glow": "#ff7a20",
+   "damage": 20,
+   "xp": 2000,
+   "speed": 6,
+   "crown": true,
+   "phases": [
+    {
+     "hp": 0.66,
+     "say": "Give it back."
+    },
+    {
+     "hp": 0.33,
+     "say": "I am so cold."
+    }
+   ],
+   "moves": [
+    "rain",
+    "charge",
+    "call",
+    "blink"
+   ],
+   "calls": [
+    "guard",
+    "stalker",
+    "drone"
+   ]
+  },
+  "boss_gorrow": {
+   "name": "Gorrow, the War Machine",
+   "hp": 1300,
+   "scale": 2.1,
+   "color": "#7a5a3a",
+   "glow": "#ffb040",
+   "damage": 18.7,
+   "xp": 380,
+   "speed": 4.5,
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "LIGHT IS LEAKING."
+    }
+   ],
+   "moves": [
+    "rain",
+    "call"
+   ],
+   "calls": [
+    "drone",
+    "drone",
+    "drone"
+   ],
+   "seals": {
+    "at": [
+     0.65,
+     0.3
+    ],
+    "n": 3
+   }
+  },
+  "boss_shadow": {
+   "name": "The Regent's Shadow",
+   "hp": 1650,
+   "scale": 1.8,
+   "color": "#1a1420",
+   "glow": "#ff5a20",
+   "damage": 19.8,
+   "xp": 500,
+   "speed": 7,
+   "crown": true,
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "The shadow burns hotter."
+    }
+   ],
+   "moves": [
+    "blink",
+    "rain",
+    "call"
+   ],
+   "calls": [
+    "stalker",
+    "hound"
+   ],
+   "seals": {
+    "at": [
+     0.65,
+     0.3
+    ],
+    "n": 4
+   }
+  },
+  "boss_drusilla2": {
+   "name": "Drusilla Kane, the Counting Knight",
+   "hp": 1650,
+   "scale": 1.5,
+   "color": "#9fb8d8",
+   "glow": "#cfe8ff",
+   "damage": 18.7,
+   "xp": 500,
+   "speed": 9.5,
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "For her."
+    }
+   ],
+   "moves": [
+    "charge",
+    "blink"
+   ],
+   "seals": {
+    "at": [
+     0.65,
+     0.3
+    ],
+    "n": 4
+   }
+  },
+  "boss_krag": {
+   "name": "Krag, the Siege Master",
+   "hp": 1050,
+   "scale": 1.75,
+   "color": "#a05a30",
+   "glow": "#ff8a40",
+   "damage": 14,
+   "xp": 340,
+   "speed": 6,
+   "model": "enemy:brute",
+   "moves": [
+    "charge",
+    "call"
+   ],
+   "phases": [
+    {
+     "hp": 0.5,
+     "say": "My good hammer!"
+    }
+   ],
+   "skin": {
+    "tint": "#c98a66",
+    "glow": "#ff7a30"
+   }
+  },
+  "boss_thorn": {
+   "name": "Mother Thorn",
+   "hp": 1450,
+   "scale": 1.9,
+   "color": "#5a7a3a",
+   "glow": "#a0ff70",
+   "damage": 16,
+   "xp": 480,
+   "speed": 5,
+   "model": "enemy:wraith",
+   "moves": [
+    "rain",
+    "call",
+    "rain"
+   ],
+   "calls": [
+    "splitter",
+    "hound",
+    "hound"
+   ],
+   "phases": [
+    {
+     "hp": 0.6,
+     "say": "Drink, children."
+    },
+    {
+     "hp": 0.3,
+     "say": "So thirsty."
+    }
+   ],
+   "skin": {
+    "tint": "#8fb070",
+    "glow": "#a0ff70"
+   }
+  },
+  "boss_keeper": {
+   "name": "The Keeper",
+   "hp": 1550,
+   "scale": 1.85,
+   "color": "#6a7a9a",
+   "glow": "#9ad0ff",
+   "damage": 17,
+   "xp": 520,
+   "speed": 7,
+   "model": "enemy:brute",
+   "moves": [
+    "blink",
+    "rain",
+    "charge"
+   ],
+   "phases": [
+    {
+     "hp": 0.6,
+     "say": "Good. Again."
+    },
+    {
+     "hp": 0.3,
+     "say": "I may have to stand up for this."
+    }
+   ],
+   "skin": {
+    "tint": "#c3d2e6",
+    "stone": true,
+    "glow": "#9ad0ff"
+   },
+   "halo": true
+  }
+ },
+ "encounters": {
+  "enc_market_drones": {
+   "at": "loc_night_market",
+   "enemies": [
+    "drone",
+    "drone",
+    "raider",
+    "drone",
+    "raider"
+   ],
+   "radius": 28
+  },
+  "enc_keep_guard": {
+   "at": "loc_throne_hall",
+   "enemies": [
+    "raider",
+    "raider",
+    "drone",
+    "raider",
+    "raider",
+    "drone"
+   ],
+   "radius": 16
+  },
+  "enc_forge_crew": {
+   "at": "loc_bell_foundry",
+   "enemies": [
+    "smith",
+    "raider",
+    "drone",
+    "smith",
+    "drone",
+    "raider"
+   ],
+   "radius": 22
+  },
+  "enc_sky_guards": {
+   "at": "loc_skybridge",
+   "enemies": [
+    "raider",
+    "sniper",
+    "raider",
+    "drone",
+    "drone",
+    "brute"
+   ],
+   "radius": 24
+  },
+  "enc_vault": {
+   "at": "loc_hollow_market",
+   "enemies": [
+    "raider",
+    "guard",
+    "sniper",
+    "mender",
+    "raider",
+    "splitter"
+   ],
+   "radius": 20
+  },
+  "enc_last_guard": {
+   "at": "loc_cinder_hall",
+   "enemies": [
+    "guard",
+    "raider",
+    "brute",
+    "sniper",
+    "stalker",
+    "mender",
+    "wraith"
+   ],
+   "radius": 22
+  }
+ }
+}

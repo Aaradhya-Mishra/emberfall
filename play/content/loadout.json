@@ -1,0 +1,784 @@
+{
+ "_note": "Weapons, tools, outfits and extras. mods multiply roster.json kit values. perk/type behaviour lives in src/loadout. main/accent/glow null = the hero's own colours. cost = Scrap, level = level needed.",
+ "starterScrap": 120,
+ "scrapPerKill": 4,
+ "scrapPerBoss": 80,
+ "power": {
+  "_note": "2026-12-22 stronger gear: multiplies every hero kit (on top of each weapon's own mods) and every tool. blastDmg is high because right-click is now a charged two-hand fireball (slower, much harder hitting).",
+  "strikeDmg": 1.3,
+  "strikeRange": 1.1,
+  "blastDmg": 2.1,
+  "blastSize": 1.3,
+  "blastSpeed": 1.1,
+  "toolDmg": 1.4,
+  "toolRadius": 1.15,
+  "toolCd": 0.85,
+  "toolAmount": 1.25,
+  "toolTime": 1.2
+ },
+ "weapons": {
+  "juno": [
+   {
+    "id": "line_rod",
+    "name": "Line Rod",
+    "model": "lineRod",
+    "desc": "A lineworker's insulated pole with a live copper head.",
+    "perk": {
+     "type": "arc",
+     "targets": 2,
+     "mul": 0.6,
+     "range": 10
+    },
+    "perkText": "Your third hit arcs lightning to 2 nearby foes.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "storm_coils",
+    "name": "Storm Coils",
+    "model": "coils",
+    "desc": "Coil gauntlets that never stop humming.",
+    "perk": {
+     "type": "energy",
+     "amount": 5
+    },
+    "perkText": "Every hit gives back 5 energy.",
+    "mods": {
+     "strikeCd": 0.8,
+     "strikeDmg": 0.85,
+     "strikeRange": 0.95,
+     "blastCd": 0.75,
+     "blastCost": 0.9
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "breaker_lance",
+    "name": "Breaker Lance",
+    "model": "lance",
+    "desc": "Three metres of grounded steel. Keep your distance.",
+    "perk": {
+     "type": "pierce",
+     "count": 2
+    },
+    "perkText": "Blasts pass through 2 foes.",
+    "mods": {
+     "strikeDmg": 1.2,
+     "strikeCd": 1.2,
+     "strikeRange": 1.25,
+     "blastDmg": 1.1,
+     "blastSpeed": 1.25
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "range": 1.2
+    }
+   }
+  ],
+  "imre": [
+   {
+    "id": "rig_wrench",
+    "name": "Rig Wrench",
+    "model": "wrench",
+    "desc": "It has fixed the Lattice twice. It can fix this too.",
+    "perk": {
+     "type": "stagger",
+     "delay": 1.1
+    },
+    "perkText": "Hits interrupt a foe's next attack.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "rivet_driver",
+    "name": "Rivet Driver",
+    "model": "rivet",
+    "desc": "Fires hot rivets. Not covered by the warranty.",
+    "perk": {
+     "type": "splash",
+     "radius": 4,
+     "mul": 0.55
+    },
+    "perkText": "Blasts explode on impact.",
+    "mods": {
+     "strikeDmg": 0.8,
+     "blastDmg": 1.2,
+     "blastCd": 1.1,
+     "blastSize": 1.2
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "arc_cutter",
+    "name": "Arc Cutter",
+    "model": "saw",
+    "desc": "A spinning cutter for hull plate and bad ideas.",
+    "perk": {
+     "type": "burn",
+     "dps": 9,
+     "time": 3
+    },
+    "perkText": "Hits leave a burn for 3 seconds.",
+    "mods": {
+     "strikeCd": 0.75,
+     "strikeDmg": 0.85,
+     "strikeRange": 0.95
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "dmg": 1.15
+    }
+   }
+  ],
+  "ana": [
+   {
+    "id": "twin_talons",
+    "name": "Twin Talons",
+    "model": "talons",
+    "desc": "Curved energy blades, one on each forearm.",
+    "perk": {
+     "type": "crit",
+     "every": 4,
+     "mul": 2
+    },
+    "perkText": "Every 4th hit does double damage.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "wind_ring",
+    "name": "Wind Ring",
+    "model": "ring",
+    "desc": "Throw it. The wind brings it back.",
+    "perk": {
+     "type": "split",
+     "shots": 2,
+     "mul": 0.45
+    },
+    "perkText": "Each blast throws 2 extra side shots.",
+    "mods": {
+     "strikeDmg": 0.95,
+     "blastCd": 1.15,
+     "blastSize": 1.3
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "long_feather",
+    "name": "Long Feather",
+    "model": "glaive",
+    "desc": "A light glaive cut from a glider spar.",
+    "perk": {
+     "type": "launch",
+     "force": 34
+    },
+    "perkText": "Your third hit throws foes into the air.",
+    "mods": {
+     "strikeRange": 1.35,
+     "strikeCd": 1.2,
+     "strikeDmg": 1.25
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "dmg": 1.15
+    }
+   }
+  ],
+  "brannoch": [
+   {
+    "id": "station_axe",
+    "name": "Station Axe",
+    "model": "axe",
+    "desc": "The Gatehouse crew painted the handle. He keeps it sharp.",
+    "perk": {
+     "type": "cleave",
+     "radius": 4.5,
+     "mul": 0.5
+    },
+    "perkText": "Hits also hurt foes standing close by.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "firebreak_maul",
+    "name": "Firebreak Maul",
+    "model": "maul",
+    "desc": "Walls, doors, war machines. It is not picky.",
+    "perk": {
+     "type": "quake",
+     "radius": 6,
+     "mul": 0.7
+    },
+    "perkText": "Your third hit shakes the ground around you.",
+    "mods": {
+     "strikeDmg": 1.3,
+     "strikeCd": 1.25,
+     "speed": 0.95
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "door_breaker",
+    "name": "Door Breaker",
+    "model": "shield",
+    "desc": "A riot shield with a ram on the front.",
+    "perk": {
+     "type": "guard",
+     "taken": 0.65
+    },
+    "perkText": "You take 35% less damage.",
+    "mods": {
+     "strikeDmg": 0.85,
+     "strikeRange": 0.9,
+     "blastDmg": 0.9
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "duration": 1.25
+    }
+   }
+  ],
+  "sable": [
+   {
+    "id": "night_needles",
+    "name": "Night Needles",
+    "model": "needles",
+    "desc": "Two thin blades. Nobody hears the first one.",
+    "perk": {
+     "type": "crit",
+     "every": 3,
+     "mul": 1.8
+    },
+    "perkText": "Every 3rd hit does extra damage.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "veil_blade",
+    "name": "Veil Blade",
+    "model": "veil",
+    "desc": "A curved blade that drinks the light.",
+    "perk": {
+     "type": "leech",
+     "amount": 3
+    },
+    "perkText": "Every hit heals 3 health.",
+    "mods": {
+     "strikeDmg": 1.15,
+     "strikeCd": 1.15,
+     "strikeRange": 1.15
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "hush_bow",
+    "name": "Hush Bow",
+    "model": "bow",
+    "desc": "A silent bow of black glass and violet light.",
+    "perk": {
+     "type": "pierce",
+     "count": 3
+    },
+    "perkText": "Blasts pass through 3 foes.",
+    "mods": {
+     "strikeDmg": 0.8,
+     "blastDmg": 1.35,
+     "blastCd": 1.35,
+     "blastSpeed": 1.3
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "dist": 1.2
+    }
+   }
+  ],
+  "echo": [
+   {
+    "id": "mirror_shard",
+    "name": "Mirror Shard",
+    "model": "shard",
+    "desc": "A piece of a world that is gone.",
+    "perk": {
+     "type": "echo",
+     "delay": 0.45,
+     "mul": 0.5
+    },
+    "perkText": "Your third hit repeats itself a moment later.",
+    "mods": {},
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "pendulum",
+    "name": "Pendulum",
+    "model": "pendulum",
+    "desc": "A weight that decides where down is.",
+    "perk": {
+     "type": "pull",
+     "force": 4
+    },
+    "perkText": "Hits drag nearby foes toward your target.",
+    "mods": {
+     "strikeDmg": 1.2,
+     "strikeCd": 1.2,
+     "strikeRange": 1.15
+    },
+    "cost": 60,
+    "level": 1
+   },
+   {
+    "id": "halo_cuffs",
+    "name": "Halo Cuffs",
+    "model": "cuffs",
+    "desc": "Floating rings that bend every shot.",
+    "perk": {
+     "type": "split",
+     "shots": 2,
+     "mul": 0.45
+    },
+    "perkText": "Each blast throws 2 extra side shots.",
+    "mods": {
+     "strikeCd": 0.85,
+     "strikeDmg": 0.85,
+     "blastCost": 0.85
+    },
+    "cost": 140,
+    "level": 3,
+    "ability": {
+     "radius": 1.2
+    }
+   }
+  ]
+ },
+ "tools": [
+  {
+   "id": "storm_jar",
+   "name": "Storm Jar",
+   "model": "jar",
+   "type": "jar",
+   "color": "#6fd8ff",
+   "cd": 12,
+   "desc": "Throw a jar of lightning. It hurts and stuns foes.",
+   "hero": "juno",
+   "cost": 0,
+   "level": 1,
+   "dmg": 36,
+   "radius": 6.5,
+   "stun": 2.5
+  },
+  {
+   "id": "pocket_turret",
+   "name": "Pocket Turret",
+   "model": "turret",
+   "type": "turret",
+   "color": "#ff9a3c",
+   "cd": 20,
+   "desc": "Drop a small turret. It shoots for 10 seconds.",
+   "hero": "imre",
+   "cost": 0,
+   "level": 1,
+   "dmg": 11,
+   "range": 30,
+   "time": 10,
+   "rate": 0.45
+  },
+  {
+   "id": "gust_charge",
+   "name": "Gust Charge",
+   "model": "gust",
+   "type": "gust",
+   "color": "#ffe36b",
+   "cd": 9,
+   "desc": "A blast of wind. Foes fly back and you fly up.",
+   "hero": "ana",
+   "cost": 0,
+   "level": 1,
+   "dmg": 14,
+   "radius": 8,
+   "lift": 21,
+   "energy": 15
+  },
+  {
+   "id": "foam_dome",
+   "name": "Foam Dome",
+   "model": "dome",
+   "type": "dome",
+   "color": "#7fa6ff",
+   "cd": 20,
+   "desc": "A shield dome that stops shots for 6 seconds.",
+   "hero": "brannoch",
+   "cost": 0,
+   "level": 1,
+   "radius": 5.5,
+   "time": 6
+  },
+  {
+   "id": "smoke_pellet",
+   "name": "Smoke Pellet",
+   "model": "smoke",
+   "type": "smoke",
+   "color": "#b27cff",
+   "cd": 14,
+   "desc": "Foes can not attack while you stand in the smoke.",
+   "hero": "sable",
+   "cost": 0,
+   "level": 1,
+   "radius": 7,
+   "time": 4.5
+  },
+  {
+   "id": "gravity_well",
+   "name": "Gravity Well",
+   "model": "well",
+   "type": "well",
+   "color": "#58f0c0",
+   "cd": 16,
+   "desc": "Pulls foes into one spot for 3 seconds.",
+   "hero": "echo",
+   "cost": 0,
+   "level": 1,
+   "dmg": 7,
+   "radius": 11,
+   "time": 3
+  },
+  {
+   "id": "patch_kit",
+   "name": "Patch Kit",
+   "model": "medkit",
+   "type": "heal",
+   "color": "#4dff9a",
+   "cd": 25,
+   "desc": "Heal 45 health right away.",
+   "cost": 0,
+   "level": 1,
+   "amount": 45
+  },
+  {
+   "id": "cell_pack",
+   "name": "Cell Pack",
+   "model": "cell",
+   "type": "energy",
+   "color": "#27e6ff",
+   "cd": 18,
+   "desc": "Get 60 energy back right away.",
+   "cost": 40,
+   "level": 1,
+   "amount": 60
+  },
+  {
+   "id": "grapple_line",
+   "name": "Grapple Line",
+   "model": "grapple",
+   "type": "grapple",
+   "color": "#ffd23f",
+   "cd": 5,
+   "desc": "Zip toward where you look.",
+   "cost": 50,
+   "level": 1,
+   "speed": 40,
+   "time": 0.38
+  },
+  {
+   "id": "buzz_mine",
+   "name": "Buzz Mine",
+   "model": "mine",
+   "type": "mine",
+   "color": "#ff4d6a",
+   "cd": 8,
+   "desc": "Leave a mine. It blows up when a foe gets close.",
+   "cost": 70,
+   "level": 2,
+   "dmg": 60,
+   "radius": 6,
+   "max": 3
+  }
+ ],
+ "outfits": {
+  "juno": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "harbor",
+    "name": "Beacon Light",
+    "main": "#0f5e6b",
+    "accent": "#ffd23f",
+    "glow": "#7dffe0",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "blackout",
+    "name": "Blackout",
+    "main": "#15161f",
+    "accent": "#c9ccd8",
+    "glow": "#ff5a4d",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "high_voltage",
+    "name": "High Voltage",
+    "main": "#e8b400",
+    "accent": "#1b1e2c",
+    "glow": "#fff27a",
+    "cost": 90,
+    "level": 4
+   }
+  ],
+  "imre": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "night_shift",
+    "name": "Night Shift",
+    "main": "#1c2740",
+    "accent": "#27c4ff",
+    "glow": "#7fe4ff",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "hazard",
+    "name": "Hazard",
+    "main": "#d9b310",
+    "accent": "#17181c",
+    "glow": "#ff8a1f",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "clean_room",
+    "name": "Clean Room",
+    "main": "#dfe5ea",
+    "accent": "#2f7bff",
+    "glow": "#4dffd0",
+    "cost": 90,
+    "level": 4
+   }
+  ],
+  "ana": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "dawn",
+    "name": "Dawn Flight",
+    "main": "#ff9a6b",
+    "accent": "#8e3b6f",
+    "glow": "#ffe08a",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "storm_petrel",
+    "name": "Storm Petrel",
+    "main": "#22304f",
+    "accent": "#dfe8f5",
+    "glow": "#7fd4ff",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "greenwing",
+    "name": "Greenwing",
+    "main": "#1f6b4a",
+    "accent": "#e6d28a",
+    "glow": "#a8ff7a",
+    "cost": 90,
+    "level": 4
+   }
+  ],
+  "brannoch": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "engine_red",
+    "name": "Engine Red",
+    "main": "#8a1a1a",
+    "accent": "#e8e2d0",
+    "glow": "#ff7a3a",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "ash",
+    "name": "Ash",
+    "main": "#77787c",
+    "accent": "#26272b",
+    "glow": "#ffffff",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "harbor_blue",
+    "name": "Deep Blue",
+    "main": "#17395f",
+    "accent": "#e0a030",
+    "glow": "#6fc4ff",
+    "cost": 90,
+    "level": 4
+   }
+  ],
+  "sable": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "moonlit",
+    "name": "Moonlit",
+    "main": "#c6cbe0",
+    "accent": "#5b6cff",
+    "glow": "#a8c4ff",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "red_thread",
+    "name": "Red Thread",
+    "main": "#1a1014",
+    "accent": "#c41f3a",
+    "glow": "#ff4d6a",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "jade",
+    "name": "Jade",
+    "main": "#0e2a26",
+    "accent": "#2fbf9a",
+    "glow": "#58ffc8",
+    "cost": 90,
+    "level": 4
+   }
+  ],
+  "echo": [
+   {
+    "id": "classic",
+    "name": "Classic",
+    "main": null,
+    "accent": null,
+    "glow": null,
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "last_light",
+    "name": "First Morning",
+    "main": "#3a2a55",
+    "accent": "#ffb070",
+    "glow": "#ffc890",
+    "cost": 0,
+    "level": 1
+   },
+   {
+    "id": "mirror",
+    "name": "Mirror",
+    "main": "#d5dde6",
+    "accent": "#8fa0b5",
+    "glow": "#ffffff",
+    "cost": 50,
+    "level": 1
+   },
+   {
+    "id": "deep_field",
+    "name": "Deep Field",
+    "main": "#0d1838",
+    "accent": "#7a5bff",
+    "glow": "#c08aff",
+    "cost": 90,
+    "level": 4
+   }
+  ]
+ },
+ "extras": [
+  {
+   "id": "none",
+   "name": "None",
+   "desc": "No extra.",
+   "cost": 0,
+   "level": 1
+  },
+  {
+   "id": "lens",
+   "name": "Scout Lens",
+   "desc": "A small glass lens over one eye.",
+   "cost": 0,
+   "level": 1
+  },
+  {
+   "id": "cape",
+   "name": "Half Cape",
+   "desc": "A short cape that moves with you.",
+   "cost": 40,
+   "level": 1
+  },
+  {
+   "id": "halo",
+   "name": "Signal Ring",
+   "desc": "A broken ring of light behind the shoulders.",
+   "cost": 80,
+   "level": 3
+  }
+ ],
+ "swatches": [
+  "#f2f4f8",
+  "#8d93a5",
+  "#23252f",
+  "#c62f35",
+  "#ff7a2f",
+  "#ffd23f",
+  "#2fae66",
+  "#27c4e6",
+  "#2f62e0",
+  "#8e5bff",
+  "#ff4fae"
+ ]
+}

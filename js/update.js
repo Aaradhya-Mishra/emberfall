@@ -7,9 +7,17 @@
   const text = (s, t) => all(s).forEach(e => { e.textContent = t; });
   let shown = null;
 
+  // the Android buttons appear only when a release really has an .apk
+  function showApk(a) {
+    all('[data-apk]').forEach(e => { if (a) { e.href = a.url; e.hidden = false; } else e.hidden = true; });
+    all('[data-apk-box]').forEach(e => { e.hidden = !a; });
+    text('[data-apk-size]', a && a.size ? ' \u00b7 ' + Math.round(a.size / 1048576) + ' MB' : '');
+  }
+
   function show(r) {
     if (!r || !r.url) return;
     shown = r;
+    showApk(r.apk);
     all('[data-dl]').forEach(a => { a.href = r.url; });
     text('[data-version]', r.version);
     text('[data-size-dot]', r.size ? ' \u00b7 ' + Math.round(r.size / 1048576) + ' MB' : '');
@@ -18,7 +26,7 @@
     all('[data-sha-row]').forEach(e => { e.hidden = !r.sha256; });
     const zip = /\.zip$/i.test(r.url);
     text('[data-step1]', zip ? 'Download the zip and unzip it somewhere normal, for example C:\\Games.' : 'Download the installer.');
-    text('[data-step2]', zip ? 'Open the Emberfall folder and double-click Emberfall.exe.' : 'Double-click it, follow the setup, then start Emberfall from your desktop.');
+    text('[data-step2]', zip ? 'Open the game folder and double-click the .exe file.' : 'Double-click it, follow the setup, then start Heliarch from your desktop.');
   }
 
   // "you.github.io/emberfall/" -> "you/emberfall"
@@ -38,8 +46,10 @@
       const a = (rel.assets || []).find(x => /\.exe$/i.test(x.name)) || (rel.assets || []).find(x => /\.zip$/i.test(x.name));
       if (!a) return;
       const version = String(rel.tag_name || '').replace(/^v/, '');
-      if (shown && shown.url === a.browser_download_url && shown.sha256) return;
-      show({ version, url: a.browser_download_url, size: a.size, sha256: String(a.digest || '').replace(/^sha256:/, ''), date: rel.published_at });
+      const k = (rel.assets || []).find(x => /\.apk$/i.test(x.name));
+      const apk = k ? { url: k.browser_download_url, size: k.size } : null;
+      if (shown && shown.url === a.browser_download_url && shown.sha256) return showApk(apk);
+      show({ version, url: a.browser_download_url, size: a.size, sha256: String(a.digest || '').replace(/^sha256:/, ''), date: rel.published_at, apk });
     } catch { /* offline or rate limited: keep what version.js said */ }
   }
 
